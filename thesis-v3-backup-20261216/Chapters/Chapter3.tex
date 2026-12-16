@@ -1,0 +1,853 @@
+% Бүлэг 3
+
+\chapter{Ажил олгогч байгууллагыг үнэлэх системийн зохиомж ба хөгжүүлэлт}
+\label{Chapter3}
+
+\paragraph{} Энэ бүлэгт Бүлэг \ref{Chapter2}-ын шинжилгээнд үндэслэн системийн архитектур, зохиомжийн шатны класс болон дарааллын диаграмм, өгөгдлийн сангийн схем, туршилтын загварыг боловсруулав. Мөн системийн гол хэсэг болох ажил олгогч байгууллагын оноо тооцох алгоритмыг хэрэгжүүлж, нэгжийн тест болон туршилтын өгөгдлөөр шалгав. Үүний дараа нэвтрэлт, мэдээлэл оруулах, агуулгын шүүлтүүр, байгууллагын төлөөлөгч, админы модулиудыг хэрэгжүүлж, өгөгдлийн сантай холбосон байдал, ажиллаж буй дэлгэцүүд болон функциональ туршилтын үр дүнг тайлбарлав.
+
+%-------------------------------------------------------------------------------
+\section{Системийн архитектурын зохиомж}
+\paragraph{} Программ хангамжийн архитектур гэдэг нь системийн бүрэлдэхүүн хэсгүүд, тэдгээрийн гадаад шинж чанар болон хоорондын харилцааг тодорхойлсон бүтэц юм \cite{bass2012}. Систем нь Next.js дээр суурилсан нэг төсөл бөгөөд хэрэглэгчийн интерфейс болон серверийн логикийг нэг хэлээр (TypeScript) хөгжүүлнэ. Зураг \ref{fig:architecture}-д системийг Frontend, Backend гэсэн хоёр үндсэн давхаргад хуваан, тэдгээрийн өгөгдлийн сан, файлын сан болон гадаад үйлчилгээтэй харилцах байдлыг харуулав.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=\textwidth]{Figures/chapter3/architecture.png}
+    \caption{Системийн архитектурын загвар}
+    \label{fig:architecture}
+\end{figure}
+
+\paragraph{Frontend давхарга:} Frontend хэсэг нь хэрэглэгчтэй шууд харилцах интерфейсийг хариуцна. Уг давхарга нь дараах технологид суурилна.
+\begin{itemize}
+    \item \textbf{Next.js} ашиглан хуудсыг сервер талд үүсгэж (SSR), React бүрэлдэхүүнээр интерфейсийг бүтээнэ. Ингэснээр байгууллагын хуудас хайлтын системд олдоно;
+    \item \textbf{Tailwind CSS} ашиглан интерфейсийн өнгө, байрлал, гар утасны дэлгэцэнд тохирох загварыг нэг стандартаар хэрэгжүүлнэ;
+    \item \textbf{Auth.js} ашиглан утасны дугаар болон SMS кодоор нэвтэрсэн хэрэглэгчийн сешнийг удирдана.
+\end{itemize}
+
+\paragraph{Backend давхарга:} Backend хэсэг нь системийн үндсэн логик, өгөгдлийн боловсруулалт, аюулгүй байдлыг хариуцна. Уг давхарга нь дараах байдлаар зохион байгуулагдана.
+\begin{itemize}
+    \item \textbf{Next.js API Routes} ашиглан REST API хэлбэрийн хүсэлт хүлээн авна;
+    \item \textbf{Middleware} нь хэрэглэгчийн сешн, эрхийн түвшинг (Хэрэглэгч, Байгууллагын төлөөлөгч, Админ) шалгаж, нэг дугаараас SMS код хэт олон удаа хүсэхээс сэргийлж хүсэлтийн хурдыг хязгаарлана;
+    \item REST API хүсэлтийг controller давхарга руу дамжуулж, service давхаргаар логик боловсруулагдана.
+\end{itemize}
+
+\paragraph{Controller:} Controller нь frontend-ээс ирсэн хүсэлтийг хүлээн авч, оролтын өгөгдлийг шалган, тохирох service рүү дамжуулна. Архитектурын зурагт controller-уудыг нэвтрэлт, байгууллага, үнэлгээ, хүсэлт, админ гэсэн таван бүлгээр харуулсан бөгөөд тэдгээрийг зохиомжийн класс диаграммд дэлгэрэнгүй задалсан.
+
+\paragraph{Service:} Service нь системийн бизнес логикийг хэрэгжүүлнэ. Нэвтрэлтийн service утасны дугаарыг HMAC хэшээр хадгалж, SMS код илгээнэ. Үнэлгээний service агуулгын шүүлтүүрээр бичвэрийг шалгаж, жилд нэг удаагийн хязгаарыг хянана. Хүсэлтийн service байгууллагын баримтыг хадгалж, албан ёсны и-мэйлд код илгээнэ. Админы service шалгуурын жинг AHP аргаар тооцож, байгууллагын оноог тогтмол жишиг цэгтэй TOPSIS аргаар шинэчилнэ.
+
+\paragraph{Өгөгдлийн сан ба файлын сан:} Системийн өгөгдлийг \textbf{Supabase} үйлчилгээний \textbf{PostgreSQL} өгөгдлийн санд хадгалж, \textbf{Prisma ORM}-оор дамжуулан хандана. Байгууллагын улсын бүртгэлийн лавлагаа, итгэмжлэл зэрэг баримтыг Supabase Storage-ийн нийтэд хаалттай санд хадгалж, админ шийдвэр гаргасны дараа устгана.
+
+\paragraph{Гадаад үйлчилгээ:} Нэвтрэх кодыг SMS үйлчилгээгээр, байгууллагын албан ёсны и-мэйл хаягийн баталгаажуулах кодыг и-мэйл үйлчилгээгээр илгээнэ.
+
+%-------------------------------------------------------------------------------
+\section{Зохиомжийн шатны классын диаграмм}
+\paragraph{} Зохиомжийн шатны класс диаграммыг Бүлэг \ref{Chapter2}-ын шинжилгээний класс диаграмм дээр тулгуурлан, классуудыг хэрэглэгчтэй харьцах (boundary), удирдах (control), өгөгдөл хадгалах (entity) гэсэн гурван төрөлд хуваан боловсруулав \cite{jacobson1992}. Boundary классууд нь туршилтын загварын дэлгэцүүдэд, control классууд нь шинжилгээний шатны үйлдлүүдэд, entity классууд нь өгөгдлийн сангийн хүснэгтүүдэд харгалзана. Entity класс бүр аттрибут, байгуулагч (constructor), аттрибут тус бүрийн get, set үйлдэлтэй. Харин id, createdAt зэрэг өөрчлөгдөх ёсгүй аттрибут зөвхөн get үйлдэлтэй. Зохиомжийн шатны класс диаграмм нь нийт 15 boundary, 11 control, 10 entity буюу 36 классаас бүрдэнэ.
+\begin{itemize}
+    \item Boundary буюу хэрэглэгчтэй харьцах класс
+    \begin{itemize}
+        \item LoginUI -- Утасны дугаар, SMS кодоор нэвтрэх;
+        \item SearchUI -- Байгууллага хайх, шүүх;
+        \item CompanyProfileUI -- Байгууллагын профайл, оноо, үнэлгээ, цалин, ярилцлага харах;
+        \item CompareUI -- Байгууллагуудыг харьцуулах;
+        \item ReviewFormUI -- Байгууллагын үнэлгээ оруулах;
+        \item SalaryFormUI -- Цалин, гэрээний нөхцөл оруулах;
+        \item InterviewFormUI -- Ярилцлагын туршлага оруулах;
+        \item MyContributionsUI -- Өөрийн оруулсан мэдээллийг засах, устгах;
+        \item AccountUI -- Бүртгэлийн мэдээлэл, бүртгэл устгах;
+        \item CompanyRequestUI -- Байгууллага бүртгүүлэх хүсэлт гаргах;
+        \item CompanyDashboardUI -- Байгууллагын мэдээлэл засах, үнэлгээнд хариу бичих;
+        \item AdminRequestsUI -- Байгууллагын хүсэлт шийдвэрлэх;
+        \item AdminModerationUI -- Маргаантай үнэлгээ шалгах;
+        \item AdminUsersUI -- Хэрэглэгчийн эрх хязгаарлах;
+        \item AdminCriteriaUI -- Шалгуурын жин, жишиг цэг тохируулах.
+    \end{itemize}
+    \item Control буюу удирдах класс
+    \begin{itemize}
+        \item UserController -- Нэвтрэлт, бүртгэл, зохиогчийн түлхүүр үүсгэх;
+        \item CompanyController -- Байгууллага хайх, профайл, харьцуулалт;
+        \item ReviewController -- Үнэлгээ хүлээн авах, засах, маргаантай болгох;
+        \item SalaryReportController -- Цалингийн мэдээлэл, статистик;
+        \item InterviewController -- Ярилцлагын туршлага;
+        \item CompanyResponseController -- Байгууллагын хариу, мэдээлэл засах;
+        \item CompanyRequestController -- Байгууллага бүртгүүлэх хүсэлт, баримт шалгах;
+        \item AdminController -- Хүсэлт, маргаантай үнэлгээ, хэрэглэгч удирдах;
+        \item CriterionController -- AHP жин, нийцлийн харьцаа тооцох;
+        \item ScoreCalculator -- Байесын дундаж, TOPSIS оноо тооцох;
+        \item ContentFilter -- Бичвэрт хувийн мэдээлэл, хориотой үг илрүүлэх.
+    \end{itemize}
+    \item Entity буюу өгөгдөл хадгалах класс
+    \begin{itemize}
+        \item User, Company, Review, ReviewRating, Criterion, SalaryReport, InterviewExperience, CompanyResponse, CompanyRequest, BannedWord.
+    \end{itemize}
+\end{itemize}
+
+\paragraph{} Зураг \ref{fig:design-class}-д классуудын хоорондын холбоог харуулав. Boundary класс бүр нэг control класстай, control класс бүр өөрийн удирдах entity класстай 1 ба 0..* үржвэртэй холбогдоно. Байгууллага олон үнэлгээ, цалингийн мэдээлэл, ярилцлагын туршлагатай, үнэлгээ бүр долоон шалгуурын одтой (ReviewRating), хамгийн ихдээ нэг байгууллагын хариутай байна. ReviewController бичвэрийг ContentFilter-ээр шалгуулах ба ContentFilter нь хориотой үгсийн жагсаалтыг (BannedWord) ашиглана. Нэрээ нууцлах шаардлагын дагуу Review, SalaryReport, InterviewExperience классууд User класстай холбоогүй бөгөөд зөвхөн authorKey аттрибутаар зохиогчийг ялгана.
+
+\begin{sidewaysfigure}
+    \centering
+    \includegraphics[width=\textheight]{Figures/chapter3/design-class.png}
+    \caption{Зохиомжийн шатны класс диаграмм}
+    \label{fig:design-class}
+\end{sidewaysfigure}
+
+%-------------------------------------------------------------------------------
+\section{Зохиомжийн шатны дарааллын диаграмм}
+\paragraph{} Зохиомжийн шатны дарааллын диаграммд шинжилгээний шатных дээр boundary болон entity төрлийн амьдралын шугам нэмэгдэж, мессеж бүр зохиомжийн класс диаграммын үйлдэлтэй харгалзана. Зураг \ref{fig:design-seq-uc04}-д системийн хамгийн чухал юзкейс болох ``Байгууллагыг үнэлж тайлбарлах'' (UC-04)-ын дарааллыг харуулав.
+
+\paragraph{} Хэрэглэгч ReviewFormUI дэлгэцэнд шалгуурын од, давуу ба сул талаа оруулж илгээнэ. ReviewFormUI нь UserController-оор хэрэглэгчийн эрх хаагдаагүйг шалгаж, зохиогчийн түлхүүрийг авна. ReviewController өгөгдлийг шалгаж, жилийн хязгаарыг хянаад, 12 сарын дотор өмнөх үнэлгээтэй бол түүнийг архивлана. Дараа нь ContentFilter бичвэрийг шалгаж, Review объект үүснэ. Зөрчил илэрвэл үнэлгээ маргаантай төлөвтэй болж, хэрэглэгчид ``Админ шалгасны дараа нийтлэгдэнэ'' гэсэн мэдэгдэл очно. Эс бөгөөс үнэлгээ нийтлэгдэж, ScoreCalculator шалгуурын жин болон байгууллагын нийтлэгдсэн үнэлгээнүүдийг уншин, Байесын дундаж, жигнэсэн нормчлол, жишиг цэг хүртэлх зай, ойролцоо байдлыг тооцож, Company объектын оноог шинэчилнэ.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=\textwidth]{Figures/chapter3/design-seq-uc04.png}
+    \caption{Байгууллагыг үнэлж тайлбарлах зохиомжийн дарааллын диаграмм}
+    \label{fig:design-seq-uc04}
+\end{figure}
+
+%-------------------------------------------------------------------------------
+\section{Өгөгдлийн сангийн зохиомж}
+\label{sec:db-design}
+\paragraph{} ER (Entity-Relationship) диаграмм нь системд хадгалагдах объект буюу entity, тэдгээрийн шинж чанар, хоорондын холбоог дүрсэлж, харилцаат өгөгдлийн санг зохион бүтээхэд ашиглагддаг загвар юм \cite{chen1976}. Системийн өгөгдлийн санг PostgreSQL дээр 10 хүснэгтээр зохион байгуулсныг Зураг \ref{fig:erd}-д харуулав. Хүснэгт бүр id үндсэн түлхүүртэй бөгөөд review\_ratings хүснэгт нь review\_id, criterion\_id хоёроос бүрдсэн нийлмэл түлхүүртэй.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=\textwidth]{Figures/chapter3/erd.png}
+    \caption{Системийн өгөгдлийн сангийн ерөнхий схем}
+    \label{fig:erd}
+\end{figure}
+
+\begin{longtable}{|p{4.4cm}|p{10.0cm}|}
+    \caption{Өгөгдлийн сангийн хүснэгтүүд}
+    \label{table:db-tables}\\ \hline
+    \textbf{Хүснэгт} & \textbf{Агуулга} \\ \hline
+    \endfirsthead
+    \hline
+    \textbf{Хүснэгт} & \textbf{Агуулга} \\ \hline
+    \endhead
+    users & Хэрэглэгч. Утасны дугаарыг зөвхөн HMAC хэш (phone\_hash) хэлбэрээр хадгална. role нь USER, COMPANY\_REP, ADMIN утгатай, company\_id нь төлөөлөгчийн төлөөлж буй байгууллага. \\ \hline
+    companies & Байгууллагын профайл. overall\_score, review\_count нь тооцоолсон оноог хадгална. \\ \hline
+    reviews & Байгууллагын үнэлгээ: давуу, сул тал, нэрээ нууцлах эсэх, төлөв (PUBLISHED, DISPUTED, INVALID, ARCHIVED). \\ \hline
+    review\_ratings & Үнэлгээ бүрийн долоон шалгуурын од (1--5). Үнэлгээ ба шалгуурын олон-олон холбоог задлана. \\ \hline
+    criteria & Ш1--Ш7 шалгуур, AHP-аар тооцсон жин, TOPSIS-ийн идеал (5) ба анти-идеал (1) цэг. \\ \hline
+    salary\_reports & Цалин, гэрээний нөхцөл (туршилтын хугацаа, торгуулийн заалт гэх мэт). Үргэлж нэрээ нууцална. \\ \hline
+    interview\_experiences & Ярилцлагын шат, асуулт, хүндийн зэрэг, үр дүн. \\ \hline
+    company\_responses & Байгууллагын төлөөлөгчийн үнэлгээнд бичсэн нээлттэй хариу. Нэг үнэлгээнд хамгийн ихдээ нэг. \\ \hline
+    company\_requests & Байгууллага бүртгүүлэх хүсэлт: лавлагаа, эрх олгосон баримт, албан и-мэйлийн баталгаажуулалт, админы шийдвэр. \\ \hline
+    banned\_words & Агуулгын шүүлтүүрийн хориотой үгсийн жагсаалт. \\ \hline
+\end{longtable}
+
+\paragraph{} Нэрээ нууцлалтыг хангахын тулд reviews, salary\_reports, interview\_experiences хүснэгтүүд users хүснэгттэй гадаад түлхүүрээр холбогдоогүй. Оронд нь $\mathrm{HMAC}(\mathrm{userId}, \mathrm{companyId})$ утгыг author\_key баганад хадгална. Ингэснээр өгөгдлийн сан алдагдсан ч мэдээллийг хэн оруулсныг тогтоох боломжгүй, харин системд жилд нэг удаагийн хязгаарыг шалгах, хэрэглэгч өөрийн оруулсан мэдээллийг засах боломж хадгалагдана. Байгууллагын хүсэлтийн баримтын файлыг шийдвэр гарсны дараа устгаж, холбоосыг хоосолно.
+
+%-------------------------------------------------------------------------------
+\section{Хэрэглэгчийн интерфейсийн загвар}
+\label{sec:ui-prototype}
+\paragraph{} Системийн туршилтын загвар (prototype) нь хөгжүүлэлт эхлэхээс өмнө дэлгэцийн бүтэц, хэрэглэгчийн шилжих урсгалыг шалгах зорилготой. Загварыг Figma хэрэгслээр боловсруулсан бөгөөд дэлгэц бүр зохиомжийн класс диаграммын boundary класст харгалзана. Хэрэглэгчийн судалгаанд оролцогчид мэдээллийг хурдан, ойлгомжтой авахыг илүүд үзсэн тул дэлгэцийг энгийн бүтэцтэй, өгөгдлийг түрүүнд харуулахаар зохион бүтээв.
+
+\paragraph{}\textbf{Үндсэн дэлгэцүүд:}
+\begin{enumerate}
+    \item Нүүр хуудас -- Байгууллага, цалин, ярилцлагаар хайх талбар, түгээмэл байгууллагуудын жагсаалт.
+    \begin{figure}[H]
+        \centering
+        \includegraphics[width=0.85\textwidth]{Figures/chapter3/prototype/home.png}
+        \caption{Нүүр хуудас}
+        \label{fig:proto-home}
+    \end{figure}
+    \item Хайлтын үр дүн -- Салбар, байршил, оноогоор шүүх, харьцуулах байгууллага сонгох.
+    \begin{figure}[H]
+        \centering
+        \includegraphics[width=0.85\textwidth]{Figures/chapter3/prototype/search.png}
+        \caption{Хайлтын үр дүн}
+        \label{fig:proto-search}
+    \end{figure}
+    \item Байгууллагын хуудас -- Нийт оноо, Ш1--Ш7 шалгуурын оноо, үнэлгээ, цалингийн муж, ярилцлагын туршлага. 5-аас цөөн мэдээлэлтэй бол тоог харуулахгүй.
+    \begin{figure}[H]
+        \centering
+        \includegraphics[width=0.85\textwidth]{Figures/chapter3/prototype/company.png}
+        \caption{Байгууллагын хуудас}
+        \label{fig:proto-company}
+    \end{figure}
+    \item Нэвтрэх цонх -- Утасны дугаар оруулж, SMS-ээр ирсэн кодоор нэвтрэх.
+    \begin{figure}[H]
+        \centering
+        \includegraphics[width=0.85\textwidth]{Figures/chapter3/prototype/login.png}
+        \caption{Нэвтрэх цонх}
+        \label{fig:proto-login}
+    \end{figure}
+    \item Үнэлгээ оруулах маягт -- Долоон шалгуурыг 1--5 одоор үнэлэх, давуу ба сул тал бичих, нэрээ нууцлах эсэхийг сонгох.
+    \begin{figure}[H]
+        \centering
+        \includegraphics[width=0.85\textwidth]{Figures/chapter3/prototype/review-form.png}
+        \caption{Үнэлгээ оруулах маягт}
+        \label{fig:proto-review}
+    \end{figure}
+    \item Байгууллага бүртгүүлэх хүсэлт -- Улсын бүртгэлийн лавлагаа, эрх олгосон баримт хавсаргах, албан ёсны и-мэйл баталгаажуулах.
+    \begin{figure}[H]
+        \centering
+        \includegraphics[width=0.85\textwidth]{Figures/chapter3/prototype/company-request.png}
+        \caption{Байгууллага бүртгүүлэх хүсэлт}
+        \label{fig:proto-request}
+    \end{figure}
+    \item Байгууллагын самбар -- Байгууллагын мэдээлэл засах, үнэлгээнд хариу бичих.
+    \begin{figure}[H]
+        \centering
+        \includegraphics[width=0.85\textwidth]{Figures/chapter3/prototype/company-dashboard.png}
+        \caption{Байгууллагын самбар}
+        \label{fig:proto-dashboard}
+    \end{figure}
+    \item Админы самбар -- Байгууллагын хүсэлт, маргаантай үнэлгээ, хэрэглэгч, шалгуурын жинг удирдах.
+    \begin{figure}[H]
+        \centering
+        \includegraphics[width=0.85\textwidth]{Figures/chapter3/prototype/admin.png}
+        \caption{Админы самбар}
+        \label{fig:proto-admin}
+    \end{figure}
+\end{enumerate}
+
+%-------------------------------------------------------------------------------
+\section{Ажил олгогч байгууллагын үнэлгээний оноо тооцоолох алгоритмын хэрэгжүүлэлт}
+\label{sec:scoring-impl}
+\paragraph{} Agile аргачлалын хоёрдугаар давталтын дагуу системийн хамгийн эрсдэлтэй хэсэг болох онооны алгоритмыг эхэлж хэрэгжүүлэв. Алгоритмыг TypeScript хэлээр бичиж, вэб програмын scoring хавтсанд бие даасан модуль болгон байршуулсан. Модуль нь өгөгдлийн сан, сүлжээ зэрэг гадаад хамааралгүй цэвэр функцуудаас бүрдэх тул тусад нь туршихад хялбар бөгөөд зохиомжийн класс диаграммын ScoreCalculator, CriterionController классуудын үйлдлийг хэрэгжүүлнэ. Модулийн файлуудыг Хүснэгт \ref{table:scoring-files}-д үзүүлэв.
+
+\begin{table}[H]
+    \centering
+    \begin{tabular}{|l|p{10.4cm}|}
+        \hline
+        \textbf{Файл} & \textbf{Агуулга} \\ \hline
+        criteria.ts & Долоон шалгуур, үнэлгээний хуваарь (1--5), судалгааны дундаж, $c = 5$, $k = 5$ тогтмолууд \\ \hline
+        ahp.ts & Хос харьцуулалтын матриц шалгах, судалгааны дунджаас байгуулах, жин ба нийцлийн харьцаа тооцох \\ \hline
+        bayes.ts & Байесын дундаж \\ \hline
+        topsis.ts & Тогтмол жишиг цэгтэй TOPSIS, харьцуулах зорилготой сонгодог TOPSIS, од руу хөрвүүлэх \\ \hline
+        company-score.ts & Нэг байгууллагын үнэлгээнээс оноо гаргах бүрэн дамжлага \\ \hline
+        scoring.test.ts & 17 нэгжийн тест \\ \hline
+        experiment.ts & Туршилтын өгөгдөл дээрх тооцоолол \\ \hline
+    \end{tabular}
+    \caption{Онооны модулийн файлууд}
+    \label{table:scoring-files}
+\end{table}
+
+\paragraph{AHP аргаар жин тооцох}
+\paragraph{} Шалгуурын жинг хос харьцуулалтын матрицын хамгийн их хувийн утгад харгалзах хувийн вектороор олно. Хувийн векторыг зэрэгт итерацийн аргаар тооцно: тэнцүү жингээс эхлэн матрицаар үржүүлж, нийлбэрээр нь хуваах үйлдлийг дараалсан хоёр векторын зөрүү $10^{-12}$-оос бага болох хүртэл давтана. Дараа нь $\lambda_{max}$, $CI$, $CR$-ийг Бүлэг \ref{Chapter1}-д тайлбарласан томьёогоор тооцно. Админ матрицыг өөрчлөхөд validateMatrix функц матриц квадрат, диагональ нь 1, бүх элемент эерэг, $a_{ij} a_{ji} = 1$ эсэхийг шалгаж, алдаатай оролтыг тооцоололд оруулахгүй.
+
+\begin{lstlisting}[caption={AHP жин ба нийцлийн харьцаа тооцох функц (ahp.ts)}, label={lst:ahp}, basicstyle=\footnotesize\ttfamily]
+export const fromMeans = (means: number[]): Matrix =>
+  means.map((mi) => means.map((mj) => mi / mj));
+
+export function ahp(m: Matrix, maxIter = 1000, tol = 1e-12): AhpResult {
+  validateMatrix(m);
+  const n = m.length;
+  let w = Array(n).fill(1 / n);
+  for (let iter = 0; iter < maxIter; iter++) {
+    const next = m.map((row) => row.reduce((s, v, j) => s + v * w[j], 0));
+    const sum = next.reduce((a, b) => a + b, 0);
+    const normed = next.map((v) => v / sum);
+    const diff = normed.reduce(
+      (d, v, i) => Math.max(d, Math.abs(v - w[i])), 0);
+    w = normed;
+    if (diff < tol) break;
+  }
+  const mw = m.map((row) => row.reduce((s, v, j) => s + v * w[j], 0));
+  const lambdaMax = mw.reduce((s, v, i) => s + v / w[i], 0) / n;
+  const ci = n > 2 ? (lambdaMax - n) / (n - 1) : 0;
+  const ri = RANDOM_INDEX[n - 1];
+  const cr = ri === 0 ? 0 : Math.max(ci / ri, 0);
+  return { weights: w, lambdaMax, ci, cr, consistent: cr < CR_THRESHOLD };
+}
+\end{lstlisting}
+
+\paragraph{} Хэрэглэгчийн судалгааны дунджаас байгуулсан матрицад функцийг ажиллуулахад $\lambda_{max} = 7.0000$, $CR = 0$ гарч, жин Бүлэг \ref{Chapter1}-д тооцсон утгатай (0.151, 0.149, 0.139, 0.143, 0.143, 0.130, 0.145) яг таарав.
+
+\paragraph{Байесын дундаж}
+\paragraph{} Шалгуур тус бүрийн дундажийг сайтын дундаж $\mu_j$ болон тэгшитгэлийн хүч $c = 5$-аар тооцно. Үнэлгээгүй байгууллагын хувьд функц сайтын дунджийг буцаана.
+
+\begin{lstlisting}[caption={Байесын дундаж (bayes.ts)}, label={lst:bayes}, basicstyle=\footnotesize\ttfamily]
+export function bayesianAverage(
+  ratings: number[], siteAverage: number, c = BAYES_C,
+): number {
+  const sum = ratings.reduce((a, b) => a + b, 0);
+  return (c * siteAverage + sum) / (c + ratings.length);
+}
+\end{lstlisting}
+
+\paragraph{Тогтмол жишиг цэгтэй TOPSIS}
+\paragraph{} Шалгуурын дундаж бүрийг $A^- = 1$, $A^+ = 5$ хязгаараар нормчилж, AHP жингээр үржүүлнэ. Нормчилсны дараа идеал цэг нь $w_j$, анти-идеал цэг нь 0 тул тэдгээр хүртэлх зайг шууд тооцно. Тооцоололд зөвхөн тухайн байгууллагын утга ба жин орох тул нэг байгууллагын оноо бусад байгууллагаас хамаарахгүй.
+
+\begin{lstlisting}[caption={Тогтмол жишиг цэгтэй TOPSIS (topsis.ts)}, label={lst:topsis}, basicstyle=\footnotesize\ttfamily]
+export function fixedTopsis(
+  values: number[], weights: number[],
+  min = RATING_MIN, max = RATING_MAX,
+): number {
+  if (values.length !== weights.length) throw new Error("Length mismatch");
+  checkWeights(weights);
+  let dPlus = 0;
+  let dMinus = 0;
+  values.forEach((x, j) => {
+    const r = (Math.min(Math.max(x, min), max) - min) / (max - min);
+    const v = weights[j] * r;
+    dPlus += (v - weights[j]) ** 2;
+    dMinus += v ** 2;
+  });
+  dPlus = Math.sqrt(dPlus);
+  dMinus = Math.sqrt(dMinus);
+  return dPlus + dMinus === 0 ? 0 : dMinus / (dPlus + dMinus);
+}
+
+export const toStars = (c: number): number =>
+  RATING_MIN + (RATING_MAX - RATING_MIN) * c;
+\end{lstlisting}
+
+\paragraph{Бүрэн дамжлага}
+\paragraph{} scoreCompany функц дээрх алхмуудыг нэгтгэнэ. Зөвхөн нийтлэгдсэн (PUBLISHED) үнэлгээг тооцож, маргаантай, хүчингүй болон архивласан үнэлгээг оруулахгүй. 5-аас цөөн үнэлгээтэй байгууллагын оноог тооцсон ч visible утгыг false болгож, вэб хуудсанд ``Мэдээлэл хангалтгүй'' гэж харуулна.
+
+\begin{lstlisting}[caption={Байгууллагын оноо тооцох дамжлага (company-score.ts)}, label={lst:company-score}, basicstyle=\footnotesize\ttfamily]
+export function scoreCompany(
+  reviews: ReviewInput[], siteAverages: Ratings,
+  weights: number[], c = BAYES_C,
+): CompanyScore {
+  const published = reviews.filter((r) => r.status === "PUBLISHED");
+  const averages = Object.fromEntries(
+    CRITERIA.map((k) => [
+      k,
+      bayesianAverage(published.map((r) => r.ratings[k]), siteAverages[k], c),
+    ]),
+  ) as Ratings;
+  const closeness = fixedTopsis(toVector(averages), weights);
+  return {
+    reviewCount: published.length,
+    visible: published.length >= MIN_REVIEWS_TO_SHOW,
+    averages,
+    closeness,
+    stars: toStars(closeness),
+  };
+}
+\end{lstlisting}
+
+\paragraph{} Нэг байгууллагын оноо тооцоход $R$ үнэлгээ, $n$ шалгуураар нэг удаа гүйх тул тооцооллын төвөгшил $O(Rn)$, TOPSIS алхам $O(n)$ байна. Тогтмол жишиг цэгтэй тул нэг үнэлгээ нийтлэгдэхэд зөвхөн тухайн байгууллагын оноог дахин тооцоход хангалттай. Сонгодог TOPSIS-д идеал цэг өөрчлөгдөж болох тул бүх байгууллагыг дахин тооцох шаардлагатай болдог.
+
+%-------------------------------------------------------------------------------
+\section{Үнэлгээний алгоритмын туршилт ба үр дүнгийн шинжилгээ}
+\paragraph{} Нэгжийн тест нь программын хамгийн жижиг бүрэлдэхүүн хэсэг буюу функц, классыг бусад хэсгээс тусгаарлан, мэдэгдэж буй оролтод хүлээгдэж буй гаралт өгч байгаа эсэхийг шалгадаг \cite{myers2011}. Онооны модулийг Vitest тестийн хүрээгээр шалгав \cite{vitest}. Тестүүд нь гараар тооцоолж болох хариутай жишээ болон алгоритмд шаардлагатай шинж чанаруудыг шалгана. Бүх 17 тестийг Хүснэгт \ref{table:unit-tests}-д жагсаав.
+
+\begin{longtable}{|c|p{6.2cm}|p{5.6cm}|c|}
+    \caption{Онооны модулийн нэгжийн тестүүд}
+    \label{table:unit-tests}\\ \hline
+    \textbf{№} & \textbf{Тест} & \textbf{Хүлээгдэж буй үр дүн} & \textbf{Дүн} \\ \hline
+    \endfirsthead
+    \hline
+    \textbf{№} & \textbf{Тест} & \textbf{Хүлээгдэж буй үр дүн} & \textbf{Дүн} \\ \hline
+    \endhead
+    \multicolumn{4}{|l|}{\textbf{AHP}} \\ \hline
+    1 & Төгс нийцтэй матриц, $w = (0.5, 0.3, 0.2)$ & Жинг сэргээнэ, $CR = 0$ & Тэнцсэн \\ \hline
+    2 & Сурах бичгийн $3 \times 3$ жишээ & $w = (0.637, 0.258, 0.105)$, $\lambda_{max} = 3.0385$, $CR = 0.033$ & Тэнцсэн \\ \hline
+    3 & Мөчлөгтэй (A$>$B$>$C$>$A) матриц & Нийцгүй гэж тэмдэглэнэ & Тэнцсэн \\ \hline
+    4 & Судалгааны дунджаас байгуулсан матриц & $CR = 0$, жин 0.151, 0.149, 0.139, 0.143, 0.143, 0.130, 0.145 & Тэнцсэн \\ \hline
+    5 & Урвуу тэгш хэмгүй матриц & Алдаа шиднэ & Тэнцсэн \\ \hline
+    \multicolumn{4}{|l|}{\textbf{Байесын дундаж}} \\ \hline
+    6 & Ганц 5 одтой үнэлгээ, $\mu = 3$ & 3.33 & Тэнцсэн \\ \hline
+    7 & 100 ширхэг 5 одтой үнэлгээ & 4.9-өөс их & Тэнцсэн \\ \hline
+    8 & Үнэлгээгүй байгууллага & Сайтын дундаж & Тэнцсэн \\ \hline
+    \multicolumn{4}{|l|}{\textbf{Тогтмол жишиг цэгтэй TOPSIS}} \\ \hline
+    9 & Бүх шалгуураар 5, 1, 3 & $C = 1$, $0$, $0.5$ & Тэнцсэн \\ \hline
+    10 & Од руу хөрвүүлэх & $C = 0$ үед 1 од, $C = 1$ үед 5 од & Тэнцсэн \\ \hline
+    11 & Ш1 (жин 0.151) ба Ш6 (жин 0.130)-г тус бүр 3-аас 5 болгох & Ш1 өссөн нь өндөр оноотой & Тэнцсэн \\ \hline
+    12 & Нийлбэр нь 1 биш жин & Алдаа шиднэ & Тэнцсэн \\ \hline
+    \multicolumn{4}{|l|}{\textbf{Эрэмбэ солигдох асуудал}} \\ \hline
+    13 & Сонгодог TOPSIS-д гурав дахь байгууллага нэмэх & A$>$B байснаа B$>$A болно & Тэнцсэн \\ \hline
+    14 & Тогтмол жишиг цэгтэй TOPSIS & A $= 0.383$, B $= 0.500$ хэвээр & Тэнцсэн \\ \hline
+    \multicolumn{4}{|l|}{\textbf{Бүрэн дамжлага}} \\ \hline
+    15 & 5-аас цөөн үнэлгээтэй байгууллага & Оноог харуулахгүй & Тэнцсэн \\ \hline
+    16 & 2 төгс үнэлгээ ба 40 ширхэг 4.5 үнэлгээ & 40 үнэлгээтэй нь өндөр оноотой & Тэнцсэн \\ \hline
+    17 & Маргаантай, хүчингүй, архивласан үнэлгээ & Оноонд тооцохгүй & Тэнцсэн \\ \hline
+\end{longtable}
+
+\paragraph{} Тестийг npm test командаар ажиллуулахад бүх тест амжилттай тэнцэв.
+
+\begin{lstlisting}[caption={Нэгжийн тестийн гаралт}, label={lst:test-output}, numbers=none, basicstyle=\footnotesize\ttfamily]
+ RUN  v2.1.8
+
+ Test Files  1 passed (1)
+      Tests  17 passed (17)
+   Duration  270ms
+\end{lstlisting}
+
+\paragraph{Туршилтын өгөгдөл}
+\paragraph{} Систем одоогоор бодит хэрэглэгчийн үнэлгээгүй тул алгоритмын зан төлөвийг шалгах зорилгоор өөр өөр шинж чанартай таван байгууллагын нийт 102 үнэлгээ бүхий зохиомол өгөгдөл бэлтгэв (Хүснэгт \ref{table:test-companies}). Үнэлгээ бүрт тогтмол хэлбэлзэл нэмж үүсгэсэн тул туршилтыг experiment.ts програмаар давтан гүйцэтгэхэд ижил үр дүн гарна.
+
+\begin{table}[H]
+    \centering
+    \begin{tabular}{|c|c|p{11cm}|}
+        \hline
+        \textbf{Байгууллага} & \textbf{Үнэлгээ} & \textbf{Тодорхойлолт} \\ \hline
+        Б1 & 40 & Ихэнх шалгуураар сайн, ажлын ачаалал дунд зэрэг \\ \hline
+        Б2 & 2 & Бүх шалгуураар 5 од, гэхдээ ердөө 2 үнэлгээ \\ \hline
+        Б3 & 25 & Цалин өндөр, гэвч цалингаа хоцроож олгодог, гэрээ, ачаалал, удирдлага муу \\ \hline
+        Б4 & 20 & Бүх шалгуураар дунд зэрэг, тэнцвэртэй \\ \hline
+        Б5 & 15 & Ихэнх шалгуураар муу (2--3 од) \\ \hline
+    \end{tabular}
+    \caption{Туршилтын байгууллагууд}
+    \label{table:test-companies}
+\end{table}
+
+\paragraph{Туршилтын үр дүн}
+\paragraph{} Сайтын дундаж (бүх 102 үнэлгээний) нь Ш1--Ш7 шалгуураар (3.73, 3.70, 3.04, 2.65, 3.04, 3.53, 3.94) гарав. Судалгааны жинг ашиглан тооцсон үр дүнг Хүснэгт \ref{table:company-scores}-д үзүүлэв. ``Энгийн'' багана нь жингүй, тэгшитгэлгүй бүх одны дундаж бөгөөд харьцуулах зорилготой.
+
+\begin{table}[H]
+    \centering
+    \footnotesize
+    \setlength{\tabcolsep}{3pt}
+    \begin{tabular}{|c|c|c|c|c|c|c|c|c|c|c|c|c|}
+        \hline
+        \textbf{Байг.} & \textbf{Тоо} & \textbf{Энгийн} & \textbf{Ш1} & \textbf{Ш2} & \textbf{Ш3} & \textbf{Ш4} & \textbf{Ш5} & \textbf{Ш6} & \textbf{Ш7} & $C$ & \textbf{Од} & \textbf{Харуулах} \\ \hline
+        Б1 & 40 & 4.09 & 3.97 & 4.68 & 3.89 & 2.96 & 3.89 & 3.95 & 4.70 & 0.732 & 3.93 & Тийм \\ \hline
+        Б2 & 2 & 5.00 & 4.09 & 4.07 & 3.60 & 3.32 & 3.60 & 3.95 & 4.24 & 0.705 & 3.82 & Үгүй \\ \hline
+        Б3 & 25 & 2.83 & 4.62 & 2.28 & 2.17 & 2.11 & 2.17 & 3.92 & 3.16 & 0.484 & 2.94 & Тийм \\ \hline
+        Б4 & 20 & 3.29 & 3.15 & 3.94 & 3.01 & 2.93 & 3.01 & 3.11 & 3.99 & 0.576 & 3.30 & Тийм \\ \hline
+        Б5 & 15 & 2.29 & 2.43 & 3.17 & 2.26 & 2.16 & 2.26 & 2.38 & 3.24 & 0.398 & 2.59 & Тийм \\ \hline
+    \end{tabular}
+    \caption{Туршилтын байгууллагуудын Байесын дундаж ба оноо}
+    \label{table:company-scores}
+\end{table}
+
+\paragraph{} Үр дүнгээс дараах дүгнэлт гарна.
+\begin{itemize}
+    \item \textbf{Цөөн үнэлгээний хамгаалалт.} Б2-ын энгийн дундаж 5.00 боловч ердөө 2 үнэлгээтэй тул Байесын дундаж түүнийг сайтын дундаж руу татаж, 3.82 од болгосон. Мөн 5-аас цөөн үнэлгээтэй тул оноог хэрэглэгчид харуулахгүй;
+    \item \textbf{Олон шалгуурын тэнцвэр.} Б3 цалингийн түвшингээр (4.62) хамгийн өндөр боловч цалин цагт олгох, гэрээ, ачаалал, удирдлагын шалгуураар муу тул нийт оноо нь 2.94 гарч, тэнцвэртэй Б4-өөс (3.30) доогуур байна. Нэг шалгуурын өндөр үнэлгээ бусад шалгуурын муу байдлыг нөхөж чадахгүй;
+    \item \textbf{Хамгийн сайн ба муу.} Олон шалгуураар тогтвортой сайн Б1 хамгийн өндөр (3.93), олон шалгуураар муу Б5 хамгийн бага (2.59) оноо авсан нь хүлээлттэй нийцэж байна.
+\end{itemize}
+
+\paragraph{Эрэмбэ солигдох асуудлын шалгалт}
+\paragraph{} Хоёр шалгуур, тэнцүү жин (0.5, 0.5)-тэй A $= (3, 2)$, B $= (5, 1)$ байгууллага дээр C $= (2, 5)$ байгууллага нэмэгдэх жишээг Хүснэгт \ref{table:rank-reversal}-д үзүүлэв. Сонгодог TOPSIS-д A, B хоёрын үнэлгээ өөрчлөгдөөгүй ч C нэмэгдсэний улмаас тэдний эрэмбэ солигдсон. Тогтмол жишиг цэгтэй TOPSIS-д A, B-ийн оноо C байгаа эсэхээс үл хамааран 0.383, 0.500 хэвээр байна.
+
+\begin{table}[H]
+    \centering
+    \begin{tabular}{|l|c|c|c|l|}
+        \hline
+        \textbf{Арга, олонлог} & \textbf{A} & \textbf{B} & \textbf{C} & \textbf{Эрэмбэ} \\ \hline
+        Сонгодог TOPSIS, \{A, B\} & 0.566 & 0.434 & -- & A $>$ B \\ \hline
+        Сонгодог TOPSIS, \{A, B, C\} & 0.277 & 0.400 & 0.600 & C $>$ B $>$ A \\ \hline
+        Тогтмол жишиг цэгтэй TOPSIS & 0.383 & 0.500 & 0.579 & C $>$ B $>$ A \\ \hline
+    \end{tabular}
+    \caption{Эрэмбэ солигдох асуудлын жишээ}
+    \label{table:rank-reversal}
+\end{table}
+
+\paragraph{Жингийн мэдрэмжийн шинжилгээ}
+\paragraph{} Жингийн сонголт эрэмбэд хэр нөлөөлөхийг шалгахын тулд ижил өгөгдлийг гурван өөр жингээр тооцов: тэнцүү жин ($1/7$), судалгааны AHP жин, Ш1-ийн жинг хоёр дахин өсгөж бусдыг нь дахин нормчилсон жин (Хүснэгт \ref{table:sensitivity}).
+
+\begin{table}[H]
+    \centering
+    \begin{tabular}{|l|c|c|c|c|c|l|}
+        \hline
+        \textbf{Жин} & \textbf{Б1} & \textbf{Б2} & \textbf{Б3} & \textbf{Б4} & \textbf{Б5} & \textbf{Эрэмбэ} \\ \hline
+        Тэнцүү & 3.92 & 3.81 & 2.93 & 3.29 & 2.58 & Б1 $>$ Б2 $>$ Б4 $>$ Б3 $>$ Б5 \\ \hline
+        Судалгааны AHP & 3.93 & 3.82 & 2.94 & 3.30 & 2.59 & Б1 $>$ Б2 $>$ Б4 $>$ Б3 $>$ Б5 \\ \hline
+        Ш1 хоёр дахин & 3.94 & 3.90 & 3.36 & 3.25 & 2.54 & Б1 $>$ Б2 $>$ Б3 $>$ Б4 $>$ Б5 \\ \hline
+    \end{tabular}
+    \caption{Жингийн өөр сонголтоор гарсан од ба эрэмбэ}
+    \label{table:sensitivity}
+\end{table}
+
+\paragraph{} Судалгааны жин бараг тэнцүү тул тэнцүү жинтэй харьцуулахад од 0.01-ээс илүү зөрөөгүй. Харин цалингийн жинг хоёр дахин өсгөхөд Б3 нь Б4-ийг гүйцэж түрүүлсэн. Эндээс эрэмбэ жингийн бага өөрчлөлтөд тогтвортой боловч нэг шалгуурт хэт их жин өгөхөд нэг талын сайн байгууллага дээшилдэг нь харагдаж байна. Иймээс шалгуурын жинг хэрэглэгчийн судалгаа болон мэргэжилтний үнэлгээнд үндэслэн тогтоох, өөрчлөхдөө нийцлийн харьцааг шалгах нь чухал юм.
+
+\paragraph{Гүйцэтгэлийн хурд}
+\paragraph{} Байгууллага бүр 50 үнэлгээтэй 1000 байгууллагын (нийт 50 000 үнэлгээ) оноог бүхэлд нь дахин тооцоход 19.3 мс, $7 \times 7$ матрицаас AHP жинг 1000 удаа тооцоход 11.1 мс зарцуулсан (Node.js 22). Энэ нь үнэлгээ нийтлэгдэх бүрт оноог шууд дахин тооцоход хангалттай хурдан тул тусгай кэш, арын процесс шаардлагагүй.
+
+%-------------------------------------------------------------------------------
+\section{Системийн үндсэн модулиудын хэрэгжүүлэлт}
+\label{sec:modules}
+\paragraph{} Онооны алгоритмыг шалгасны дараа Agile аргачлалын гурав, дөрөвдүгээр давталтаар системийн үлдсэн модулиудыг хөгжүүлэв. Системийг Next.js 16 (App Router), React 19, TypeScript, Tailwind CSS 4, Prisma ORM 7, Auth.js 5 технологиор нэг төсөл болгон хэрэгжүүлсэн бөгөөд генерацлагдсан кодоос бусад эх код нь TypeScript хэл дээр ойролцоогоор 4 070 мөр байна. Төслийн хавтасны бүтэц болон хавтас бүр зохиомжийн класс диаграммын аль классыг хэрэгжүүлж байгааг Хүснэгт \ref{table:project-structure}-д үзүүлэв.
+
+\begin{longtable}{|L{3.4cm}|L{5.6cm}|L{4.6cm}|}
+    \caption{Төслийн хавтасны бүтэц ба зохиомжийн классын харгалзаа}
+    \label{table:project-structure}\\ \hline
+    \textbf{Хавтас, файл} & \textbf{Агуулга} & \textbf{Зохиомжийн класс} \\ \hline
+    \endfirsthead
+    \hline
+    \textbf{Хавтас, файл} & \textbf{Агуулга} & \textbf{Зохиомжийн класс} \\ \hline
+    \endhead
+    src/app/ & 14 хуудас: нүүр, хайлт, байгууллагын хуудас, үнэлгээ, цалин, ярилцлагын маягт, харьцуулалт, нэвтрэх, миний бүртгэл, байгууллагын самбар, бүртгүүлэх хүсэлт, админ, тусламж & Boundary (LoginUI, SearchUI, CompanyProfileUI, \ldots, Admin*UI) \\ \hline
+    src/app/actions/ auth.ts & SMS код илгээх, код шалгаж нэвтрэх, гарах & UserController \\ \hline
+    src/app/actions/ contribute.ts & Үнэлгээ, цалин, ярилцлага хүлээн авах, засах & ReviewController, SalaryReport\-Controller, Interview\-Controller \\ \hline
+    src/app/actions/ account.ts & Өөрийн мэдээллийг устгах, нэрээ нууцлах эсэхийг өөрчлөх, бүртгэл устгах & UserController \\ \hline
+    src/app/actions/ business.ts & Байгууллага бүртгүүлэх хүсэлт, мэдээлэл засах, үнэлгээнд хариу бичих & Company\-Request\-Controller, Company\-Response\-Controller \\ \hline
+    src/app/actions/ admin.ts & Хүсэлт шийдвэрлэх, маргаантай мэдээлэл, хэрэглэгчийн эрх, шалгуурын жин, хориотой үг & AdminController, CriterionController \\ \hline
+    src/lib/scoring/ & AHP, Байесын дундаж, тогтмол жишиг цэгтэй TOPSIS (\ref{sec:scoring-impl}-р хэсэг) & ScoreCalculator, CriterionController \\ \hline
+    src/lib/scores.ts & Онооны модулийг өгөгдлийн сантай холбох, цалингийн статистик & ScoreCalculator \\ \hline
+    src/lib/filter.ts & Дүрэмд суурилсан агуулгын шүүлтүүр & ContentFilter \\ \hline
+    src/lib/crypto.ts, session.ts, rate-limit.ts & HMAC хэш, зохиогчийн түлхүүр, гарын үсэгтэй токен, эрхийн шалгалт, хүсэлтийн хязгаар & Нэвтрэлт, аюулгүй байдал \\ \hline
+    src/lib/sms.ts, storage.ts & SMS, и-мэйл илгээх; хувийн болон нийтийн файлын сан & Гадаад үйлчилгээ \\ \hline
+    src/components/ & Од, онооны мөр, таб, маягтын товч зэрэг дахин ашиглагдах бүрэлдэхүүн & Boundary \\ \hline
+    prisma/ & Өгөгдлийн сангийн схем, migration, туршилтын өгөгдөл үүсгэх скрипт & Entity \\ \hline
+\end{longtable}
+
+\paragraph{} Зохиомжид controller давхаргыг REST API хэлбэрээр тусгасан боловч хэрэгжүүлэлтэд Next.js-ийн Server Action буюу серверийн үйлдлийг ашиглав. Маягтыг илгээхэд серверт байрлах функц шууд дуудагдах тул тусдаа API зам, хүсэлт задлах код бичих шаардлагагүй, маягтын өгөгдөл болон хариуны төрөл TypeScript-ээр шалгагдана. Route Handler-ийг зөвхөн Auth.js-ийн нэвтрэлтийн зам болон админы баримт татах (/admin/files) замд ашигласан. Эрхийн шалгалтыг нэг Middleware-д төвлөрүүлэхийн оронд хуудас бүрийн эхэнд requireRole, server action бүрийн эхэнд userForAction функцээр хийсэн. Ингэснээр өгөгдөлд хандах цэг бүр өөрөө эрхээ шалгах тул аль нэг замыг шалгахаа мартах эрсдэл буурна.
+
+\subsection{Нэвтрэлтийн модуль}
+\paragraph{} Нэвтрэлт хоёр алхамтай. Эхний алхамд хэрэглэгч утасны дугаараа оруулахад систем дугаарыг 8 оронтой хэлбэрт оруулж шалгаад, нэг дугаараас цагт 5-аас олон код хүсээгүй эсэхийг хянана. Дараа нь 6 оронтой санамсаргүй код үүсгэж SMS-ээр илгээнэ. Нэг удаагийн кодыг өгөгдлийн санд хадгалахгүй: дугаарын хэш, кодын хэш, хүчинтэй хугацааг (5 минут) серверийн нууц түлхүүрээр гарын үсэг зурсан токенд хийж, хөтөч рүү буцаана (Код \ref{lst:request-code}).
+
+\begin{lstlisting}[caption={SMS код илгээх үйлдэл (actions/auth.ts, мессежийн бичвэрийг товчлов)}, label={lst:request-code}, basicstyle=\footnotesize\ttfamily]
+export async function requestCode(_: LoginState, form: FormData) {
+  const phone = normalizePhone(String(form.get("phone") ?? ""));
+  if (!phone) return { step: "phone", error: "..." };
+  const hash = phoneHash(phone);
+  if (!allow(`sms:${hash}`, 5, 60 * 60 * 1000))   // 5 codes per hour
+    return { step: "phone", error: "..." };
+  const code = randomCode();                       // 6 digits
+  await sendSms(phone, `... ${code} ...`);
+  const token = signToken(
+    { p: hash, c: codeHash(hash, code), purpose: "login" }, 5 * 60);
+  return { step: "code", phone, token };
+}
+\end{lstlisting}
+
+\paragraph{} Хоёр дахь алхамд Auth.js-ийн Credentials provider токены гарын үсэг, хугацаа, кодын хэшийг шалгаж, токеныг дахин ашиглахаас сэргийлнэ. Амжилттай бол хэрэглэгчийг утасны дугаарын хэшээр нь хайж, байхгүй бол шинээр үүсгэнэ (Код \ref{lst:authorize}). Утасны дугаарыг зөвхөн HMAC-SHA256 хэш болон ``****1234'' гэж харуулах сүүлийн 4 оронгоор хадгална. Админы дугаарыг серверийн ADMIN\_PHONES тохиргоонд заана. Хөгжүүлэлтийн горимд SMS илгээхийн оронд кодыг дэлгэц болон терминалд харуулдаг хуурмаг (mock) SMS үйлчилгээ ажиллах бөгөөд бодит орчинд SMS\_PROVIDER тохиргоогоор SMS үйлчилгээ үзүүлэгчийн HTTP API руу илгээнэ.
+
+\begin{lstlisting}[caption={Код шалгаж нэвтрэх (auth.ts)}, label={lst:authorize}, basicstyle=\footnotesize\ttfamily]
+async authorize(credentials) {
+  const phone = normalizePhone(String(credentials.phone ?? ""));
+  const code = String(credentials.code ?? "").trim();
+  if (!phone || !/^\d{6}$/.test(code)) throw new InvalidCode();
+  const hash = phoneHash(phone);
+  const data = verifyToken<{ p: string; c: string; purpose: string }>(
+    String(credentials.token ?? ""));
+  if (!data || data.purpose !== "login" || data.p !== hash
+      || data.c !== codeHash(hash, code)) throw new InvalidCode();
+  if (!consumeOnce(String(credentials.token), 10 * 60 * 1000))
+    throw new InvalidCode();
+  const isAdmin = adminPhones().includes(phone);
+  const user = await db.user.upsert({
+    where: { phoneHash: hash },
+    create: { phoneHash: hash, phoneLast4: phone.slice(-4),
+              role: isAdmin ? "ADMIN" : "USER" },
+    update: isAdmin ? { role: "ADMIN" } : {},
+  });
+  return { id: user.id };
+}
+\end{lstlisting}
+
+\paragraph{} Утасны дугаарын хэш болон зохиогчийн түлхүүрийг ижил HMAC функцээр, өөр угтвартайгаар тооцно (Код \ref{lst:crypto}). Нууц түлхүүр зөвхөн серверийн HMAC\_SECRET орчны хувьсагчид байх тул өгөгдлийн сан алдагдсан ч дугаарыг хэшээс сэргээх, үнэлгээг хэрэглэгчтэй холбох боломжгүй.
+
+\begin{lstlisting}[caption={Утасны дугаарын хэш ба зохиогчийн түлхүүр (lib/crypto.ts)}, label={lst:crypto}, basicstyle=\footnotesize\ttfamily]
+const hmac = (data: string, key = secret()) =>
+  createHmac("sha256", key).update(data).digest("hex");
+
+export const phoneHash = (phone: string) => hmac(`phone:${phone}`);
+export const authorKey = (userId: string, companyId: string) =>
+  hmac(`author:${userId}:${companyId}`);
+\end{lstlisting}
+
+\subsection{Мэдээлэл оруулах модуль}
+\paragraph{} Үнэлгээ, цалин, ярилцлагын мэдээллийг contribute.ts файлын submitReview, submitSalary, submitInterview үйлдлүүд хүлээн авна. Гурвуулаа ижил дарааллаар ажиллана: хэрэглэгч нэвтэрсэн, эрх нь хаагдаагүйг шалгах; байгууллага идэвхтэй эсэхийг шалгах; талбаруудыг шалгах; зохиогчийн түлхүүр тооцох; чөлөөт бичвэрийг агуулгын шүүлтүүрээр шалгах; өмнөх 12 сард ижил төрлийн мэдээлэл оруулсан бол түүнийг архивлах; шинэ мэдээллийг хадгалах. Үнэлгээний хувьд дараа нь тухайн байгууллагын оноог дахин тооцно (Код \ref{lst:submit-review}). Шүүлтүүрт баригдсан мэдээлэл DISPUTED төлөвтэй хадгалагдаж, хэрэглэгчид ``админ шалгасны дараа нийтлэгдэнэ'' гэсэн мэдэгдэл харагдана.
+
+\begin{lstlisting}[caption={Үнэлгээ хадгалах гол хэсэг (actions/contribute.ts)}, label={lst:submit-review}, basicstyle=\footnotesize\ttfamily]
+const key = authorKey(user.id, company.id);
+const check = checkTexts([jobTitle, pros, cons], await bannedWords());
+const status: ContentStatus = check.ok ? "PUBLISHED" : "DISPUTED";
+// one entry per company, per year, per type
+await db.review.updateMany({
+  where: { companyId: company.id, authorKey: key,
+           status: { in: ["PUBLISHED", "DISPUTED"] },
+           createdAt: { gte: new Date(Date.now() - YEAR_MS) } },
+  data: { status: "ARCHIVED" },
+});
+await db.review.create({
+  data: { ...data, status, companyId: company.id, authorKey: key,
+          ratings: { create: ratings } },          // 7 review_ratings rows
+});
+await recalcCompany(company.id);
+\end{lstlisting}
+
+\paragraph{} Хэрэглэгч ``Миний бүртгэл'' хуудсанд өөрийн оруулсан мэдээллийг харах, засах, устгах, нэрээ нууцлах эсэхийг өөрчлөх боломжтой. Мэдээлэл хэрэглэгчтэй гадаад түлхүүрээр холбогдоогүй тул систем байгууллага бүрээр authorKey(userId, companyId) утгыг тооцож, тухайн түлхүүртэй мэдээллийг хайж олно. Бүртгэл устгахад хэрэглэгч утасны дугаараа дахин оруулж SMS кодоор баталгаажуулна. Ингэхэд нэрээ харуулсан мэдээлэл нэргүй болж, users хүснэгтийн мөр устгагдана. Харин мэдээлэл нь нэрээ нууцалсан хэлбэрээр статистикт үлдэнэ.
+
+\subsection{Агуулгын шүүлтүүр}
+\paragraph{} ContentFilter классыг filter.ts файлд хэрэгжүүлэв. Шүүлтүүр нь бичвэрт Хүснэгт \ref{table:filter}-д үзүүлсэн хэв загвар болон админы удирддаг хориотой үгийн жагсаалтын үг байгаа эсэхийг тогтмол илэрхийллээр (regular expression) шалгаж, илэрсэн шалтгаан, хэсгийг буцаана. Шүүлтүүрийг 6 нэгжийн тестээр шалгасан.
+
+\begin{table}[H]
+    \centering
+    \begin{tabular}{|L{3.6cm}|L{6.2cm}|L{4.0cm}|}
+        \hline
+        \textbf{Шалтгаан} & \textbf{Илрүүлэх хэв загвар} & \textbf{Жишээ} \\ \hline
+        Утасны дугаар & 6--9-өөр эхэлсэн 8 оронтой тоо, +976 угтвартай эсвэл угтваргүй, зай, зураастай & 99887766, +976 8811-2233 \\ \hline
+        И-мэйл хаяг & нэр@домэйн.дээд\_домэйн хэлбэр & hr@example.mn \\ \hline
+        Регистрийн дугаар & Кирилл 2 үсэг ба 8 оронтой тоо & УБ99112233 \\ \hline
+        Хориотой үг & Админы нэмсэн үгийн жагсаалт, үгийн эхнээс тааруулна & -- \\ \hline
+    \end{tabular}
+    \caption{Агуулгын шүүлтүүрийн дүрмүүд}
+    \label{table:filter}
+\end{table}
+
+\paragraph{} Байгууллагын төлөөлөгчийн хариуг мөн ижил шүүлтүүрээр шалгана. Гэхдээ хариу нь байгууллагын нэрийн өмнөөс бичигддэг тул зөрчилтэй хариуг маргаантай болгохгүй, шууд татгалзаж, төлөөлөгчид засаж илгээхийг мэдэгдэнэ.
+
+\subsection{Байгууллагын төлөөлөгч ба админы модуль}
+\paragraph{} Байгууллага бүртгүүлэх хүсэлтэд хэрэглэгч улсын бүртгэлийн лавлагаа болон итгэмжлэл эсвэл иргэний үнэмлэхийн хуулбарыг PDF, JPG, PNG хэлбэрээр (5 МБ хүртэл) хавсаргаж, албан ёсны и-мэйл хаягаа оруулна. Файлыг нийтэд хаалттай санд хадгалж, и-мэйл рүү илгээсэн 6 оронтой кодыг шалгасны дараа хүсэлт PENDING төлөвтэй үүснэ. Лавлагаа 30 хоногоос хуучин, и-мэйлийн домэйн байгууллагын вэб хаягтай таарахгүй бол хүсэлт илгээгдэхгүй.
+
+\paragraph{} Админ хүсэлтийг зөвшөөрөхөд байгууллагыг баталгаажсан болгож, хэрэглэгчийн эрхийг COMPANY\_REP болгох хоёр үйлдлийг нэг гүйлгээнд (transaction) хийнэ. Шийдвэр гарсны дараа хоёр баримтын файлыг сангаас устгаж, хүсэлтийн холбоосыг хоосолно. Баримтыг зөвхөн админ эрхтэй хэрэглэгч /admin/files замаар татах ба бусад хэрэглэгчид 403 хариу очно.
+
+\paragraph{} Маргаантай мэдээллийг админ нийтлэх, хүчингүй болгох эсвэл хүчингүй болгож зохиогчийн эрхийг хаах гэсэн гурван шийдвэрийн аль нэгийг гаргана. Мэдээлэл хэрэглэгчтэй шууд холбоогүй тул зохиогчийг олохдоо систем бүх хэрэглэгчийн хувьд authorKey(userId, companyId) утгыг тооцож, мэдээллийн author\_key-тэй тулгана (Код \ref{lst:moderate}). Энэ үйлдэл зөвхөн серверийн нууц түлхүүрээр хийгдэх тул өгөгдлийн санг хуулж авсан этгээд давтаж чадахгүй. Хэрэглэгчийн тоо $U$ үед $O(U)$ хэш тооцох бөгөөд энэ нь ховор хийгддэг модерацийн үйлдэлд хангалттай хурдан.
+
+\begin{lstlisting}[caption={Маргаантай мэдээллийн зохиогчийг олж эрхийг хаах (actions/admin.ts)}, label={lst:moderate}, basicstyle=\footnotesize\ttfamily]
+await setStatus(kind, entry.id, decision === "publish" ? "PUBLISHED" : "INVALID");
+if (decision === "block") {
+  const users = await db.user.findMany({ select: { id: true } });
+  const author = users.find(
+    (u) => authorKey(u.id, entry.companyId) === entry.authorKey);
+  if (author)
+    await db.user.update({ where: { id: author.id },
+                           data: { isBlocked: true } });
+}
+if (kind === "review") await recalcCompany(entry.companyId);
+\end{lstlisting}
+
+\paragraph{} Шалгуурын жингийн хуудсанд админ $7 \times 7$ хос харьцуулалтын матрицын дээд хагасыг Саатигийн 1--9 хуваариар сонгоход доод хагас урвуу утгаар автоматаар бөглөгдөж, шинэ жин болон $CR$ хөтөч дээр шууд тооцогдоно. $CR \ge 0.1$ үед хадгалах товч идэвхгүй болно. Сервер мөн $CR$-ийг дахин шалгаж, нийцтэй бол жинг хадгалан бүх байгууллагын оноог дахин тооцно.
+
+%-------------------------------------------------------------------------------
+\section{Өгөгдлийн сантай холбосон байдал}
+\label{sec:db-impl}
+\paragraph{} Хөгжүүлэлтийн үед PostgreSQL 18 өгөгдлийн санг embedded-postgres багцаар төслийн хавтас дотор ажиллуулсан (npm run db). Ингэснээр компьютерт PostgreSQL суулгах шаардлагагүй, бодит орчны Supabase-тэй ижил SQL хэл, өгөгдлийн төрөл ашиглагдана. Өгөгдлийн сантай холбогдох хаягийг DATABASE\_URL орчны хувьсагчид заах тул Supabase руу шилжүүлэхдээ зөвхөн энэ хувьсагчийг сольж, prisma migrate deploy командыг ажиллуулна.
+
+\paragraph{} \ref{sec:db-design}-р хэсэгт зохиомжилсон 10 хүснэгтийг Prisma-ийн schema.prisma файлд загвар (model) хэлбэрээр тодорхойлов. Жишээ болгож reviews хүснэгтийн загварыг Код \ref{lst:prisma-review}-д үзүүлэв. Загвар нь users хүснэгттэй холбоогүй, зөвхөн author\_key баганатай бөгөөд байгууллагын нийтлэгдсэн үнэлгээг хурдан шүүх (company\_id, status) болон зохиогчийн мэдээллийг хайх (author\_key) индекстэй.
+
+\begin{lstlisting}[caption={reviews хүснэгтийн Prisma загвар (prisma/schema.prisma)}, label={lst:prisma-review}, basicstyle=\footnotesize\ttfamily]
+model Review {
+  id               String           @id @default(uuid()) @db.Uuid
+  companyId        String           @map("company_id") @db.Uuid
+  company          Company          @relation(fields: [companyId],
+                                      references: [id], onDelete: Cascade)
+  authorKey        String           @map("author_key")
+  jobTitle         String           @map("job_title")
+  employmentStatus EmploymentStatus @map("employment_status")
+  pros             String
+  cons             String
+  isAnonymous      Boolean          @default(true) @map("is_anonymous")
+  authorName       String?          @map("author_name")
+  status           ContentStatus    @default(PUBLISHED)
+  flagReason       String?          @map("flag_reason")
+  createdAt        DateTime         @default(now()) @map("created_at")
+  ratings          ReviewRating[]
+  response         CompanyResponse?
+  @@index([companyId, status])
+  @@index([authorKey])
+  @@map("reviews")
+}
+\end{lstlisting}
+
+\paragraph{} Схемээс prisma migrate dev командаар SQL migration файл (20261214053711\_init) үүсгэж, 10 хүснэгт, 7 жагсаалт төрөл (enum), гадаад түлхүүр, индексийг өгөгдлийн санд үүсгэв. Мөн prisma generate командаар схемд тохирсон төрөлтэй TypeScript клиент үүснэ. Клиентийг @prisma/adapter-pg драйвераар PostgreSQL-тэй холбож, хөгжүүлэлтийн үед код өөрчлөгдөх бүрт шинэ холболт үүсэхээс сэргийлэн нэг л удаа үүсгэнэ (Код \ref{lst:db}).
+
+\begin{lstlisting}[caption={Өгөгдлийн сангийн клиент (lib/db.ts)}, label={lst:db}, basicstyle=\footnotesize\ttfamily]
+import { PrismaPg } from "@prisma/adapter-pg";
+import { PrismaClient } from "@/generated/prisma/client";
+
+const globalForPrisma = globalThis as unknown as { prisma?: PrismaClient };
+function create() {
+  const adapter = new PrismaPg({ connectionString: process.env.DATABASE_URL! });
+  return new PrismaClient({ adapter });
+}
+export const db = globalForPrisma.prisma ?? create();
+if (process.env.NODE_ENV !== "production") globalForPrisma.prisma = db;
+\end{lstlisting}
+
+\paragraph{} \ref{sec:scoring-impl}-р хэсгийн онооны модуль нь өгөгдлийн сангаас хамааралгүй цэвэр функцууд тул түүнийг өгөгдлийн сантай scores.ts файл холбоно (Код \ref{lst:recalc}). siteAverages функц бүх нийтлэгдсэн үнэлгээний шалгуур тус бүрийн дундажийг SQL-ийн GROUP BY асуулгаар тооцож Байесын дунджийн $\mu_j$ болгоно. recalcCompany функц тухайн байгууллагын нийтлэгдсэн үнэлгээг уншиж, scoreCompany функцээр оноог тооцоод companies хүснэгтийн overall\_score, review\_count баганыг шинэчилнэ. 5-аас цөөн үнэлгээтэй бол overall\_score нь NULL байна. Шалгуурын жин өөрчлөгдөхөд recalcAll функц бүх байгууллагад ижил үйлдлийг давтана.
+
+\begin{lstlisting}[caption={Онооны модулийг өгөгдлийн сантай холбох (lib/scores.ts)}, label={lst:recalc}, basicstyle=\footnotesize\ttfamily]
+export async function siteAverages(): Promise<Ratings> {
+  const criteria = await loadCriteria();
+  const rows = await db.reviewRating.groupBy({
+    by: ["criterionId"],
+    where: { review: { status: "PUBLISHED" } },
+    _avg: { stars: true },
+  });
+  const byId = new Map(rows.map((r) => [r.criterionId, r._avg.stars ?? 3]));
+  return fromVector(criteria.map((c) => byId.get(c.id) ?? 3));
+}
+
+export async function recalcCompany(companyId: string): Promise<void> {
+  const b = await computeCompany(companyId);   // calls scoreCompany()
+  await db.company.update({
+    where: { id: companyId },
+    data: { reviewCount: b.reviewCount,
+            overallScore: b.visible ? b.stars : null },
+  });
+}
+\end{lstlisting}
+
+\paragraph{} Цалингийн статистикийг salaryStats функц албан тушаалын ангилал тус бүрээр бүлэглэж, хамгийн бага, медиан, хамгийн их утгыг тооцно. Ангилалд 5-аас цөөн мэдээлэл байвал тоон утгыг буцаахгүй тул ($k = 5$) хөтөч рүү ч илгээгдэхгүй. Хоёр ба түүнээс дээш хүснэгтийг өөрчлөх үйлдлүүдийг (үнэлгээ засах, хүсэлт зөвшөөрөх, шалгуурын жин хадгалах) гүйлгээ дотор хийсэн. Системийн үндсэн үйлдлүүд аль хүснэгтэд хандахыг Хүснэгт \ref{table:db-ops}-д нэгтгэв.
+
+\begin{longtable}{|L{4.6cm}|L{5.4cm}|L{4.4cm}|}
+    \caption{Үндсэн үйлдлүүдийн өгөгдлийн сангийн хандалт}
+    \label{table:db-ops}\\ \hline
+    \textbf{Үйлдэл} & \textbf{Унших} & \textbf{Бичих} \\ \hline
+    \endfirsthead
+    \hline
+    \textbf{Үйлдэл} & \textbf{Унших} & \textbf{Бичих} \\ \hline
+    \endhead
+    Нэвтрэх & users (phone\_hash) & users \\ \hline
+    Байгууллага хайх & companies & -- \\ \hline
+    Байгууллагын хуудас & companies, reviews, review\_ratings, criteria, salary\_reports, interview\_experiences, company\_responses & -- \\ \hline
+    Үнэлгээ оруулах & companies, criteria, banned\_words, reviews & reviews, review\_ratings, companies \\ \hline
+    Цалин, ярилцлага оруулах & companies, banned\_words & salary\_reports, interview\_experiences \\ \hline
+    Бүртгүүлэх хүсэлт & companies & company\_requests \\ \hline
+    Хүсэлт шийдвэрлэх & company\_requests & companies, users, company\_requests \\ \hline
+    Хариу бичих & reviews, banned\_words & company\_responses \\ \hline
+    Маргаантай мэдээлэл & reviews, salary\_reports, interview\_experiences, users & тухайн хүснэгт, users, companies \\ \hline
+    Шалгуурын жин & criteria, reviews, review\_ratings & criteria, companies \\ \hline
+    Бүртгэл устгах & users, reviews & reviews, users \\ \hline
+\end{longtable}
+
+\paragraph{} Системийг турших, үзүүлэх зорилгоор prisma/seed.ts скриптээр 12 зохиомол байгууллага, 121 үнэлгээ (847 шалгуурын од), 110 цалингийн мэдээлэл, 31 ярилцлагын туршлага, 2 байгууллагын хариу, 10 хориотой үг бүхий туршилтын өгөгдөл үүсгэв. Скрипт шалгуурын жинг хэрэглэгчийн судалгааны дунджаас AHP аргаар тооцож ($CR = 0$), бүх байгууллагын оноог recalcAll функцээр тооцно. Байгууллагуудын 3 нь 2--4 үнэлгээтэй тул оноо нь харагдахгүй.
+
+%-------------------------------------------------------------------------------
+\section{Ажиллаж буй системийн дэлгэцүүд}
+\label{sec:live-screens}
+\paragraph{} Хөгжүүлсэн системийн дэлгэцүүдийг туршилтын өгөгдөлтэй ажиллаж байх үед нь авч, \ref{sec:functional-test}-р хэсгийн функциональ туршилтын явцад хадгалав. Интерфейс нь \ref{sec:ui-prototype}-р хэсгийн загварын бүтцийг дагасан бөгөөд мэдээллийг түрүүнд харуулах, нэмэлт чимэглэлгүй энгийн загвартай.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.85\textwidth]{Figures/chapter3/live/live-search.png}
+    \caption{Байгууллагыг нэрээр хайсан үр дүн, салбар, байршил, оноогоор шүүх хэсэг}
+    \label{fig:live-search}
+\end{figure}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.75\textwidth]{Figures/chapter3/live/live-company.png}
+    \caption{Байгууллагын хуудас: нийт оноо, Ш1--Ш7 шалгуурын Байесын дундаж, үнэлгээнүүд}
+    \label{fig:live-company}
+\end{figure}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.85\textwidth]{Figures/chapter3/live/live-salaries.png}
+    \caption{Цалингийн таб: 5-аас цөөн мэдээлэлтэй ангилалд ``Мэдээлэл хангалтгүй'' гэж харуулна}
+    \label{fig:live-salaries}
+\end{figure}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.85\textwidth]{Figures/chapter3/live/live-compare.png}
+    \caption{Гурван байгууллагыг шалгуур тус бүрээр харьцуулсан дэлгэц}
+    \label{fig:live-compare}
+\end{figure}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.75\textwidth]{Figures/chapter3/live/live-review-form.png}
+    \caption{Үнэлгээ оруулах маягт: долоон шалгуурын од, давуу ба сул тал, нэрээ нууцлах сонголт}
+    \label{fig:live-review}
+\end{figure}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.75\textwidth]{Figures/chapter3/live/live-me.png}
+    \caption{``Миний бүртгэл'' хуудас: өөрийн оруулсан мэдээллийг засах, устгах, бүртгэл устгах}
+    \label{fig:live-me}
+\end{figure}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.85\textwidth]{Figures/chapter3/live/live-dashboard.png}
+    \caption{Байгууллагын төлөөлөгчийн самбар: үнэлгээнд хариу бичих, байгууллагын мэдээлэл засах}
+    \label{fig:live-dashboard}
+\end{figure}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.85\textwidth]{Figures/chapter3/live/live-admin-requests.png}
+    \caption{Админы самбар: байгууллага бүртгүүлэх хүсэлт ба хавсаргасан баримт}
+    \label{fig:live-admin-requests}
+\end{figure}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.85\textwidth]{Figures/chapter3/live/live-admin-moderation.png}
+    \caption{Админы самбар: шүүлтүүрт баригдсан маргаантай үнэлгээ ба шалтгаан}
+    \label{fig:live-admin-moderation}
+\end{figure}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.85\textwidth]{Figures/chapter3/live/live-admin-criteria.png}
+    \caption{Админы самбар: AHP хос харьцуулалтын матриц, нийцгүй ($CR \ge 0.1$) үед хадгалах боломжгүй}
+    \label{fig:live-admin-criteria}
+\end{figure}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.32\textwidth]{Figures/chapter3/live/live-mobile.png}
+    \caption{Байгууллагын хуудас гар утасны дэлгэцэд}
+    \label{fig:live-mobile}
+\end{figure}
+
+%-------------------------------------------------------------------------------
+\section{Системийн функциональ туршилт}
+\label{sec:functional-test}
+\paragraph{} Функциональ туршилт нь системийн дотоод бүтцийг харгалзахгүйгээр, шаардлагад заасан функц бүр зөв ажиллаж байгааг хэрэглэгчийн түвшнээс шалгадаг хар хайрцгийн (black-box) туршилт юм \cite{myers2011}. Туршилтын тохиолдлыг Бүлэг \ref{Chapter2}-ын юзкейс, функциональ шаардлага бүрээс гаргаж, амжилттай болон алдаатай урсгалыг хоёуланг нь хамруулав.
+
+\paragraph{} Туршилтыг гараар бус, Playwright сангаар бичсэн скриптээр автоматжуулсан. Скрипт Microsoft Edge хөтчийг удирдаж хэрэглэгч, байгууллагын төлөөлөгч, админ гэсэн гурван өөр сешнээр нэвтэрч, товч дарах, маягт бөглөх, файл хавсаргах зэрэг үйлдлийг жинхэнэ хэрэглэгчийн адилаар гүйцэтгэнэ. Үйлдэл бүрийн дараа дэлгэцэд гарсан мэдэгдлээс гадна өгөгдлийн сангаас SQL асуулгаар бодит төлөвийг шалгасан. Туршилтын орчин: Windows 11, Node.js 26, Next.js 16.5.1 хөгжүүлэлтийн сервер, PostgreSQL 18, \ref{sec:db-impl}-р хэсгийн туршилтын өгөгдөл.
+
+{\small
+\begin{longtable}{|c|L{3.9cm}|L{3.8cm}|L{3.3cm}|c|}
+    \caption{Функциональ туршилтын тохиолдол ба үр дүн}
+    \label{table:functional-tests}\\ \hline
+    \textbf{№} & \textbf{Туршилтын тохиолдол} & \textbf{Хүлээгдэж буй үр дүн} & \textbf{Бодит үр дүн} & \textbf{Дүн} \\ \hline
+    \endfirsthead
+    \hline
+    \textbf{№} & \textbf{Туршилтын тохиолдол} & \textbf{Хүлээгдэж буй үр дүн} & \textbf{Бодит үр дүн} & \textbf{Дүн} \\ \hline
+    \endhead
+    \multicolumn{5}{|l|}{\textbf{Зочин хэрэглэгч}} \\ \hline
+    ФТ-01 & Байгууллагыг нэрээр хайх (UC-01) & Хайсан байгууллага жагсаалтад гарна & ``Тэнгэр Софт'' олдсон & Тэнцсэн \\ \hline
+    ФТ-02 & Салбараар шүүх (UC-01) & Зөвхөн сонгосон салбарын байгууллага гарна & Өөр салбарын байгууллага гараагүй & Тэнцсэн \\ \hline
+    ФТ-03 & Байгууллагын хуудас харах (UC-02) & Өгөгдлийн сан дахь оноо ба 7 шалгуур харагдана & 3.94 оноо, 7 шалгуур харагдсан & Тэнцсэн \\ \hline
+    ФТ-04 & 5-аас цөөн үнэлгээтэй байгууллага (UC-02) & Оноог нууж, мэдэгдэл харуулна & 4 үнэлгээтэй байгууллагын оноо нуугдсан & Тэнцсэн \\ \hline
+    ФТ-05 & Цалингийн статистик (UC-02) & 5-аас цөөн мэдээлэлтэй ангиллын тоо харагдахгүй & 7 мэдээлэлтэй ангилалд л муж харагдсан & Тэнцсэн \\ \hline
+    ФТ-06 & 3 байгууллагыг харьцуулах (UC-03) & Гурвуулаа шалгуураар зэрэгцэн харагдана & Гурвуулаа харагдсан & Тэнцсэн \\ \hline
+    \multicolumn{5}{|l|}{\textbf{Нэвтрэлт}} \\ \hline
+    ФТ-07 & Буруу SMS кодоор нэвтрэх & Алдааны мэдэгдэл, нэвтрэхгүй & Нэвтрээгүй & Тэнцсэн \\ \hline
+    ФТ-08 & Зөв кодоор нэвтрэх & Нэвтэрнэ; дугаар ил хадгалагдахгүй & phone\_hash нь 64 тэмдэгттэй хэш, ил дугаар байхгүй & Тэнцсэн \\ \hline
+    ФТ-09 & Нэг дугаараас 6 удаа код хүсэх & 6 дахь хүсэлтийг хаана & 6 дахь хүсэлт татгалзсан & Тэнцсэн \\ \hline
+    \multicolumn{5}{|l|}{\textbf{Мэдээлэл оруулах}} \\ \hline
+    ФТ-10 & Үнэлгээ оруулах (UC-04, UC-15) & Нийтлэгдэж, байгууллагын оноо дахин тооцогдоно & review\_count 19 $\rightarrow$ 20, оноо 3.81 & Тэнцсэн \\ \hline
+    ФТ-11 & Нэг жилд дахин үнэлгээ бичих & Өмнөх үнэлгээ архивлагдана & PUBLISHED 1, ARCHIVED 1 & Тэнцсэн \\ \hline
+    ФТ-12 & Утасны дугаартай үнэлгээ & DISPUTED төлөвтэй, админд шилжинэ & ``Утасны дугаар (99887766)'' шалтгаантай DISPUTED & Тэнцсэн \\ \hline
+    ФТ-13 & Цалин, гэрээний нөхцөл оруулах (UC-05) & salary\_reports-д хадгалагдана & Хадгалагдсан & Тэнцсэн \\ \hline
+    ФТ-14 & Ярилцлагын туршлага оруулах (UC-06) & interview\_ experiences хүснэгтэд хадгалагдана & Хадгалагдсан & Тэнцсэн \\ \hline
+    ФТ-15 & Өөрийн мэдээллийг устгах (UC-07) & ``Миний бүртгэл''-д харагдаж, устгагдана & Ярилцлага устгагдсан & Тэнцсэн \\ \hline
+    \multicolumn{5}{|l|}{\textbf{Байгууллагын төлөөлөгч ба админ}} \\ \hline
+    ФТ-16 & Бүртгүүлэх хүсэлт, баримт, и-мэйл код (UC-09) & Хүсэлт PENDING төлөвтэй үүснэ & PENDING, баримт хадгалагдсан & Тэнцсэн \\ \hline
+    ФТ-17 & Энгийн хэрэглэгч админы хуудсанд хандах & Хандалтыг хориглоно & /admin нүүр рүү шилжсэн, /admin/files 403 & Тэнцсэн \\ \hline
+    ФТ-18 & Хүсэлтийг зөвшөөрөх (UC-12) & Эрх COMPANY\_REP болж, баримт устгагдана & Баримт 200 $\rightarrow$ 404, COMPANY\_REP & Тэнцсэн \\ \hline
+    ФТ-19 & Байгууллагын мэдээлэл засах (UC-10) & Тайлбар хадгалагдана & Хадгалагдсан & Тэнцсэн \\ \hline
+    ФТ-20 & Үнэлгээнд хариу бичих (UC-11) & Утасны дугаартай хариуг татгалзаж, зөв хариуг нийтэлнэ & Эхнийх татгалзсан, хоёр дахь нийтлэгдсэн & Тэнцсэн \\ \hline
+    ФТ-21 & Маргаантай үнэлгээг хүчингүй болгож, зохиогчийг хаах (UC-13) & INVALID болж, зохиогч хаагдана & INVALID, зохиогч хаагдсан & Тэнцсэн \\ \hline
+    ФТ-22 & Хаагдсан хэрэглэгч үнэлгээ бичих (UC-16) & Маягт нээгдэхгүй & ``Миний бүртгэл'' рүү шилжсэн & Тэнцсэн \\ \hline
+    ФТ-23 & Нийцгүй AHP матриц (UC-14) & Хадгалах боломжгүй & $CR = 0.5904$, товч идэвхгүй & Тэнцсэн \\ \hline
+    ФТ-24 & Нийцтэй AHP матриц хадгалах (UC-14) & Жин шинэчлэгдэж, бүх оноо дахин тооцогдоно & $CR = 0.0122$, 9/9 оноо шинэчлэгдсэн, Ш1 жин 0.178 & Тэнцсэн \\ \hline
+    ФТ-25 & Бүртгэлээ бүрмөсөн устгах (UC-08) & Хэрэглэгч устаж, нэргүй мэдээлэл үлдэнэ & Хэрэглэгч устсан, үнэлгээ үлдсэн & Тэнцсэн \\ \hline
+\end{longtable}
+}
+
+\paragraph{} Туршилтыг эхний удаа ажиллуулахад 25 тохиолдлын 2 нь унасан. Шалтгааныг шинжлэхэд системийн бус, туршилтын скриптийн алдаа байв: нэг тохиолдолд туршилтын өгөгдөлд яг ижил цалингийн дүн аль хэдийн байсан тул шалгах асуулга хоёр мөр олсон, нөгөөд хариу бичих талбар хаалттай хэсэг дотор байсан. Скриптийг засаж, өгөгдлийн санг анхны төлөвт буцаан дахин ажиллуулахад бүх 25 тохиолдол тэнцэв. Туршилтын нэгдсэн үр дүнг Хүснэгт \ref{table:test-summary}-д үзүүлэв.
+
+\begin{table}[H]
+    \centering
+    \begin{tabular}{|p{5.4cm}|p{5.6cm}|c|}
+        \hline
+        \textbf{Шалгалт} & \textbf{Хэрэгсэл} & \textbf{Үр дүн} \\ \hline
+        Онооны модулийн нэгжийн тест & Vitest & 17/17 \\ \hline
+        Агуулгын шүүлтүүрийн нэгжийн тест & Vitest & 6/6 \\ \hline
+        Функциональ туршилт & Playwright, Microsoft Edge & 25/25 \\ \hline
+        Төрлийн шалгалт & TypeScript (tsc --noEmit) & Алдаагүй \\ \hline
+        Кодын стандартын шалгалт & ESLint & Алдаагүй \\ \hline
+        Бодит орчны хувилбар бүтээх & next build & Амжилттай \\ \hline
+    \end{tabular}
+    \caption{Туршилт, шалгалтын нэгдсэн үр дүн}
+    \label{table:test-summary}
+\end{table}
+
+\paragraph{} Туршилтын хязгаарлалтыг дурдвал систем одоогоор хөгжүүлэгчийн компьютер дээр ажиллаж байгаа бөгөөд бодит хэрэглэгчийн оролцоотой альфа, бета туршилт, ачааллын туршилт хараахан хийгдээгүй. Мөн SMS болон и-мэйлийг хуурмаг үйлчилгээгээр орлуулж туршсан тул бодит SMS үйлчилгээ үзүүлэгчтэй холбосны дараа нэвтрэлтийн урсгалыг дахин шалгах шаардлагатай.
+
+%-------------------------------------------------------------------------------
+\newpage
+
+\addcontentsline{toc}{section}{Гуравдугаар бүлгийн дүгнэлт}
+
+\begin{center}
+\Large{\textbf{Гуравдугаар бүлгийн дүгнэлт}}
+\end{center}
+ Энэ бүлэгт системийг Next.js дээр суурилсан Frontend, Backend давхарга, PostgreSQL өгөгдлийн сан, хувийн файлын сан болон SMS, и-мэйл үйлчилгээнээс бүрдэх архитектураар зохион бүтээв. Зохиомжийн шатны класс диаграммыг 15 boundary, 11 control, 10 entity буюу нийт 36 класстай нэг бүтэн диаграммаар дүрсэлж, ``Байгууллагыг үнэлж тайлбарлах'' юзкейсийн зохиомжийн дарааллын диаграммыг боловсруулав. Өгөгдлийн санг 10 хүснэгтээр зохион байгуулж, үнэлгээ, цалин, ярилцлагын мэдээллийг хэрэглэгчийн бүртгэлтэй шууд холбохгүй, зохиогчийн түлхүүрээр ялгах замаар нэрээ нууцлалтыг хангав. Онооны алгоритмыг TypeScript хэлээр хэрэгжүүлж, 17 нэгжийн тест бүгд амжилттай тэнцэв. Туршилтын өгөгдөл дээр алгоритм цөөн үнэлгээтэй байгууллагын оноог хэт өсгөхгүй, нэг шалгуурын өндөр үнэлгээгээр бусад сул талыг нуухгүй, шинэ байгууллага нэмэгдэхэд бусад байгууллагын оноо өөрчлөгдөхгүй байгааг баталгаажуулав. Системийн бүх модулийг Next.js-ийн Server Action, Auth.js, Prisma ORM ашиглан хэрэгжүүлж, онооны модулийг PostgreSQL өгөгдлийн сантай холбов: үнэлгээ нийтлэгдэх, засагдах, хүчингүй болох бүрт зөвхөн тухайн байгууллагын оноо, шалгуурын жин өөрчлөгдөхөд бүх байгууллагын оноо автоматаар дахин тооцогдоно. 16 юзкейсийг хамарсан 25 функциональ туршилтыг Playwright скриптээр автоматжуулан хөтөч дээр гүйцэтгэж, үр дүнг өгөгдлийн сангаас шалгахад бүгд тэнцэв. Мөн агуулгын шүүлтүүрийн 6 нэгжийн тест нэмэгдэж, нийт 23 нэгжийн тест амжилттай болов.

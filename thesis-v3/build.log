@@ -1,0 +1,2444 @@
+This is pdfTeX, Version 3.141592653-2.6-1.40.28 (MiKTeX 25.12) (preloaded format=pdflatex.fmt)
+ restricted \write18 enabled.
+entering extended mode
+(main.tex
+LaTeX2e <2026-06-01>
+L3 programming layer <2026-09-09>
+(MUST-Thesis.cls
+Document Class: MUST-Thesis 2016/03/25 v1.4 LaTeXTemplates.com
+(C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/latex/etoolbox\etoolbox.sty)
+(C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/latex/l3packages/xparse\xparse.
+sty (C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/latex/l3kernel\expl3.sty
+(C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/latex/l3kernel\l3backend-pdftex
+.def))) (C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/latex/base\book.cls
+Document Class: book 2025/01/22 v1.4n Standard LaTeX document class
+(C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/latex/base\bk12.clo))
+(C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/latex/setspace\setspace.sty)
+(C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/latex/tools\longtable.sty)
+(C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/latex/siunitx\siunitx.sty
+(C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/latex/translations\translations
+.sty
+(C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/generic/pdftexcmds\pdftexcmds.s
+ty
+(C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/generic/infwarerr\infwarerr.sty
+) (C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/generic/iftex\iftex.sty)
+(C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/generic/ltxcmds\ltxcmds.sty)))
+Include code introduced on 2026-09-12
+(C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/latex/amsmath\amstext.sty
+(C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/latex/amsmath\amsgen.sty))
+(C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/latex/tools\array.sty))
+(C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/latex/graphics\graphicx.sty
+(C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/latex/graphics\keyval.sty)
+(C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/latex/graphics\graphics.sty
+(C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/latex/graphics\trig.sty)
+(C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/latex/graphics-cfg\graphics.cfg
+) (C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/latex/graphics-def\pdftex.def
+))) (C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/latex/booktabs\booktabs.sty
+) (C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/latex/caption\caption.sty
+(C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/latex/caption\caption3.sty)
+(C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/latex/caption\ltcaption.sty))
+(C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/latex/geometry\geometry.sty
+(C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/generic/iftex\ifvtex.sty)
+(C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/latex/geometry\geometry.cfg))
+(C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/latex/koma-script\scrlayer-scrp
+age.sty
+(C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/latex/koma-script\scrlayer.sty
+(C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/latex/koma-script\scrkbase.sty
+(C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/latex/koma-script\scrbase.sty
+(C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/latex/koma-script\scrlfile.sty
+(C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/latex/koma-script\scrlfile-hook
+.sty
+(C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/latex/koma-script\scrlogo.sty))
+)))))) (C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/latex/base\inputenc.sty)
+ (C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/latex/base\fontenc.sty
+(C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/latex/cyrillic\t2aenc.def
+(C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/latex/base\t2aenc.dfu))
+(C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/latex/cyrillic\t2acmr.fd))
+(C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/generic/babel\babel.sty
+(C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/generic/babel\txtbabel.def)
+*************************************
+* Local config file bblopts.cfg used
+*
+(C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/latex/arabi\bblopts.cfg)
+(C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/generic/babel/locale/en\babel-e
+nglish.tex)
+(C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/generic/babel/locale/mn\babel-m
+ongolian.tex)
+(C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/latex/babel-english\english.ldf
+)
+(C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/latex/mongolian-babel\mongolian
+.ldf
+
+Package babel Warning: No hyphenation patterns were preloaded for
+(babel)                the language 'Mongolian' into the format.
+(babel)                Please, configure your TeX system to add them and
+(babel)                rebuild the format. Now I will use the patterns
+(babel)                preloaded for \language=0 instead on input line 59.
+
+)) (C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/latex/float\float.sty)
+(C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/latex/listings\listings.sty
+(C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/latex/listings\lstpatch.sty)
+(C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/latex/listings\lstmisc.sty)
+(C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/latex/listings\listings.cfg))
+(C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/latex/ragged2e\ragged2e.sty)
+(C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/latex/anysize\anysize.sty
+document style option `anysize' loaded
+Michael Salzenberg, Thomas Esser, Dirk Hillbrecht
+Version 1.0, Aug 13, 1994
+) (C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/latex/titlesec\titlesec.sty)
+(C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/latex/xcolor\xcolor.sty
+(C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/latex/graphics-cfg\color.cfg)
+(C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/latex/graphics\mathcolor.ltx))
+(C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/latex/colortbl\colortbl.sty
+new hooks used!!
+) (C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/latex/graphics\rotating.sty
+(C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/latex/base\ifthen.sty))
+(C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/latex/amsfonts\amssymb.sty
+(C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/latex/amsfonts\amsfonts.sty))
+(C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/latex/enumitem\enumitem.sty)
+(C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/latex/pgf/basiclayer\pgf.sty
+(C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/latex/pgf/utilities\pgfrcs.sty
+(C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/generic/pgf/utilities\pgfutil-c
+ommon.tex)
+(C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/generic/pgf/utilities\pgfutil-l
+atex.def)
+(C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/generic/pgf/utilities\pgfrcs.co
+de.tex
+(C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/generic/pgf\pgf.revision.tex)))
+
+(C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/latex/pgf/basiclayer\pgfcore.st
+y
+(C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/latex/pgf/systemlayer\pgfsys.st
+y
+(C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/generic/pgf/systemlayer\pgfsys.
+code.tex
+(C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/generic/pgf/utilities\pgfkeys.c
+ode.tex
+(C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/generic/pgf/utilities\pgfkeysli
+braryfiltered.code.tex))
+(C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/generic/pgf/systemlayer\pgf.cfg
+)
+(C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/generic/pgf/systemlayer\pgfsys-
+pdftex.def
+(C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/generic/pgf/systemlayer\pgfsys-
+common-pdf.def)))
+(C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/generic/pgf/systemlayer\pgfsyss
+oftpath.code.tex)
+(C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/generic/pgf/systemlayer\pgfsysp
+rotocol.code.tex))
+(C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/generic/pgf/basiclayer\pgfcore.
+code.tex
+(C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/generic/pgf/math\pgfmath.code.t
+ex
+(C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/generic/pgf/math\pgfmathutil.co
+de.tex)
+(C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/generic/pgf/math\pgfmathparser.
+code.tex)
+(C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/generic/pgf/math\pgfmathfunctio
+ns.code.tex)
+(C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/generic/pgf/math\pgfmathfunctio
+ns.basic.code.tex)
+(C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/generic/pgf/math\pgfmathfunctio
+ns.trigonometric.code.tex)
+(C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/generic/pgf/math\pgfmathfunctio
+ns.random.code.tex)
+(C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/generic/pgf/math\pgfmathfunctio
+ns.comparison.code.tex)
+(C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/generic/pgf/math\pgfmathfunctio
+ns.base.code.tex)
+(C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/generic/pgf/math\pgfmathfunctio
+ns.round.code.tex)
+(C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/generic/pgf/math\pgfmathfunctio
+ns.misc.code.tex)
+(C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/generic/pgf/math\pgfmathfunctio
+ns.integerarithmetics.code.tex)
+(C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/generic/pgf/math\pgfmathcalc.co
+de.tex)
+(C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/generic/pgf/math\pgfmathfloat.c
+ode.tex))
+(C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/generic/pgf/math\pgfint.code.te
+x)
+(C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/generic/pgf/basiclayer\pgfcorep
+oints.code.tex)
+(C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/generic/pgf/basiclayer\pgfcorep
+athconstruct.code.tex)
+(C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/generic/pgf/basiclayer\pgfcorep
+athusage.code.tex)
+(C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/generic/pgf/basiclayer\pgfcores
+copes.code.tex)
+(C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/generic/pgf/basiclayer\pgfcoreg
+raphicstate.code.tex)
+(C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/generic/pgf/basiclayer\pgfcoret
+ransformations.code.tex)
+(C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/generic/pgf/basiclayer\pgfcoreq
+uick.code.tex)
+(C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/generic/pgf/basiclayer\pgfcoreo
+bjects.code.tex)
+(C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/generic/pgf/basiclayer\pgfcorep
+athprocessing.code.tex)
+(C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/generic/pgf/basiclayer\pgfcorea
+rrows.code.tex)
+(C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/generic/pgf/basiclayer\pgfcores
+hade.code.tex)
+(C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/generic/pgf/basiclayer\pgfcorei
+mage.code.tex)
+(C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/generic/pgf/basiclayer\pgfcoree
+xternal.code.tex)
+(C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/generic/pgf/basiclayer\pgfcorel
+ayers.code.tex)
+(C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/generic/pgf/basiclayer\pgfcoret
+ransparency.code.tex)
+(C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/generic/pgf/basiclayer\pgfcorep
+atterns.code.tex)
+(C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/generic/pgf/basiclayer\pgfcorer
+df.code.tex)))
+(C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/generic/pgf/modules\pgfmodulesh
+apes.code.tex)
+(C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/generic/pgf/modules\pgfmodulepl
+ot.code.tex)
+(C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/latex/pgf/compatibility\pgfcomp
+-version-0-65.sty)
+(C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/latex/pgf/compatibility\pgfcomp
+-version-1-18.sty))
+(C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/latex/pgf/frontendlayer\tikz.st
+y
+(C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/latex/pgf/utilities\pgffor.sty
+(C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/latex/pgf/utilities\pgfkeys.sty
+
+(C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/generic/pgf/utilities\pgfkeys.c
+ode.tex))
+(C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/latex/pgf/math\pgfmath.sty
+(C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/generic/pgf/math\pgfmath.code.t
+ex))
+(C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/generic/pgf/utilities\pgffor.co
+de.tex))
+(C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/generic/pgf/frontendlayer/tikz\
+tikz.code.tex
+(C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/generic/pgf/libraries\pgflibrar
+yplothandlers.code.tex)
+(C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/generic/pgf/modules\pgfmodulema
+trix.code.tex)
+(C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/generic/pgf/frontendlayer/tikz/
+libraries\tikzlibrarytopaths.code.tex)))
+(C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/generic/pgf/frontendlayer/tikz/
+libraries\tikzlibraryshapes.code.tex
+(C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/generic/pgf/frontendlayer/tikz/
+libraries\tikzlibraryshapes.geometric.code.tex
+(C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/generic/pgf/libraries/shapes\pg
+flibraryshapes.geometric.code.tex))
+(C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/generic/pgf/frontendlayer/tikz/
+libraries\tikzlibraryshapes.misc.code.tex
+(C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/generic/pgf/libraries/shapes\pg
+flibraryshapes.misc.code.tex))
+(C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/generic/pgf/frontendlayer/tikz/
+libraries\tikzlibraryshapes.symbols.code.tex
+(C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/generic/pgf/libraries/shapes\pg
+flibraryshapes.symbols.code.tex))
+(C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/generic/pgf/frontendlayer/tikz/
+libraries\tikzlibraryshapes.arrows.code.tex
+(C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/generic/pgf/libraries/shapes\pg
+flibraryshapes.arrows.code.tex))
+(C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/generic/pgf/frontendlayer/tikz/
+libraries\tikzlibraryshapes.callouts.code.tex
+(C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/generic/pgf/libraries/shapes\pg
+flibraryshapes.callouts.code.tex))
+(C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/generic/pgf/frontendlayer/tikz/
+libraries\tikzlibraryshapes.multipart.code.tex
+(C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/generic/pgf/libraries/shapes\pg
+flibraryshapes.multipart.code.tex)))
+(C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/generic/pgf/frontendlayer/tikz/
+libraries\tikzlibraryarrows.code.tex
+(C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/generic/pgf/libraries\pgflibrar
+yarrows.code.tex))
+(C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/generic/pgf/frontendlayer/tikz/
+libraries\tikzlibraryautomata.code.tex)
+(C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/latex/listings\lstlang1.sty)
+(C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/latex/listings\lstmisc.sty)
+(C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/latex/csquotes\csquotes.sty
+(C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/latex/csquotes\csquotes.def)
+(C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/latex/csquotes\csquotes.cfg))
+(C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/latex/biblatex\biblatex.sty
+(C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/latex/kvoptions\kvoptions.sty
+(C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/latex/kvsetkeys\kvsetkeys.sty))
+ (C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/latex/logreq\logreq.sty
+(C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/latex/logreq\logreq.def))
+(C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/latex/url\url.sty)
+(C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/latex/biblatex\blx-dm.def)
+(C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/latex/biblatex\blx-compat.def)
+(C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/latex/biblatex\blx-bibtex.def
+
+Package biblatex Warning: Using fall-back bibtex backend:
+(biblatex)                functionality may be reduced/unavailable.
+
+) (C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/latex/biblatex\biblatex.def)
+(C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/latex/biblatex\blx-natbib.def)
+(C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/latex/biblatex/bbx\numeric.bbx
+(C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/latex/biblatex/bbx\standard.bbx
+))
+(C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/latex/biblatex/cbx\numeric.cbx)
+(C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/latex/biblatex\biblatex.cfg)
+(C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/latex/biblatex\blx-case-expl3.s
+ty))
+(C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/latex/hyperref\hyperref.sty
+(C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/generic/kvdefinekeys\kvdefineke
+ys.sty)
+(C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/generic/pdfescape\pdfescape.sty
+) (C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/latex/hycolor\hycolor.sty)
+(C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/latex/hyperref\nameref.sty
+(C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/latex/refcount\refcount.sty)
+(C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/generic/gettitlestring\gettitle
+string.sty))
+(C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/generic/stringenc\stringenc.sty
+) (C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/latex/hyperref\pd1enc.def)
+(C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/generic/intcalc\intcalc.sty)
+(C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/latex/hyperref\puenc.def)
+(C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/generic/bitset\bitset.sty
+(C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/generic/bigintcalc\bigintcalc.s
+ty)))
+(C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/latex/hyperref\hpdftex.def
+(C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/latex/rerunfilecheck\rerunfilec
+heck.sty
+(C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/generic/uniquecounter\uniquecou
+nter.sty))) (main.aux (FrontBackMatter/Titlepage.aux)
+(FrontBackMatter/Plan-Review.aux) (FrontBackMatter/Declaration.aux)
+(FrontBackMatter/Quotation.aux) (FrontBackMatter/Abstract.aux)
+(FrontBackMatter/Acknowledgments.aux) (FrontBackMatter/Abbreviations.aux)
+(Chapters/Introduction.aux) (Chapters/Chapter1.aux) (Chapters/Chapter2.aux)
+(Chapters/Chapter3.aux) (Chapters/Summary.aux) (Appendices/AppendixA.aux))
+(C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/latex/translations/dicts\transl
+ations-basic-dictionary-english.trsl)
+(C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/context/base/mkii\supp-pdf.mkii
+[Loading MPS to PDF converter (version 2006.09.02).]
+)
+(C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/latex/epstopdf-pkg\epstopdf-bas
+e.sty
+(C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/latex/00miktex\epstopdf-sys.cfg
+))
+*geometry* driver: auto-detecting
+*geometry* detected driver: pdftex
+
+Package biblatex Warning: Language 'mongolian' not supported.
+(biblatex)                Using dummy definitions on input line 149.
+
+(C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/latex/biblatex/lbx\english.lbx)
+(main.bbl) (main.out) (main.out) (FrontBackMatter/Titlepage.tex [1{C:/Users/Hon
+gor/AppData/Local/MiKTeX/2.9/fonts/map/pdftex/pdftex.map} <./Figures/MUST_logo.
+png>] [1]) (FrontBackMatter/Plan-Review.tex
+(C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/latex/amsfonts\umsa.fd)
+(C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/latex/amsfonts\umsb.fd)
+[1]
+Underfull \hbox (badness 10000) in paragraph at lines 70--71
+[]\T2A/cmr/m/n/12 Программ хангамж мэргэжлийн оюутан Баянжаргал овогтой Хонгорз
+ул
+
+Underfull \hbox (badness 3118) in paragraph at lines 70--71
+\T2A/cmr/m/n/12 ба х°гжіілэлт^^Q сэдэвт бакалаврын дипломын ажлыг миний удирдла
+га дор
+
+Underfull \hbox (badness 3179) in paragraph at lines 72--73
+\T2A/cmr/m/n/12 нэгдсэн оноог тооцоолох алгоритмыг боловсруулан хэрэгжіілж, тур
+шилтаар
+
+Underfull \hbox (badness 1546) in paragraph at lines 74--75
+[]\T2A/cmr/m/n/12 Энэхіі ажлыг цаашид °рг°жіілэн х°гжіілснээр х°д°лм°рийн зах з
+ээл дэх
+[2] [3] [1] [2]) (FrontBackMatter/Declaration.tex
+--------------------
+ Р—РѕС…РёРѕРіС‡ СЌСЂС…РёР№РЅ С…Р°РјРіР°Р°Р»Р°Р»
+--------------------
+[1]) (FrontBackMatter/Quotation.tex) [2] (FrontBackMatter/Abstract.tex
+Underfull \hbox (badness 2452) in paragraph at lines 26--27
+[]\T2A/cmr/m/n/12 Ажлын хірээнд дотоод, гадаадын ижил т°стэй системіідийг харьц
+уулан
+
+Underfull \hbox (badness 4927) in paragraph at lines 26--27
+\T2A/cmr/m/n/12 шалгуурт інэлгээний арга зійд тулгуурлан шалгуурын жинг олон ул
+сын
+
+Underfull \hbox (badness 1496) in paragraph at lines 26--27
+\T2A/cmr/m/n/12 тооцох алгоритмыг боловсруулав. Системийг Next.js клиент тал, S
+pring Boot
+
+Underfull \hbox (badness 5637) in paragraph at lines 26--27
+\T2A/cmr/m/n/12 архитектураар х°гжіілж, нэвтрэлт, мэдээлэл оруулах, агуулгын ші
+ілтіір,
+) [3] (FrontBackMatter/Acknowledgments.tex
+--------------------
+ РўР°Р»Р°СЂС…Р°Р»
+--------------------
+
+Underfull \hbox (badness 1270) in paragraph at lines 12--13
+[]\T2A/cmr/m/n/12 Намайг бакалаврын дипломын ажил бичиж чадах хэмжээнд хіртэл з
+ааж
+) [4] (FrontBackMatter/Abbreviations.tex) [5] (main.toc
+Underfull \hbox (badness 1342) in paragraph at lines 8--8
+ [] [][][]\T2A/cmr/bx/n/12 Ажил олгогч байгууллагыг інэлэх системийн онол, арга
+ зійн 
+
+Underfull \hbox (badness 10000) in paragraph at lines 142--142
+ [] [][][]\T2A/cmr/bx/n/12 Ажил олгогч байгууллагыг інэлэх системийн зохиомж ба
+ 
+[6]) [7] (main.lof [8]
+Underfull \hbox (badness 3209) in paragraph at lines 44--44
+ [][] [][][]\T2A/cmr/m/n/12 Байгууллагын хуудас: нийт оноо, Ш1--Ш7 шалгуурын Ба
+йесын 
+
+Underfull \hbox (badness 10000) in paragraph at lines 45--45
+ [][] [][][]\T2A/cmr/m/n/12 Цалингийн таб: 5-аас ц°°н мэдээлэлтэй ангилалд ``Мэ
+дээлэл 
+
+Underfull \hbox (badness 10000) in paragraph at lines 49--49
+ [][] [][][]\T2A/cmr/m/n/12 Байгууллагын т°л°°л°гчийн самбар: інэлгээнд хариу б
+ичих, 
+) [9] (main.lot [10]) [11] (Chapters/Introduction.tex
+Underfull \hbox (badness 1596) in paragraph at lines 10--11
+\T2A/cmr/m/n/12 Ажил хайгч хін ажлын байрны санал хілээн авахаасаа °мн° тухайн 
+ажил
+
+Underfull \hbox (badness 1270) in paragraph at lines 12--13
+\T2A/cmr/m/n/12 зарын сайтууд зар байршуулах ійлчилгээ ізіілдэг боловч ажилтны 
+інэлгээ,
+
+Underfull \hbox (badness 1354) in paragraph at lines 12--13
+\T2A/cmr/m/n/12 цалингийн харьцуулалт агуулдаггій тул ажил хайгчид байгууллагын
+ талаарх
+
+Underfull \hbox (badness 4518) in paragraph at lines 15--16
+\T2A/cmr/m/n/12 Энэхіі дипломын ажлын зорилго нь ажилтнуудын нэрээ нууцлан бичс
+эн
+
+Underfull \hbox (badness 6001) in paragraph at lines 21--22
+[]\T2A/cmr/m/n/12 Ажил хайгч, ажилтнуудын дунд судалгаа явуулж, системд тавигда
+х
+
+Underfull \hbox (badness 2635) in paragraph at lines 22--23
+[]\T2A/cmr/m/n/12 Олон шалгуурт шийдвэр гаргалтын аргуудыг харьцуулж, ажил олго
+гч
+[1]
+Underfull \hbox (badness 5133) in paragraph at lines 33--34
+[]\T2A/cmr/bx/n/12 Дотоодын ижил т°стэй систем байхгій. \T2A/cmr/m/n/12 Гадаады
+н платформууд
+[2]
+Underfull \hbox (badness 1789) in paragraph at lines 45--46
+\T2A/cmr/m/n/12 цэгтэй TOP-SIS аргаар тооцдог тул шинэ байгууллага нэмэгдэхэд б
+усад
+
+Underfull \hbox (badness 1478) in paragraph at lines 47--48
+[]\T2A/cmr/m/n/12 Утасны дугаарыг з°вх°н HMAC хэшээр хадгалж, інэлгээг хэрэглэг
+чийн
+
+Underfull \hbox (badness 3803) in paragraph at lines 51--52
+\T2A/cmr/m/n/12 гаргахад, ажилтнуудад х°д°лм°рийн н°хц°лийн талаарх туршлагаа а
+юулгій
+
+Underfull \hbox (badness 2762) in paragraph at lines 51--52
+\T2A/cmr/m/n/12 хуваалцахад, ажил олгогч байгууллагуудад ажилтнуудаас эргэх хол
+боо авч,
+
+Underfull \hbox (badness 5519) in paragraph at lines 51--52
+\T2A/cmr/m/n/12 х°д°лм°рийн н°хц°л, байгууллагын сојлоо сайжруулахад дэмжлэг із
+іілнэ.
+
+Underfull \hbox (badness 10000) in paragraph at lines 54--55
+\T2A/cmr/m/n/12 Ажлын хірээнд Монгол Улсад ійл ажиллагаа явуулдаг ажил олгогч
+
+Underfull \hbox (badness 10000) in paragraph at lines 54--55
+\T2A/cmr/m/n/12 байгууллагуудад зориулсан вэб системийн судалгаа, шинжилгээ, зо
+хиомж,
+) [3] [4] (Chapters/Chapter1.tex
+{\Mongolian \CYRB \cyry \cyrl \cyrerev \cyrg } 1.
+[5]
+Underfull \hbox (badness 1728) in paragraph at lines 18--19
+[] [][] \T2A/cmr/m/n/12 Дипломын ажлын сэдэвтэй уялдуулан х°д°лм°рийн гэрээгээр
+ ажилтан авч
+
+Underfull \hbox (badness 1189) in paragraph at lines 33--34
+[]\T2A/cmr/m/n/12 Хојроос д°рв°н байгууллагыг шалгуур тус бірээр харьцуулж хара
+х
+[5]
+Underfull \hbox (badness 10000) in paragraph at lines 48--49
+[]\T2A/cmr/m/n/12 Байгууллагын т°л°°л°гч хууль јсны баримтаар т°л°°л°х эрхээ
+
+Underfull \hbox (badness 1072) in paragraph at lines 53--54
+[]\T2A/cmr/m/n/12 Бичвэрийг нийтлэхээс °мн° дірэмд суурилсан шіілтіірээр шалгаж
+,
+
+Underfull \hbox (badness 1314) in paragraph at lines 54--55
+[]\T2A/cmr/m/n/12 Админ байгууллагын біртгэлийн хісэлтийг шийдвэрлэж, маргаанта
+й
+[6] [7]
+Underfull \hbox (badness 10000) in paragraph at lines 76--76
+|[]\T2A/cmr/bx/n/17.28 Ижил т°стэй системіідийн харьцуулсан
+
+Underfull \hbox (badness 10000) in paragraph at lines 77--78
+[] [][] \T2A/cmr/m/n/12 Ажилтны інэлгээнд суурилсан ажил олгогч байгууллагын ін
+элгээний
+
+Underfull \hbox (badness 1314) in paragraph at lines 77--78
+\T2A/cmr/m/n/12 платформууд дэлхийн олон оронд х°гжс°н б°г°°д хэрэглэгчдэд байг
+ууллагын
+[8 <./Figures/chapter1/similar/zangia.png>]
+Underfull \hbox (badness 1205) in paragraph at lines 99--106
+\T2A/cmr/m/n/12 білэгт хэн біхэн мэдээлэл хуваалцаж, бусдаас асуух боломжтой бо
+ловч
+[9 <./Figures/chapter1/similar/unegui.png> <./Figures/chapter1/similar/facebook
+.png>] [10 <./Figures/chapter1/similar/glassdoor.png>]
+Underfull \hbox (badness 3635) in paragraph at lines 129--136
+\T2A/cmr/m/n/12 Kununu нь Герман, Австри, Швейцарь зэрэг герман хэлтэй орнуудад
+
+
+Underfull \hbox (badness 2662) in paragraph at lines 138--145
+\T2A/cmr/m/n/12 баталгаажуулж, нэрээ бірэн нууцалсан байдлаар ярилцдаг мэргэжли
+йн
+
+Underfull \hbox (badness 5756) in paragraph at lines 138--145
+\T2A/cmr/m/n/12 нийгэмлэг б°г°°д байгууллагын інэлгээ, цалингийн харьцуулалт хи
+йх
+[11 <./Figures/chapter1/similar/indeed.png> <./Figures/chapter1/similar/kununu.
+png>]
+Underfull \hbox (badness 1796) in paragraph at lines 147--154
+\T2A/cmr/m/n/12 JobPlanet нь ђмн°д Солонгосын ажил олгогч байгууллагын інэлгээн
+ий
+
+Underfull \hbox (badness 2809) in paragraph at lines 147--154
+\T2A/cmr/m/n/12 платформ б°г°°д байгууллагын інэлгээ, цалин, ярилцлагын туршлаг
+ыг
+[12 <./Figures/chapter1/similar/blind.png> <./Figures/chapter1/similar/jobplane
+t.png>]
+Underfull \hbox (badness 1253) in paragraph at lines 178--179
+[]\T2A/cmr/m/n/12 Анкет илгээх, байгууллагын
+
+Underfull \hbox (badness 10000) in paragraph at lines 180--181
+[]\T2A/cmr/m/n/12 Ажилтны інэлгээ,
+
+Underfull \hbox (badness 10000) in paragraph at lines 181--182
+[]\T2A/cmr/m/n/12 Байгууллагын мэдээллийг
+
+Underfull \hbox (badness 10000) in paragraph at lines 184--185
+[]\T2A/cmr/m/n/12 Зар інэгій, хялбар
+
+Underfull \hbox (badness 10000) in paragraph at lines 188--189
+\T2A/cmr/m/n/12 талаар мэдээлэл,
+
+Underfull \hbox (badness 10000) in paragraph at lines 190--190
+[]|\T2A/cmr/m/n/12 Facebook
+
+Underfull \hbox (badness 10000) in paragraph at lines 194--195
+[]\T2A/cmr/m/n/12 Мэдээлэл бітэцгій, хайх
+
+Underfull \hbox (badness 10000) in paragraph at lines 195--196
+[]\T2A/cmr/m/n/12 Агуулгын хяналтгій,
+
+Underfull \hbox (badness 10000) in paragraph at lines 195--196
+\T2A/cmr/m/n/12 хувийн мэдээлэл задрах
+
+Underfull \hbox (badness 1184) in paragraph at lines 198--199
+[]\T2A/cmr/m/n/12 “нэлгээ, цалин, ярилцлагыг
+
+Underfull \hbox (badness 1546) in paragraph at lines 200--201
+[]\T2A/cmr/m/n/12 ``ђгч байж авах'' бодлогоор
+
+Underfull \hbox (badness 10000) in paragraph at lines 202--203
+[]\T2A/cmr/m/n/12 Монголын байгууллагын
+
+Underfull \hbox (badness 2680) in paragraph at lines 206--207
+[]\T2A/cmr/m/n/12 “нэлгээ ажлын зартай нэг
+
+Underfull \hbox (badness 10000) in paragraph at lines 209--210
+[]\T2A/cmr/m/n/12 Монголд ійл ажиллагаа
+
+Underfull \hbox (badness 2237) in paragraph at lines 210--211
+[]\T2A/cmr/m/n/12 “нэлгээ нь ажлын зарын
+
+Underfull \hbox (badness 10000) in paragraph at lines 210--211
+\T2A/cmr/m/n/12 туслах хэсэг байдлаар
+
+Underfull \hbox (badness 4254) in paragraph at lines 214--215
+[]\T2A/cmr/m/n/12 Орон нутгийн хэл, хуульд
+
+Underfull \hbox (badness 10000) in paragraph at lines 216--217
+[]\T2A/cmr/m/n/12 З°вх°н герман хэлтэй
+
+Underfull \hbox (badness 10000) in paragraph at lines 219--220
+[]\T2A/cmr/m/n/12 Ажлын и-мэйлээр
+
+Underfull \hbox (badness 10000) in paragraph at lines 223--224
+[]\T2A/cmr/m/n/12 Голчлон технологийн
+
+Underfull \hbox (badness 10000) in paragraph at lines 227--228
+[]\T2A/cmr/m/n/12 Цалин, ярилцлагын
+
+Underfull \hbox (badness 10000) in paragraph at lines 229--230
+[]\T2A/cmr/m/n/12 З°вх°н Солонгосын зах
+
+Underfull \hbox (badness 10000) in paragraph at lines 232--233
+[]\T2A/cmr/m/n/12 Х°гжиж буй орны
+
+Underfull \hbox (badness 10000) in paragraph at lines 235--236
+[]\T2A/cmr/m/n/12 З°вх°н Энэтхэгийн
+[13 <./Figures/chapter1/similar/ambitionbox.png>] [14]
+Underfull \hbox (badness 3250) in paragraph at lines 264--265
+[] [][] \T2A/cmr/m/n/12 Хіснэгт [][]1.2[][]-аас харахад гадаадын платформууд аж
+илтны інэлгээ, цалин,
+[15]
+Underfull \hbox (badness 1127) in paragraph at lines 287--289
+[]\T2A/cmr/m/n/12 Нийт судалгаанд хамрагдсан хіміісээс \T2A/cmr/bx/n/12 Таны од
+оогийн байдал? \T2A/cmr/m/n/12 гэдэг
+[16 <./Figures/chapter1/survey/q1.png>]
+Underfull \hbox (badness 10000) in paragraph at lines 314--316
+[]\T2A/cmr/m/n/12 Нийт судалгаанд хамрагдсан хіміісээс \T2A/cmr/bx/n/12 Ажилд о
+рохоосоо °мн°
+[17 <./Figures/chapter1/survey/q2.png> <./Figures/chapter1/survey/q3.png>]
+Underfull \hbox (badness 1147) in paragraph at lines 336--336
+[]\T2A/cmr/m/sc/10.95 Зураг 1.14: |\T2A/cmr/m/n/10.95 Ажлын байр сонгоход н°л°°
+л°х хічин зійлсийн ач
+[18 <./Figures/chapter1/survey/q4.png>]
+Underfull \hbox (badness 3138) in paragraph at lines 340--342
+[]\T2A/cmr/m/n/12 Нийт судалгаанд хамрагдсан хіміісээс \T2A/cmr/bx/n/12 Та ажлы
+н байранд дараах
+
+Underfull \hbox (badness 1694) in paragraph at lines 356--358
+[]\T2A/cmr/m/n/12 Нийт судалгаанд хамрагдсан хіміісээс \T2A/cmr/bx/n/12 Хэрэв т
+улгарсан бол ажилд
+[19 <./Figures/chapter1/survey/q5.png> <./Figures/chapter1/survey/q6.png>]
+Underfull \hbox (badness 1735) in paragraph at lines 370--372
+[]\T2A/cmr/m/n/12 Нийт судалгаанд хамрагдсан хіміісээс \T2A/cmr/bx/n/12 Та °°ри
+йн ажиллаж байсан
+[20 <./Figures/chapter1/survey/q7.png> <./Figures/chapter1/survey/q8.png>]
+[21 <./Figures/chapter1/survey/q9.png> <./Figures/chapter1/survey/q10.png>]
+Underfull \hbox (badness 4353) in paragraph at lines 422--422
+[]\T2A/cmr/m/sc/10.95 Хіснэгт 1.3: |\T2A/cmr/m/n/10.95 Хэрэглэгчийн судалгааны 
+ір дін ба системийн
+
+Overfull \hbox (1.21324pt too wide) in paragraph at lines 437--437
+[]|\T2A/cmr/m/n/12 Ашиглалтын 
+[22] [23]
+Underfull \hbox (badness 1960) in paragraph at lines 443--443
+|[]\T2A/cmr/bx/n/17.28 Ажил олгогч байгууллагын інэлгээний арга
+
+Underfull \hbox (badness 10000) in paragraph at lines 453--453
+\T2A/cmr/m/n/12 тівшинтэй харьцуулахад хэр
+
+Underfull \hbox (badness 10000) in paragraph at lines 454--454
+[]|\T2A/cmr/m/n/12 Цалин, урамшууллыг тогтсон
+
+Underfull \hbox (badness 10000) in paragraph at lines 455--455
+[]|\T2A/cmr/m/n/12 Гэрээний шударга
+
+Underfull \hbox (badness 10000) in paragraph at lines 455--455
+\T2A/cmr/m/n/12 ажлын байрны тодорхойлолтоос
+
+Underfull \hbox (badness 10000) in paragraph at lines 456--456
+[]|\T2A/cmr/m/n/12 Иліі цаг, тііний х°лс, ажил
+
+Underfull \hbox (badness 10000) in paragraph at lines 457--457
+[]|\T2A/cmr/m/n/12 Удирдлагын
+
+Underfull \hbox (badness 10000) in paragraph at lines 457--457
+[]|\T2A/cmr/m/n/12 Удирдлагын харилцаа, ажилтныг
+
+Underfull \hbox (badness 10000) in paragraph at lines 459--459
+[]|\T2A/cmr/m/n/12 Х°д°лм°рийн
+
+Underfull \hbox (badness 1394) in paragraph at lines 459--459
+[]|\T2A/cmr/m/n/12 Х°д°лм°р хамгаалал, эрііл ахуйн
+[24]
+Underfull \hbox (badness 1975) in paragraph at lines 465--467
+\T2A/cmr/m/n/12 інэлж, эрэмбэлэх зорилготой [[][]28[][]]. Энэхіі ажилд хувилбар
+ нь ажил олгогч
+
+Underfull \hbox (badness 3623) in paragraph at lines 465--467
+\T2A/cmr/m/n/12 байгууллага, шалгуур нь Ш1--Ш7 болно. Аргуудыг нэгдсэн тэмдэглэ
+гээгээр
+[25]
+Underfull \hbox (badness 1253) in paragraph at lines 499--501
+[] [][] \T2A/cmr/m/n/12 Шатлалын шинжилгээний аргыг Т.Саати боловсруулсан б°г°°
+д шийдвэрийн
+[26]
+Underfull \hbox (badness 5592) in paragraph at lines 519--520
+[] [][] \T2A/cmr/m/n/12 Сілжээний шинжилгээний арга нь AHP-ийн ер°нхийлс°н хэлб
+эр б°г°°д
+
+Underfull \hbox (badness 1603) in paragraph at lines 519--520
+\T2A/cmr/m/n/12 шалгууруудын хоорондын хамаарал болон буцах холбоог шатлал бус 
+сілжээ
+
+Underfull \hbox (badness 1048) in paragraph at lines 519--520
+\T2A/cmr/m/n/12 хэлбэрээр загварчилдаг [[][]29[][]]. Элемент бірийн бусад элеме
+нтэд ізіілэх н°л°°г
+
+Underfull \hbox (badness 1082) in paragraph at lines 519--520
+\T2A/cmr/m/n/12 жингій суперматриц $\OML/cmm/m/it/12 W$ \T2A/cmr/m/n/12 байгуул
+на. Баганын нийлбэр нь 1 байхаар жигнэсэн
+[27] [28]
+Underfull \hbox (badness 1286) in paragraph at lines 552--553
+[] [][] \T2A/cmr/m/n/12 VIKOR арга нь олонхийн ашиг болон хамгийн муу шалгуурын
+ харамслыг
+[29]
+Underfull \hbox (badness 4467) in paragraph at lines 570--571
+[] [][] \T2A/cmr/m/n/12 PROMETHEE II арга нь шалгуур бірт давуу байдлын функц с
+онгож,
+
+Underfull \hbox (badness 1931) in paragraph at lines 570--571
+\T2A/cmr/m/n/12 хувилбаруудын хосын давуу байдлаас урсгал тооцож эрэмбэлдэг [[]
+[]32[][]]. $\OML/cmm/m/it/12 j$ \T2A/cmr/m/n/12 дэх
+
+Underfull \hbox (badness 5681) in paragraph at lines 581--582
+[] [][] \T2A/cmr/m/n/12 MOO-RA арга нь шалгуурын утгыг вектороор нормчилж ([][]
+1.9[][]), ашгийн
+
+Underfull \hbox (badness 1019) in paragraph at lines 581--582
+\T2A/cmr/m/n/12 шалгууруудын жинтэй нийлбэрээс зардлын шалгууруудын жинтэй нийл
+бэрийг
+
+Underfull \hbox (badness 2556) in paragraph at lines 585--586
+[] [][] \T2A/cmr/m/n/12 Хувилбаруудыг $\OML/cmm/m/it/12 y[]$\T2A/cmr/m/n/12 -ий
+н ихээс бага руу эрэмбэлэх б°г°°д аргын давуу тал
+
+Underfull \hbox (badness 1960) in paragraph at lines 585--586
+\T2A/cmr/m/n/12 нь тооцоолол бага, ір дін тогтвортой байдалд оршино. Харин сул 
+тал нь
+[30]
+Underfull \hbox (badness 10000) in paragraph at lines 598--598
+|[]\T2A/cmr/bx/n/14.4 “нэлгээний аргуудын харьцуулалт ба сонголтын
+
+Underfull \hbox (badness 1102) in paragraph at lines 600--601
+[] [][] \T2A/cmr/m/n/12 MCDM аргууд °°р °°р н°хц°лд зориулагдсан б°г°°д нэг °г°
+гд°л дээр °°р
+
+Underfull \hbox (badness 10000) in paragraph at lines 618--618
+[]\T2A/cmr/m/sc/10.95 Хіснэгт 1.5: |\T2A/cmr/m/n/10.95 Олон шалгуурт шийдвэр га
+ргалтын аргуудын
+[31]
+Underfull \hbox (badness 10000) in paragraph at lines 643--645
+[] [][] \T2A/cmr/m/n/12 Шалгуурын жинг ц°°н хіний оролцоотой судалгааны дунджаа
+с шууд
+
+Underfull \hbox (badness 2932) in paragraph at lines 643--645
+\T2A/cmr/m/n/12 харьцуулалтын інэлгээг олон улсын томоохон тіівэр біхий судалга
+а, олон
+[32]
+Underfull \hbox (badness 1082) in paragraph at lines 645--646
+[]\T2A/cmr/bx/n/12 Glassdoor Eco-nom-ic Re-search (2023). \T2A/cmr/m/n/12 АНУ-ы
+н ажилтнуудын сая сая
+
+Underfull \hbox (badness 1852) in paragraph at lines 646--647
+[]\T2A/cmr/bx/n/12 Randstad Em-ploy-er Brand Re-search (2024). \T2A/cmr/m/n/12 
+32 орны 172000 гаруй
+
+Underfull \hbox (badness 1087) in paragraph at lines 646--647
+\T2A/cmr/m/n/12 баталгаат байдал гуравдугаарт, ажлын таатай уур амьсгал д°р°вді
+гээрт
+
+Underfull \hbox (badness 1527) in paragraph at lines 648--649
+[]\T2A/cmr/bx/n/12 ОУХБ-ын баримт бичиг. \T2A/cmr/m/n/12 Цалин хамгаалах тухай 
+95 дугаар конвенц
+
+Underfull \hbox (badness 1057) in paragraph at lines 648--649
+\T2A/cmr/m/n/12 нь цалинг тогтмол хугацаанд бірэн олгохыг шаарддаг [[][]40[][]]
+. ОУХБ 2022
+
+Underfull \hbox (badness 1205) in paragraph at lines 648--649
+\T2A/cmr/m/n/12 онд аюулгій, эрііл ажлын орчныг х°д°лм°рийн індсэн зарчим, эрхи
+йн
+
+Underfull \hbox (badness 1448) in paragraph at lines 651--652
+\T2A/cmr/m/n/12 харилцаатай; Ш1 (цалингийн тівшин) нь Randstad-ийн нэгдігээр, S
+HRM-ийн
+[33]
+Underfull \hbox (badness 2772) in paragraph at lines 681--682
+\T2A/cmr/m/n/12 Монголын ажилтнуудын тэргіілэх чиглэлтэй нийцэж буй эсэхийг шал
+гахад
+[34]
+Underfull \hbox (badness 2970) in paragraph at lines 683--684
+[] [][] \T2A/cmr/m/n/12 Жингийн тодорхойгій байдал оноонд хэрхэн н°л°°л°хийг ша
+лгахын тулд
+
+Underfull \hbox (badness 1152) in paragraph at lines 686--687
+[] [][] \T2A/cmr/m/n/12 TOPSIS-ийн шийдвэрийн матрицын $\OML/cmm/m/it/12 x[]$ \
+T2A/cmr/m/n/12 утгыг $\OML/cmm/m/it/12 i$ \T2A/cmr/m/n/12 байгууллагын $\OML/cm
+m/m/it/12 j$ \T2A/cmr/m/n/12 шалгуурын
+
+Underfull \hbox (badness 1331) in paragraph at lines 693--694
+[] [][] \T2A/cmr/m/n/12 Сонгодог TOP-SIS аргын тооцооллын алхмыг [][]1.5.1[][]-
+д ([][]1.9[][])--([][]1.12[][]) томьјогоор
+
+Underfull \hbox (badness 1371) in paragraph at lines 695--696
+\T2A/cmr/m/n/12 утгаас хамаардаг. Иймээс шинэ байгууллага нэмэгдэх эсвэл хасагд
+ахад бусад
+
+Underfull \hbox (badness 2050) in paragraph at lines 695--696
+\T2A/cmr/m/n/12 байгууллагын оноо, заримдаа хоорондын эрэмбэ °°рчл°гдд°г. “іний
+г эрэмбэ
+[35]
+Underfull \hbox (badness 1484) in paragraph at lines 697--698
+[] [][] \T2A/cmr/m/n/12 Энэ асуудлыг шийдэхийн тулд жишиг цэгийг байгууллагууды
+н утгаас бус,
+[36]
+Underfull \hbox (badness 1721) in paragraph at lines 714--715
+\T2A/cmr/m/n/12 байхыг математикаар баталгаажуулдаг [[][]45[][]]. Хамгийн хічтэ
+й хамгаалалт
+
+Underfull \hbox (badness 5622) in paragraph at lines 727--728
+\T2A/cmr/m/n/12 устгахыг шаарддаг [[][]49[][]]. Утасны дугаарыг хэшлэн хадгалах
+, байгууллагын
+
+Underfull \hbox (badness 4846) in paragraph at lines 727--728
+\T2A/cmr/m/n/12 системээс сіілийн 30 хоногт авсан улсын біртгэлийн лавлагаа, гі
+йцэтгэх
+[37]
+Underfull \hbox (badness 10000) in paragraph at lines 730--730
+|[]\T2A/cmr/bx/n/17.28 Программ хангамж х°гжіілэх аргачлалын
+
+Underfull \hbox (badness 1072) in paragraph at lines 731--732
+[] [][] \T2A/cmr/m/n/12 Программ хангамж х°гжіілэх аргачлалыг уламжлалт (Wa-ter
+-fall) болон уян
+
+Underfull \hbox (badness 3260) in paragraph at lines 735--736
+\T2A/cmr/m/n/12 Жишээлбэл, шііхийн шийдвэрийн мэдээлэл импортлох, хиймэл оюуны
+
+Underfull \hbox (badness 4096) in paragraph at lines 736--737
+[]\T2A/cmr/bx/n/12 Эрсдэлийг эрт бууруулна: \T2A/cmr/m/n/12 Хамгийн эрсдэлтэй х
+эсэг болох онооны
+
+Underfull \hbox (badness 1565) in paragraph at lines 736--737
+\T2A/cmr/m/n/12 алгоритмыг эхний давталтуудад тусад нь хэрэгжіілж, нэгжийн тест
+ээр
+[38]
+Underfull \hbox (badness 10000) in paragraph at lines 743--744
+[]\T2A/cmr/m/n/12 Зохиомж, онооны алгоритм -- Архитектур, °г°гдлийн сангийн схе
+м,
+
+Underfull \hbox (badness 5274) in paragraph at lines 745--746
+\T2A/cmr/m/n/12 агуулгын шіілтіір, маргаантай інэлгээ, шалгуурын жин тохируулах
+,
+
+Underfull \hbox (badness 1565) in paragraph at lines 751--753
+\T2A/cmr/m/n/12 ашиглах технологи, тэдгээрийг сонгосон індэслэлийг энэ хэсэгт т
+айлбарлана.
+
+Underfull \hbox (badness 10000) in paragraph at lines 755--756
+[]\T2A/cmr/m/n/12 давхаргат бітэц (Con-troller, Ser-vice, Repos-i-to-ry), хамаа
+рлын тарилга
+
+Underfull \hbox (badness 10000) in paragraph at lines 755--756
+\T2A/cmr/m/n/12 (de-pen-den-cy in-jec-tion), гійлгээний удирдлагыг бэлэн олгодо
+г, °рг°н
+
+Underfull \hbox (badness 2828) in paragraph at lines 757--758
+[]\T2A/cmr/m/n/12 утасны дугаарыг ил хадгалахгійгээр нэвтріілж, сервер талд т°л
+°вгій
+[39]
+Underfull \hbox (badness 5331) in paragraph at lines 773--774
+[]\T2A/cmr/m/n/12 Хувилбар хурдан °°рчл°гдд°г тул шинэ боломжуудыг байнга судла
+х
+
+Underfull \hbox (badness 4699) in paragraph at lines 783--784
+\T2A/cmr/m/n/12 байдал, тест зэрэг модулийг нэг стандартаар олгодог [[][]59[][]
+]. Сервер талын
+
+Overfull \hbox (7.3793pt too wide) in paragraph at lines 793--793
+[]|\T2A/cmr/m/n/10.95 Тэмдэглэгээгээр 
+
+Overfull \hbox (7.4437pt too wide) in paragraph at lines 793--793
+\T2A/cmr/m/n/10.95 (@Trans-ac-tion-al)|  
+[40]
+Underfull \hbox (badness 10000) in paragraph at lines 806--807
+[]\T2A/cmr/m/n/12 Controller, Ser-vice, Repos-i-to-ry давхаргыг тэмдэглэгээгээр
+ (an-no-ta-tion)
+
+Underfull \hbox (badness 5490) in paragraph at lines 807--808
+[]\T2A/cmr/m/n/12 @Transactional тэмдэглэгээгээр олон хіснэгтийг °°рчл°х ійлдли
+йг нэг
+
+Underfull \hbox (badness 2503) in paragraph at lines 813--814
+[]\T2A/cmr/m/n/12 Клиент талаас °°р хэлээр бичигдэх тул °г°гдлийн бітцийг хојр 
+талд
+[41]
+Underfull \hbox (badness 1675) in paragraph at lines 820--821
+\T2A/cmr/m/n/12 асуулга, цалингийн медиан тооцоход тохиромжгій. Ja-va объектыг 
+хіснэгттэй
+
+Underfull \hbox (badness 1546) in paragraph at lines 820--821
+\T2A/cmr/m/n/12 аргын нэрээс асуулгыг автоматаар іісгэдэг тул энгийн асуулгад S
+QL бичих
+
+Underfull \hbox (badness 1215) in paragraph at lines 822--823
+[] [][] \T2A/cmr/m/n/12 Энэхіі хослолын сул тал нь JPA-ийн залхуу ачаалал (lazy
+ load-ing) буруу
+)
+Underfull \hbox (badness 1603) in paragraph at lines 833--190
+\T2A/cmr/m/n/12 платформ нь ажил хайгчийн мэдээллийн хомсдолыг бууруулж, ажил о
+лгогч
+
+Underfull \hbox (badness 1394) in paragraph at lines 833--190
+\T2A/cmr/m/n/12 хэрэглэгчийн судалгаагаар оролцогчдын 80.6% нь ажлын байранд ас
+уудалтай
+[42] [43] (Chapters/Chapter2.tex
+{\Mongolian \CYRB \cyry \cyrl \cyrerev \cyrg } 2.
+[44]
+Underfull \hbox (badness 10000) in paragraph at lines 7--7
+|[]\T2A/cmr/bx/n/17.28 Системийн ійл ажиллагааны ер°нхий
+
+Underfull \hbox (badness 3701) in paragraph at lines 8--9
+[] [][] \T2A/cmr/m/n/12 Хэрэглэгч нэвтрэлгійгээр байгууллага хайх, байгууллагын
+ профайл, оноо,
+
+Underfull \hbox (badness 1231) in paragraph at lines 10--12
+[] [][] \T2A/cmr/m/n/12 Нэвтэрсэн хэрэглэгч ажиллаж байсан байгууллагын талаар 
+гурван т°рлийн
+[44]
+Underfull \hbox (badness 10000) in paragraph at lines 30--31
+[]\T2A/cmr/m/n/12 Монголын ажил олгогч
+
+Underfull \hbox (badness 10000) in paragraph at lines 30--31
+\T2A/cmr/m/n/12 байгууллагуудыг хамарсан,
+
+Underfull \hbox (badness 10000) in paragraph at lines 31--32
+[]\T2A/cmr/m/n/12 Утасны дугаарыг з°вх°н хэш
+
+Underfull \hbox (badness 10000) in paragraph at lines 31--32
+\T2A/cmr/m/n/12 хэлбэрээр хадгалж, інэлгээг
+
+Underfull \hbox (badness 2253) in paragraph at lines 33--34
+[]\T2A/cmr/m/n/12 Цалинг цагт нь олгох, гэрээний
+
+Underfull \hbox (badness 7451) in paragraph at lines 33--34
+\T2A/cmr/m/n/12 шударга байдал зэрэг Монголд
+
+Underfull \hbox (badness 1102) in paragraph at lines 35--36
+[]\T2A/cmr/m/n/12 Эхэн іед інэлгээ ц°°н тул олон
+
+Underfull \hbox (badness 10000) in paragraph at lines 36--37
+[]\T2A/cmr/m/n/12 Нэрээ нууцалсан тул санаатай
+
+Underfull \hbox (badness 10000) in paragraph at lines 37--38
+[]\T2A/cmr/m/n/12 Байгууллагын баримтыг админ
+
+Underfull \hbox (badness 2245) in paragraph at lines 42--43
+[]\T2A/cmr/m/n/12 Ажилд орохоосоо °мн° мэдээлэл
+
+Underfull \hbox (badness 10000) in paragraph at lines 45--46
+[]\T2A/cmr/m/n/12 Нэгтгэсэн °г°гдлийг судлаачид,
+
+Underfull \hbox (badness 4254) in paragraph at lines 47--48
+[]\T2A/cmr/m/n/12 Нэр хінд гутаасан гэх гомдол,
+
+Underfull \hbox (badness 8056) in paragraph at lines 48--49
+\T2A/cmr/m/n/12 устгуулах, хічээр сайн інэлгээ
+
+Underfull \hbox (badness 10000) in paragraph at lines 49--50
+[]\T2A/cmr/m/n/12 Glassdoor зэрэг том платформ
+
+Underfull \hbox (badness 7759) in paragraph at lines 50--51
+[]\T2A/cmr/m/n/12 Хэрэглэгч інэлгээ бичихийг ач
+[45]
+Underfull \hbox (badness 3209) in paragraph at lines 59--60
+[]\T2A/cmr/bx/n/12 Байгууллагын т°л°°л°гч \T2A/cmr/m/n/12 -- Байгууллагыг т°л°°
+л°х эрхээ баримтаар
+
+Underfull \hbox (badness 1990) in paragraph at lines 60--61
+[]\T2A/cmr/bx/n/12 Админ \T2A/cmr/m/n/12 -- Байгууллагын хісэлт, маргаантай мэд
+ээлэл, шалгуурын жин,
+
+Underfull \hbox (badness 1077) in paragraph at lines 74--75
+[]\T2A/cmr/m/n/12 Хэрэглэгч байгууллагыг нэр, салбар, байршил, оноогоор хайж ші
+іх
+
+Underfull \hbox (badness 1009) in paragraph at lines 83--84
+[]\T2A/cmr/m/n/12 Хэрэглэгч °°рийн оруулсан мэдээллийг засах, устгах, нэрээ нуу
+цлах
+
+Underfull \hbox (badness 1596) in paragraph at lines 90--91
+[]\T2A/cmr/m/n/12 Систем 5-аас ц°°н інэлгээтэй байгууллагын оноо болон 5-аас ц°
+°н
+[46]
+Underfull \hbox (badness 4096) in paragraph at lines 94--95
+[]\T2A/cmr/m/n/12 Хэрэглэгч хууль јсны баримт, албан јсны и-мэйлээр байгууллага
+
+
+Underfull \hbox (badness 2142) in paragraph at lines 109--111
+[] [][] \T2A/cmr/m/n/12 Функцийн бус шаардлагыг ISO/IEC 25010 программ хангамжи
+йн чанарын
+
+Underfull \hbox (badness 4060) in paragraph at lines 113--114
+[]\T2A/cmr/m/n/12 Байгууллагын профайл хуудас хэвийн н°хц°лд 3 секундээс доош
+[47]
+Underfull \hbox (badness 10000) in paragraph at lines 128--129
+[]\T2A/cmr/m/n/12 Нэг байгууллагын оноо °°рчл°гд°х°д бусад байгууллагын оноо
+
+Underfull \hbox (badness 6445) in paragraph at lines 147--148
+\T2A/cmr/m/n/12 Байгууллагын т°л°°л°гч, Админ гэсэн гурван тоглогч, 16 юзкейс б
+айна.
+[48]
+Underfull \hbox (badness 10000) in paragraph at lines 175--175
+[]\T2A/cmr/m/n/12 4. Шіілтіірт тохирох идэвхтэй байгууллагуудын
+
+Underfull \hbox (badness 1248) in paragraph at lines 175--175
+\T2A/cmr/m/n/12 нэр, салбар, оноо, інэлгээний тоо жагсаалт хэлбэрээр
+
+Underfull \hbox (badness 10000) in paragraph at lines 179--179
+[]|\T2A/cmr/m/n/12 4а. Тохирох байгууллага олдоогій тохиолдолд
+[49 <./Figures/chapter2/usecase.png (PNG copy)>]
+Underfull \hbox (badness 10000) in paragraph at lines 197--197
+[]\T2A/cmr/m/n/12 4. Нийтлэгдсэн інэлгээніід болон тэдгээрт бичсэн
+
+Underfull \hbox (badness 1533) in paragraph at lines 197--197
+\T2A/cmr/m/n/12 байгууллагын хариу шинээс хуучин руу эрэмбэлэгдэн,
+
+Underfull \hbox (badness 1389) in paragraph at lines 198--198
+\T2A/cmr/m/n/12 ангилал тус бірийн цалингийн хамгийн бага, медиан,
+[50]
+Underfull \hbox (badness 10000) in paragraph at lines 215--215
+[]|\T2A/cmr/m/n/12 Хэрэглэгч 2--4 байгууллагыг шалгуур тус бірээр
+
+Underfull \hbox (badness 7133) in paragraph at lines 218--218
+[]|\T2A/cmr/m/n/12 1. Хэрэглэгч байгууллагын профайл эсвэл хайлтын
+
+Underfull \hbox (badness 1859) in paragraph at lines 221--221
+\T2A/cmr/m/n/12 інэлгээний тоо, цалингийн медиан хіснэгтэд зэрэгцэн
+[51]
+Underfull \hbox (badness 10000) in paragraph at lines 229--229
+[]\T2A/cmr/m/sc/10.95 Хіснэгт 2.5: |\T2A/cmr/m/n/10.95 Байгууллагыг інэлж тайлб
+арлах юзкейсийн
+
+Underfull \hbox (badness 10000) in paragraph at lines 237--237
+[]|\T2A/cmr/m/n/12 Хэрэглэгч ажиллаж байсан эсвэл ажиллаж буй
+
+Underfull \hbox (badness 2237) in paragraph at lines 237--237
+\T2A/cmr/m/n/12 байгууллагыгаа долоон шалгуураар 1--5 одоор інэлж,
+
+Underfull \hbox (badness 3323) in paragraph at lines 241--241
+[]\T2A/cmr/m/n/12 2. Хэрэглэгчийн біртгэл хаагдаагій эсэх шалгагдаж,
+
+Underfull \hbox (badness 1817) in paragraph at lines 242--242
+[]\T2A/cmr/m/n/12 3. Хэрэглэгч Ш1--Ш7 шалгуур тус бірийг 1--5 одоор
+
+Underfull \hbox (badness 1292) in paragraph at lines 242--242
+\T2A/cmr/m/n/12 ажиллаж буй, ажиллаж байсан) болон нэрээ нууцлах
+
+Underfull \hbox (badness 2790) in paragraph at lines 245--245
+[]\T2A/cmr/m/n/12 6. Талбаруудын утга болон сіілийн 12 сард тухайн
+
+Underfull \hbox (badness 7722) in paragraph at lines 251--251
+[]|\T2A/cmr/m/n/12 2а. Хэрэглэгчийн біртгэл хаагдсан бол ``Таны эрх
+
+Underfull \hbox (badness 3547) in paragraph at lines 254--254
+\T2A/cmr/m/n/12 дараа нийтлэгдэнэ'' гэсэн мэдэгдэл харагдаад юзкейс
+[52]
+Underfull \hbox (badness 10000) in paragraph at lines 258--258
+[]\T2A/cmr/m/sc/10.95 Хіснэгт 2.6: |\T2A/cmr/m/n/10.95 Цалин, гэрээний н°хц°л о
+руулах юзкейсийн
+
+Underfull \hbox (badness 5417) in paragraph at lines 266--266
+[]|\T2A/cmr/m/n/12 Хэрэглэгч байгууллагад авч байсан цалин, гэрээний
+
+Underfull \hbox (badness 2042) in paragraph at lines 271--271
+[]\T2A/cmr/m/n/12 3. Хэрэглэгч албан тушаалын ангилал, сарын цалин,
+
+Underfull \hbox (badness 3019) in paragraph at lines 274--274
+[]\T2A/cmr/m/n/12 6. Мэдээлэл нэрээ нууцалсан хэлбэрээр хадгалагдаж,
+
+Underfull \hbox (badness 2237) in paragraph at lines 275--275
+[]|\T2A/cmr/m/n/12 Цалингийн мэдээлэл хадгалагдаж, тухайн ангилалд 5
+
+Underfull \hbox (badness 2237) in paragraph at lines 278--278
+[]\T2A/cmr/m/n/12 5б. Сіілийн 12 сард тухайн байгууллагад цалингийн
+
+Underfull \hbox (badness 3229) in paragraph at lines 278--278
+\T2A/cmr/m/n/12 мэдээлэл оруулсан бол °мн°х мэдээлэл архивлагдаж,
+[53]
+Underfull \hbox (badness 1117) in paragraph at lines 290--290
+[]|\T2A/cmr/m/n/12 Хэрэглэгч байгууллагад ажилд орох ярилцлагад орсон
+
+Underfull \hbox (badness 1371) in paragraph at lines 295--295
+\T2A/cmr/m/n/12 асуултууд, хіндийн зэрэг (1--5), ір дін (санал авсан,
+
+Underfull \hbox (badness 2351) in paragraph at lines 297--297
+[]\T2A/cmr/m/n/12 5. Талбаруудын утга, жилд нэг удаа оруулах дірэм
+
+Underfull \hbox (badness 10000) in paragraph at lines 298--298
+[]\T2A/cmr/m/n/12 6. Ярилцлагын туршлага нийтлэгдэж, ``Мэдээлэл
+
+Underfull \hbox (badness 7796) in paragraph at lines 299--299
+[]|\T2A/cmr/m/n/12 Ярилцлагын туршлага °г°гдлийн санд хадгалагдаж,
+[54]
+Underfull \hbox (badness 2856) in paragraph at lines 305--305
+[]\T2A/cmr/m/sc/10.95 Хіснэгт 2.8: |\T2A/cmr/m/n/10.95 ђ°рийн оруулсан мэдээлли
+йг удирдах юзкейсийн
+
+Underfull \hbox (badness 2042) in paragraph at lines 316--316
+[]|\T2A/cmr/m/n/12 1. Хэрэглэгч ``Миний мэдээлэл'' хэсэгт ороход юзкейс
+
+Underfull \hbox (badness 10000) in paragraph at lines 319--319
+[]\T2A/cmr/m/n/12 4. ђ°рчл°лт шалгагдан хадгалагдаж, шаардлагатай
+
+Underfull \hbox (badness 2229) in paragraph at lines 320--320
+[]|\T2A/cmr/m/n/12 Хэрэглэгчийн мэдээлэл шинэчлэгдсэн эсвэл устгагдсан
+
+Underfull \hbox (badness 2173) in paragraph at lines 323--323
+[]\T2A/cmr/m/n/12 3б. Хэрэглэгч інэлгээн дээрээ нэрээ нууцлах эсэхийг
+[55]
+Underfull \hbox (badness 6493) in paragraph at lines 335--335
+[]|\T2A/cmr/m/n/12 Хэрэглэгч Хіний хувийн мэдээлэл хамгаалах тухай
+
+Underfull \hbox (badness 2035) in paragraph at lines 342--342
+\T2A/cmr/m/n/12 інэлгээ, цалингийн мэдээлэл байгууллагын статистикт
+[56]
+Underfull \hbox (badness 1325) in paragraph at lines 348--348
+[]\T2A/cmr/m/sc/10.95 Хіснэгт 2.10: |\T2A/cmr/m/n/10.95 Байгууллага біртгіілэх 
+хісэлт гаргах юзкейсийн
+
+Underfull \hbox (badness 2384) in paragraph at lines 356--356
+[]|\T2A/cmr/m/n/12 Байгууллагын т°л°°л°гч байгууллагыг т°л°°л°х эрхээ
+
+Underfull \hbox (badness 2189) in paragraph at lines 359--359
+[]|\T2A/cmr/m/n/12 1. Хэрэглэгч ``Байгууллагаа біртгіілэх'' товч дарахад
+
+Underfull \hbox (badness 3635) in paragraph at lines 360--360
+[]\T2A/cmr/m/n/12 2. Хэрэглэгч байгууллагыг хайж, біртгэлтэй эсэхийг
+
+Underfull \hbox (badness 6792) in paragraph at lines 361--361
+[]\T2A/cmr/m/n/12 3. Хэрэглэгч байгууллагын нэр, регистрийн дугаар,
+
+Underfull \hbox (badness 10000) in paragraph at lines 361--361
+\T2A/cmr/m/n/12 e-Mongolia-гаас авсан улсын біртгэлийн лавлагаа,
+
+Underfull \hbox (badness 3758) in paragraph at lines 361--361
+\T2A/cmr/m/n/12 гійцэтгэх захирлын иргэний інэмлэх эсвэл тамгатай
+
+Underfull \hbox (badness 10000) in paragraph at lines 362--362
+[]\T2A/cmr/m/n/12 4. Лавлагааны огноо 30 хоногоос хэтрээгій эсэх
+
+Underfull \hbox (badness 2384) in paragraph at lines 363--363
+[]\T2A/cmr/m/n/12 5. Албан јсны и-мэйл хаяг руу баталгаажуулах код
+
+Underfull \hbox (badness 10000) in paragraph at lines 365--365
+[]\T2A/cmr/m/n/12 7. Код шалгагдаж, хісэлт хілээгдэж буй т°л°вт
+
+Underfull \hbox (badness 1122) in paragraph at lines 369--369
+[]\T2A/cmr/m/n/12 7а. Код буруу бол ``Код буруу байна'' гэсэн мэдэгдэл
+[57]
+Underfull \hbox (badness 10000) in paragraph at lines 385--385
+[]\T2A/cmr/m/n/12 2. Байгууллагын одоогийн мэдээлэл засах маягтад
+
+Underfull \hbox (badness 10000) in paragraph at lines 386--386
+[]\T2A/cmr/m/n/12 3. Т°л°°л°гч тайлбар, лого, вэб хаягийг °°рчилж
+
+Underfull \hbox (badness 10000) in paragraph at lines 387--387
+[]\T2A/cmr/m/n/12 4. ђг°гд°л шалгагдан хадгалагдаж, ``Мэдээлэл
+
+Underfull \hbox (badness 10000) in paragraph at lines 388--388
+[]|\T2A/cmr/m/n/12 Байгууллагын мэдээлэл шинэчлэгдсэн байна.
+
+Underfull \hbox (badness 5756) in paragraph at lines 408--408
+[]\T2A/cmr/m/n/12 4. Бичвэр агуулгын шіілтіірээр шалгагдаж, хариу
+
+Underfull \hbox (badness 10000) in paragraph at lines 409--409
+[]|\T2A/cmr/m/n/12 Байгууллагын хариу інэлгээний доор олон нийтэд
+[58]
+Underfull \hbox (badness 2469) in paragraph at lines 416--416
+[]\T2A/cmr/m/sc/10.95 Хіснэгт 2.13: |\T2A/cmr/m/n/10.95 Байгууллагын хісэлтийг 
+хілээн авах юзкейсийн
+
+Underfull \hbox (badness 10000) in paragraph at lines 424--424
+[]|\T2A/cmr/m/n/12 Админ байгууллага біртгіілэх хісэлтийн баримтыг
+
+Underfull \hbox (badness 10000) in paragraph at lines 431--431
+[]\T2A/cmr/m/n/12 5. Байгууллага біртгэлгій бол шинэ байгууллага
+
+Underfull \hbox (badness 10000) in paragraph at lines 433--433
+[]\T2A/cmr/m/n/12 7. Хісэлтийн баримтын файлууд устаж, ``Шийдвэр
+[59]
+Underfull \hbox (badness 1442) in paragraph at lines 440--440
+[]\T2A/cmr/m/sc/10.95 Хіснэгт 2.14: |\T2A/cmr/m/n/10.95 Маргаантай інэлгээг хіч
+ингій болгох юзкейсийн
+
+Underfull \hbox (badness 1062) in paragraph at lines 452--452
+[]\T2A/cmr/m/n/12 2. Маргаантай гэж тэмдэглэгдсэн інэлгээ, ярилцлагын
+
+Underfull \hbox (badness 10000) in paragraph at lines 454--454
+[]\T2A/cmr/m/n/12 4. Дірэм з°рчс°н (хувийн мэдээлэл, доромжлол,
+
+Underfull \hbox (badness 2653) in paragraph at lines 454--454
+\T2A/cmr/m/n/12 нотолгоогій бодит баримтын шинжтэй мэдэгдэл) бол
+
+Underfull \hbox (badness 10000) in paragraph at lines 455--455
+[]\T2A/cmr/m/n/12 5. Мэдээлэл хічингій т°л°вт шилжиж, оноонд
+
+Underfull \hbox (badness 3758) in paragraph at lines 455--455
+\T2A/cmr/m/n/12 тооцогдохгій болох б°г°°д байгууллагын оноо дахин
+
+Underfull \hbox (badness 10000) in paragraph at lines 456--456
+[]|\T2A/cmr/m/n/12 Хічингій болсон мэдээлэл нийтэд харагдахгій,
+
+Underfull \hbox (badness 4981) in paragraph at lines 458--458
+[]|\T2A/cmr/m/n/12 4а. Дірэм з°рч°°гій бол админ ``Нийтлэх'' товчийг
+
+Underfull \hbox (badness 2653) in paragraph at lines 458--458
+\T2A/cmr/m/n/12 дарж, мэдээлэл нийтлэгдэн байгууллагын оноо дахин
+[60]
+Underfull \hbox (badness 4913) in paragraph at lines 478--478
+[]\T2A/cmr/m/n/12 6. Шинэ жин хадгалагдаж, біх байгууллагын оноо
+[61]
+Underfull \hbox (badness 10000) in paragraph at lines 491--491
+[]|\T2A/cmr/m/n/12 Шууд тоглогчгій (UC-04, UC-07, UC-13, UC-14
+
+Underfull \hbox (badness 1946) in paragraph at lines 493--493
+[]|\T2A/cmr/m/n/12 Байгууллагын нийтлэгдсэн інэлгээнд тулгуурлан AHP
+
+Underfull \hbox (badness 10000) in paragraph at lines 502--502
+[]|\T2A/cmr/m/n/12 Байгууллагын нийт болон шалгуур тус бірийн
+
+Underfull \hbox (badness 5050) in paragraph at lines 502--502
+\T2A/cmr/m/n/12 оноо шинэчлэгдсэн байна. Бусад байгууллагын оноо
+[62]
+Underfull \hbox (badness 10000) in paragraph at lines 522--522
+[]\T2A/cmr/m/n/12 4. Хэрэглэгчийн т°л°в хаагдсан болж, ``Эрх
+[63]
+Underfull \hbox (badness 3826) in paragraph at lines 531--532
+[] [][] \T2A/cmr/m/n/12 Шинжилгээний класс диаграмм нь системийн асуудлын хірээ
+ний індсэн
+
+Underfull \hbox (badness 2635) in paragraph at lines 531--532
+\T2A/cmr/m/n/12 ойлголтуудыг класс болгон, тэдгээрийн атрибут, ійлдэл, хооронды
+н холбоог
+
+Underfull \hbox (badness 10000) in paragraph at lines 550--550
+[]|\T2A/cmr/m/n/12 Хэрэглэгчийн нэвтрэлт, біртгэл устгах, зохиогчийн
+
+Underfull \hbox (badness 2111) in paragraph at lines 551--551
+[]|\T2A/cmr/m/n/12 User-ээс удамшина. Байгууллагын хісэлт, маргаантай
+
+Overfull \hbox (1.81943pt too wide) in paragraph at lines 555--555
+[]|\T2A/cmr/m/n/12 InterviewExperience| 
+
+Underfull \hbox (badness 1142) in paragraph at lines 556--556
+[]|\T2A/cmr/m/n/12 Бичвэрээс утасны дугаар, и-мэйл, регистрийн дугаар,
+
+Underfull \hbox (badness 10000) in paragraph at lines 558--558
+[]|\T2A/cmr/m/n/12 Байгууллага біртгіілэх хісэлт. Лавлагааны огноо
+
+Underfull \hbox (badness 6412) in paragraph at lines 558--558
+\T2A/cmr/m/n/12 шалгах, и-мэйлийн код баталгаажуулах, з°вш°°р°х,
+[64 <./Figures/chapter2/analysis-class.png (PNG copy)>]
+Underfull \hbox (badness 1472) in paragraph at lines 567--568
+\T2A/cmr/m/n/12 харуулав. Хэрэглэгчийн эрх хаагдаагійг шалгасны дараа зохиогчий
+н тілхіір
+
+Underfull \hbox (badness 6188) in paragraph at lines 567--568
+\T2A/cmr/m/n/12 бичвэрийг шалгана. З°рчил илэрвэл інэлгээ маргаантай болж, эс б
+°г°°с
+
+Underfull \hbox (badness 1708) in paragraph at lines 567--568
+\T2A/cmr/m/n/12 нормчлол, идеал ба анти-идеал цэг хіртэлх зай, ойролцоо байдлыг
+ тооцоод
+[65] [66 <./Figures/chapter2/seq-uc04.png (PNG copy)>] [67 <./Figures/chapter2/
+seq-uc09.png (PNG copy)>]
+Underfull \hbox (badness 1454) in paragraph at lines 596--597
+\T2A/cmr/m/n/12 UML диаграмм юм [[][]77[][]]. Шийдвэрийн зангилаа (de-ci-sion n
+ode) нь н°хц°л°°р
+[68 <./Figures/chapter2/seq-uc12.png (PNG copy)>] [69 <./Figures/chapter2/activ
+ity-submit.png (PNG copy)>])
+Underfull \hbox (badness 3460) in paragraph at lines 623--191
+\T2A/cmr/m/n/12 3 тоглогч, 16 юзкейс біхий юзкейс диаграммаар дірсэлж, юзкейс б
+ірийн
+[70 <./Figures/chapter2/activity-company.png (PNG copy)>]
+(Chapters/Chapter3.tex
+{\Mongolian \CYRB \cyry \cyrl \cyrerev \cyrg } 3.
+[71]
+Underfull \hbox (badness 3343) in paragraph at lines 6--7
+\T2A/cmr/m/n/12 загварыг боловсруулав. Дараа нь системийн гол хэсэг болох ажил 
+олгогч
+
+Underfull \hbox (badness 1137) in paragraph at lines 11--12
+\T2A/cmr/m/n/12 тал нь бизнес логик, эрхийн шалгалт, онооны тооцооллыг, °г°гдли
+йн сан нь
+[71 <./Figures/chapter3/architecture.png (PNG copy)>]
+Underfull \hbox (badness 1472) in paragraph at lines 31--32
+[]\T2A/cmr/bx/n/12 Service \T2A/cmr/m/n/12 давхарга нь системийн бизнес логик, 
+эрхийн шалгалт, оролтын
+
+Underfull \hbox (badness 6252) in paragraph at lines 31--32
+\T2A/cmr/m/n/12 шалгалт, гійлгээг хариуцна. Онооны тооцооллыг Score-Ser-vice, т
+ііний
+
+Underfull \hbox (badness 2302) in paragraph at lines 35--36
+\T2A/cmr/m/n/12 санд хадгалж, хіснэгтийн бітцийг Fly-way [[][]71[][]] mi-gra-ti
+on файлаар удирдана.
+
+Underfull \hbox (badness 1540) in paragraph at lines 35--36
+\T2A/cmr/m/n/12 Байгууллагын улсын біртгэлийн лавлагаа, итгэмжлэл зэрэг баримты
+г сервер
+
+Underfull \hbox (badness 1365) in paragraph at lines 39--40
+[] [][] \T2A/cmr/m/n/12 Давхаргат архитектурыг сонгосны давуу тал нь давхарга б
+ір з°вх°н доод
+[72]
+Underfull \hbox (badness 4582) in paragraph at lines 49--50
+[]\T2A/cmr/m/n/12 CompanyProfileUI -- Байгууллагын профайл, оноо, інэлгээ, цали
+н,
+[73]
+Underfull \hbox (badness 3039) in paragraph at lines 71--72
+[]\T2A/cmr/m/n/12 CompanyRequestController -- Байгууллага біртгіілэх хісэлт, ба
+римт
+
+Underfull \hbox (badness 10000) in paragraph at lines 79--80
+[]\T2A/cmr/m/n/12 User, Com-pa-ny, Re-view, Re-viewRat-ing, Cri-te-ri-on, Salar
+yRe-port,
+
+Underfull \hbox (badness 1127) in paragraph at lines 83--84
+\T2A/cmr/m/n/12 con-trol класстай, con-trol класс бір °°рийн удирдах en-ti-ty к
+ласстай 1 ба 0..*
+
+Underfull \hbox (badness 1199) in paragraph at lines 96--97
+\T2A/cmr/m/n/12 хянаад, 12 сарын дотор °мн°х інэлгээтэй бол тіінийг архивлана. 
+Дараа нь
+[74] [75 <./Figures/chapter3/design-class.png (PNG copy)>] [76 <./Figures/chapt
+er3/design-seq-uc04.png (PNG copy)>]
+Underfull \hbox (badness 1616) in paragraph at lines 125--125
+[]|\T2A/cmr/m/n/12 Хэрэглэгч. Утасны дугаарыг з°вх°н HMAC хэш
+
+Underfull \hbox (badness 1147) in paragraph at lines 125--125
+\T2A/cmr/m/n/12 (phone_hash) хэлбэрээр хадгална. role нь US-ER,
+
+Underfull \hbox (badness 1383) in paragraph at lines 127--127
+\T2A/cmr/m/n/12 эсэх, т°л°в (PUB-LISHED, DIS-PUT-ED, IN-VALID,
+
+Underfull \hbox (badness 10000) in paragraph at lines 129--129
+[]|\T2A/cmr/m/n/12 Ш1--Ш7 шалгуур, AHP-аар тооцсон жин,
+
+Underfull \hbox (badness 10000) in paragraph at lines 130--130
+[]|\T2A/cmr/m/n/12 Цалин, гэрээний н°хц°л (туршилтын хугацаа,
+
+Underfull \hbox (badness 10000) in paragraph at lines 132--132
+[]|\T2A/cmr/m/n/12 Байгууллагын т°л°°л°гчийн інэлгээнд бичсэн
+
+Underfull \hbox (badness 10000) in paragraph at lines 133--133
+[]|\T2A/cmr/m/n/12 Байгууллага біртгіілэх хісэлт: лавлагаа, эрх
+[77 <./Figures/chapter3/erd.png (PNG copy)>]
+Underfull \hbox (badness 10000) in paragraph at lines 137--138
+\T2A/cmr/m/n/12 хіснэгтіід users хіснэгттэй гадаад тілхіірээр холбогдоогій. Оро
+нд нь
+
+Underfull \hbox (badness 3503) in paragraph at lines 142--143
+\T2A/cmr/m/n/12 бітэц, хэрэглэгчийн шилжих урсгалыг шалгах зорилготой. Загварыг
+ Fig-ma
+
+Underfull \hbox (badness 2698) in paragraph at lines 142--143
+\T2A/cmr/m/n/12 хэрэгслээр боловсруулсан б°г°°д дэлгэц бір зохиомжийн класс диа
+граммын
+
+Underfull \hbox (badness 1509) in paragraph at lines 142--143
+\T2A/cmr/m/n/12 bound-ary класст харгалзана. Хэрэглэгчийн судалгаанд оролцогчид
+ мэдээллийг
+
+Underfull \hbox (badness 1642) in paragraph at lines 146--152
+[]\T2A/cmr/m/n/12 Ніір хуудас -- Байгууллага, цалин, ярилцлагаар хайх талбар, т
+ігээмэл
+[78]
+Underfull \hbox (badness 2351) in paragraph at lines 160--166
+[]\T2A/cmr/m/n/12 Байгууллагын хуудас -- Нийт оноо, Ш1--Ш7 шалгуурын оноо, інэл
+гээ,
+[79 <./Figures/chapter3/prototype/home.png (PNG copy)> <./Figures/chapter3/prot
+otype/search.png (PNG copy)>] [80 <./Figures/chapter3/prototype/company.png (PN
+G copy)> <./Figures/chapter3/prototype/login.png (PNG copy)>] [81 <./Figures/ch
+apter3/prototype/review-form.png (PNG copy)> <./Figures/chapter3/prototype/comp
+any-request.png (PNG copy)>]
+Underfull \hbox (badness 1975) in paragraph at lines 195--201
+[]\T2A/cmr/m/n/12 Админы самбар -- Байгууллагын хісэлт, маргаантай інэлгээ, хэр
+эглэгч,
+
+Underfull \hbox (badness 1661) in paragraph at lines 206--206
+|[]\T2A/cmr/bx/n/17.28 Ажил олгогч байгууллагын інэлгээний оноо
+[82 <./Figures/chapter3/prototype/company-dashboard.png (PNG copy)> <./Figures/
+chapter3/prototype/admin.png (PNG copy)>]
+Underfull \hbox (badness 1874) in paragraph at lines 226--227
+[] [][] \T2A/cmr/m/n/12 Шалгуурын жинг хос харьцуулалтын матрицын хамгийн их ху
+вийн утгад
+(C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/latex/listings\lstlang1.sty)
+(C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/latex/cyrillic\t2acmtt.fd)
+[83] [84]
+Underfull \hbox (badness 3068) in paragraph at lines 298--299
+[] [][] \T2A/cmr/m/n/12 Com-pa-nyScor-er.score функц дээрх алхмуудыг нэгтгэнэ. 
+З°вх°н нийтлэгдсэн
+[85] [86]
+Overfull \hbox (20.868pt too wide) in paragraph at lines 369--378
+ [][] 
+[87] [88]
+Underfull \hbox (badness 1430) in paragraph at lines 426--427
+[] [][] \T2A/cmr/m/n/12 Жингийн сонголт эрэмбэд хэр н°л°°л°хийг шалгахын тулд и
+жил Байесын
+[89]
+Underfull \hbox (badness 2111) in paragraph at lines 452--453
+[] [][] \T2A/cmr/m/n/12 Онооны алгоритмыг шалгасны дараа Ag-ile аргачлалын гура
+в, д°р°вдігээр
+[90] [91]
+Underfull \hbox (badness 2027) in paragraph at lines 472--473
+[] [][] \T2A/cmr/m/n/12 Зохиомжийн con-trol классуудыг хэрэгжіілэлтэд HTTP хісэ
+лт хілээн авах
+
+Underfull \hbox (badness 4479) in paragraph at lines 472--473
+\T2A/cmr/m/n/12 con-troller болон бизнес логик агуулах ser-vice гэсэн хојр клас
+ст хуваасан.
+
+Underfull \hbox (badness 4634) in paragraph at lines 472--473
+\T2A/cmr/m/n/12 ба Con-tri-bu-tion-Ser-vice (логик) болж хэрэгжсэн. Ингэснээр б
+изнес логикийг
+
+Underfull \hbox (badness 1014) in paragraph at lines 476--477
+[] [][] \T2A/cmr/m/n/12 REST API нь нийт 43 замаас бірдэх б°г°°д spring-doc сан
+гаар Ope-nAPI 3
+
+Underfull \hbox (badness 1454) in paragraph at lines 476--477
+\T2A/cmr/m/n/12 туршиж болохуйц хэлбэрээр нийтэлнэ. Гол замуудыг юзкейстэй харг
+алзуулан
+
+Overfull \hbox (118.70154pt too wide) in paragraph at lines 489--489
+[]|\T2A/cmr/m/n/10.95 /api/companies?q=&industry=&location=&minScore=&sort=|  
+
+Overfull \hbox (12.26355pt too wide) in paragraph at lines 495--495
+[]|\T2A/cmr/m/n/10.95 /api/companies/{slug}/interviews[/{id}]|  
+
+Overfull \hbox (0.65056pt too wide) in paragraph at lines 496--496
+\T2A/cmr/m/n/10.95 PATCH|  
+
+Overfull \hbox (8.2101pt too wide) in paragraph at lines 497--497
+[]|\T2A/cmr/m/n/10.95 DELETE|  
+
+Overfull \hbox (8.2101pt too wide) in paragraph at lines 502--502
+\T2A/cmr/m/n/10.95 DELETE|  
+[92] [93] [94]
+Underfull \hbox (badness 1331) in paragraph at lines 557--558
+\T2A/cmr/m/n/12 HMAC функцээр, °°р угтвартайгаар тооцно (Код [][]3.8[][]). Нууц
+ тілхіір з°вх°н
+
+Underfull \hbox (badness 6493) in paragraph at lines 559--559
+[]\T2A/cmr/m/sc/10.95 Эх код 3.8: |\T2A/cmr/m/n/10.95 Утасны дугаарын хэш ба зо
+хиогчийн тілхіір
+[95]
+Underfull \hbox (badness 3302) in paragraph at lines 594--596
+[] [][] \T2A/cmr/m/n/12 “нэлгээ, цалин, ярилцлагын мэдээллийг Con-tri-bu-tion-C
+on-troller хілээн авч,
+
+Underfull \hbox (badness 10000) in paragraph at lines 594--596
+\T2A/cmr/m/n/12 ContributionService-ийн sub-mitRe-view, sub-mit-Salary, sub-mit
+-In-ter-view функцэд
+
+Underfull \hbox (badness 1253) in paragraph at lines 594--596
+\T2A/cmr/m/n/12 дамжуулна. Гурвуулаа ижил дарааллаар ажиллах б°г°°д алхмууд нь 
+дараах
+[96] [97]
+Underfull \hbox (badness 1019) in paragraph at lines 648--649
+\T2A/cmr/m/n/12 дараа хојр баримтын файлыг сангаас устгаж, хісэлтийн холбоосыг 
+хоосолно.
+
+Underfull \hbox (badness 2762) in paragraph at lines 648--649
+\T2A/cmr/m/n/12 замаар татах ба клиент тал іінийг /ad-min/files замаар дамжуулн
+а. Бусад
+[98]
+Underfull \hbox (badness 1019) in paragraph at lines 670--671
+[] [][] \T2A/cmr/m/n/12 Клиент тал нь 14 хуудаснаас бірдэх б°г°°д хуудас бір зо
+хиомжийн класс
+[99]
+(C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/latex/listings\lstlang1.sty)
+[100] [101]
+Underfull \hbox (badness 4229) in paragraph at lines 762--763
+\T2A/cmr/m/n/12 аргын нэрээс (жишээлбэл find-By-Compa-nyI-dAnd-Sta-tus) автомат
+аар іісгэх ба
+
+Underfull \hbox (badness 2521) in paragraph at lines 762--763
+\T2A/cmr/m/n/12 бірийн дундажийг GROUP BY-аар тооцож Байесын дунджийн $\OML/cmm
+/m/it/12 ^^V[]$ \T2A/cmr/m/n/12 болгоно.
+
+Underfull \hbox (badness 6592) in paragraph at lines 764--764
+[]\T2A/cmr/m/sc/10.95 Эх код 3.15: |\T2A/cmr/m/n/10.95 “нэлгээний Repository-ий
+н нэгтгэсэн асуулгууд
+
+Underfull \hbox (badness 1067) in paragraph at lines 778--779
+\T2A/cmr/m/n/12 °г°гдлийн сантай Score-Ser-vice класс холбоно (Код [][]3.16[][]
+). re-calc функц тухайн
+[102]
+Underfull \hbox (badness 10000) in paragraph at lines 780--780
+[]\T2A/cmr/m/sc/10.95 Эх код 3.16: |\T2A/cmr/m/n/10.95 Онооны модулийг °г°гдлий
+н сантай холбох
+
+Underfull \hbox (badness 1852) in paragraph at lines 803--804
+\T2A/cmr/m/n/12 ріі ч илгээгдэхгій. Хојр ба тіінээс дээш хіснэгтийг °°рчл°х ійл
+дліідийг
+[103] [104] [105 <./Figures/chapter3/live/live-search.png (PNG copy)>]
+Underfull \hbox (badness 3746) in paragraph at lines 850--850
+[]\T2A/cmr/m/sc/10.95 Зураг 3.15: |\T2A/cmr/m/n/10.95 Цалингийн таб: 5-аас ц°°н
+ мэдээлэлтэй ангилалд
+[106 <./Figures/chapter3/live/live-company.png (PNG copy)>] [107 <./Figures/cha
+pter3/live/live-salaries.png (PNG copy)> <./Figures/chapter3/live/live-compare.
+png (PNG copy)>] [108 <./Figures/chapter3/live/live-review-form.png (PNG copy)>
+]
+Underfull \hbox (badness 1946) in paragraph at lines 885--885
+[]\T2A/cmr/m/sc/10.95 Зураг 3.20: |\T2A/cmr/m/n/10.95 Админы самбар: байгууллаг
+а біртгіілэх хісэлт ба
+[109 <./Figures/chapter3/live/live-me.png (PNG copy)> <./Figures/chapter3/live/
+live-dashboard.png (PNG copy)>] [110 <./Figures/chapter3/live/live-admin-reques
+ts.png (PNG copy)> <./Figures/chapter3/live/live-admin-moderation.png (PNG copy
+)>]
+Underfull \hbox (badness 1014) in paragraph at lines 914--916
+\T2A/cmr/m/n/12 нь хамруулав. Системийг гурван тівшинд туршсан б°г°°д тэдгээр н
+ь дараах
+[111 <./Figures/chapter3/live/live-admin-criteria.png (PNG copy)> <./Figures/ch
+apter3/live/live-mobile.png (PNG copy)>]
+Underfull \hbox (badness 2134) in paragraph at lines 916--917
+[]\T2A/cmr/bx/n/12 Нэгжийн тест. \T2A/cmr/m/n/12 Онооны алгоритм (17), агуулгын
+ шіілтіір (6), нэрээ
+
+Underfull \hbox (badness 3078) in paragraph at lines 922--923
+[] [][] \T2A/cmr/m/n/12 Интеграцийн тестийг Spring Boot-ийн тестийн хірээгээр (
+@Spring-BootTest,
+[112]
+Underfull \hbox (badness 2334) in paragraph at lines 951--952
+\T2A/cmr/m/n/12 гійлгээ хаагдсаны дараа т°л°°лж буй байгууллагыг уншихыг оролдо
+ж
+
+Underfull \hbox (badness 10000) in paragraph at lines 951--952
+\T2A/cmr/m/n/12 LazyIni-tial-iza-tionEx-cep-tion алдаа гарсан. UserRepository-и
+йн асуулгад
+[113] [114] [115]
+Underfull \hbox (badness 10000) in paragraph at lines 1008--1009
+\T2A/cmr/m/n/12 холбоотой 4 нь (ФТ-16, ФТ-18--ФТ-20) унасан. Шалтгааныг шинжлэх
+эд
+
+Underfull \hbox (badness 5133) in paragraph at lines 1008--1009
+\T2A/cmr/m/n/12 байгууллагыг біртгэлээс хайх замын шинэ хувилбарыг агуулаагій х
+уучин
+[116]
+Underfull \hbox (badness 1412) in paragraph at lines 1029--1030
+\T2A/cmr/m/n/12 ачааллын туршилт хараахан хийгдээгій. М°н SMS болон и-мэйлийг х
+уурмаг
+[117])
+Underfull \hbox (badness 1052) in paragraph at lines 1039--192
+\T2A/cmr/m/n/12 шинэ байгууллага нэмэгдэхэд бусад байгууллагын оноо °°рчл°гд°хг
+ій байгааг
+[118] (Chapters/Summary.tex
+Underfull \hbox (badness 1112) in paragraph at lines 15--16
+[]\T2A/cmr/bx/n/12 Судалгаа. \T2A/cmr/m/n/12 Олон улсын судалгаанаас ажилтны нэ
+гтгэсэн інэлгээ нь ажил
+
+Underfull \hbox (badness 1484) in paragraph at lines 19--20
+\T2A/cmr/m/n/12 хојрхон інэлгээтэй байгууллагын оноог 5.00-аас 3.85 болгож буур
+уулсан, нэг
+
+Underfull \hbox (badness 1270) in paragraph at lines 23--24
+\T2A/cmr/m/n/12 диаграмм, 10 хіснэгт біхий °г°гдлийн сангийн схем, интерфейсийн
+ загварыг
+[119]) [120] (Appendices/AppendixA.tex [121]
+Underfull \hbox (badness 1112) in paragraph at lines 8--9
+\T2A/cmr/m/n/12 сарын 1-ний хооронд нэрээ нууцлан явуулсан. Асуулт тус бірийн х
+ариултын
+[121]
+Underfull \hbox (badness 1067) in paragraph at lines 45--46
+\T2A/cmr/m/n/12 API-ийн баримт бичиг http://localhost:8080/swagger-ui.html хаяг
+т Ope-nAPI [[][]83[][]]
+
+Underfull \hbox (badness 6825) in paragraph at lines 45--46
+\T2A/cmr/m/n/12 HMAC_SECRET, JWT_SECRET, SMS_PROVIDER, STOR-AGE_DIR орчны
+) [122]
+
+Package biblatex Warning: Bibliography string 'and' untranslated
+(biblatex)                at entry 'ke2023glassdoor' on input line 217.
+
+
+Package biblatex Warning: Using fallback definition for \mkbibdatelong.
+(biblatex)                The command should be defined in the .lbx file.
+(biblatex)                If you see this message, the .lbx file could not be
+(biblatex)                loaded, is faulty or does not contain a definition
+(biblatex)                for \mkbibdatelong.
+
+
+Package biblatex Warning: Bibliography string 'and' untranslated
+(biblatex)                at entry 'koenraadt2025' on input line 217.
+
+
+Package biblatex Warning: Using fallback definition for \mkbibdatelong.
+(biblatex)                The command should be defined in the .lbx file.
+(biblatex)                If you see this message, the .lbx file could not be
+(biblatex)                loaded, is faulty or does not contain a definition
+(biblatex)                for \mkbibdatelong.
+
+
+Package biblatex Warning: Using fallback definition for \mkbibdatelong.
+(biblatex)                The command should be defined in the .lbx file.
+(biblatex)                If you see this message, the .lbx file could not be
+(biblatex)                loaded, is faulty or does not contain a definition
+(biblatex)                for \mkbibdatelong.
+
+
+Package biblatex Warning: Using fallback definition for \mkbibdatelong.
+(biblatex)                The command should be defined in the .lbx file.
+(biblatex)                If you see this message, the .lbx file could not be
+(biblatex)                loaded, is faulty or does not contain a definition
+(biblatex)                for \mkbibdatelong.
+
+
+Package biblatex Warning: Using fallback definition for \mkbibdatelong.
+(biblatex)                The command should be defined in the .lbx file.
+(biblatex)                If you see this message, the .lbx file could not be
+(biblatex)                loaded, is faulty or does not contain a definition
+(biblatex)                for \mkbibdatelong.
+
+
+Package biblatex Warning: Bibliography string 'andothers' untranslated
+(biblatex)                at entry 'green2019' on input line 217.
+
+
+Package biblatex Warning: Bibliography string 'in' untranslated
+(biblatex)                at entry 'green2019' on input line 217.
+
+
+Package biblatex Warning: Using fallback definition for \mkbibdatelong.
+(biblatex)                The command should be defined in the .lbx file.
+(biblatex)                If you see this message, the .lbx file could not be
+(biblatex)                loaded, is faulty or does not contain a definition
+(biblatex)                for \mkbibdatelong.
+
+
+Package biblatex Warning: Bibliography string 'pages' untranslated
+(biblatex)                at entry 'green2019' on input line 217.
+
+
+Package biblatex Warning: Bibliography string 'andothers' untranslated
+(biblatex)                at entry 'marinescu2018' on input line 217.
+
+
+Package biblatex Warning: Using fallback definition for \mkbibdatelong.
+(biblatex)                The command should be defined in the .lbx file.
+(biblatex)                If you see this message, the .lbx file could not be
+(biblatex)                loaded, is faulty or does not contain a definition
+(biblatex)                for \mkbibdatelong.
+
+
+Package biblatex Warning: Using fallback definition for \mkbibdatelong.
+(biblatex)                The command should be defined in the .lbx file.
+(biblatex)                If you see this message, the .lbx file could not be
+(biblatex)                loaded, is faulty or does not contain a definition
+(biblatex)                for \mkbibdatelong.
+
+
+Package biblatex Warning: Bibliography string 'and' untranslated
+(biblatex)                at entry 'hwang1981' on input line 217.
+
+
+Package biblatex Warning: Using fallback definition for \mkbibdatelong.
+(biblatex)                The command should be defined in the .lbx file.
+(biblatex)                If you see this message, the .lbx file could not be
+(biblatex)                loaded, is faulty or does not contain a definition
+(biblatex)                for \mkbibdatelong.
+
+
+Package biblatex Warning: Bibliography string 'and' untranslated
+(biblatex)                at entry 'garcia2012' on input line 217.
+
+
+Package biblatex Warning: Bibliography string 'in' untranslated
+(biblatex)                at entry 'garcia2012' on input line 217.
+
+
+Package biblatex Warning: Using fallback definition for \mkbibdatelong.
+(biblatex)                The command should be defined in the .lbx file.
+(biblatex)                If you see this message, the .lbx file could not be
+(biblatex)                loaded, is faulty or does not contain a definition
+(biblatex)                for \mkbibdatelong.
+
+
+Package biblatex Warning: Bibliography string 'pages' untranslated
+(biblatex)                at entry 'garcia2012' on input line 217.
+
+[123]
+
+Package biblatex Warning: Bibliography string 'in' untranslated
+(biblatex)                at entry 'sweeney2002' on input line 217.
+
+
+Package biblatex Warning: Using fallback definition for \mkbibdatelong.
+(biblatex)                The command should be defined in the .lbx file.
+(biblatex)                If you see this message, the .lbx file could not be
+(biblatex)                loaded, is faulty or does not contain a definition
+(biblatex)                for \mkbibdatelong.
+
+
+Package biblatex Warning: Bibliography string 'pages' untranslated
+(biblatex)                at entry 'sweeney2002' on input line 217.
+
+
+Package biblatex Warning: Bibliography string 'and' untranslated
+(biblatex)                at entry 'unfpa2025youth' on input line 217.
+
+
+Package biblatex Warning: Using fallback definition for \mkbibdatelong.
+(biblatex)                The command should be defined in the .lbx file.
+(biblatex)                If you see this message, the .lbx file could not be
+(biblatex)                loaded, is faulty or does not contain a definition
+(biblatex)                for \mkbibdatelong.
+
+
+Underfull \hbox (badness 7433) in paragraph at lines 217--217
+[]\T2A/cmr/m/n/12 UNFPA Mon-go-lia. \T2A/cmr/m/it/12 Mon-go-lia Youth Sit-u-a-t
+ion Anal-y-sis 2025\T2A/cmr/m/n/12 . techre-port.
+
+Package biblatex Warning: Bibliography string 'andothers' untranslated
+(biblatex)                at entry 'worldbank2024youth' on input line 217.
+
+
+Package biblatex Warning: Using fallback definition for \mkbibdatelong.
+(biblatex)                The command should be defined in the .lbx file.
+(biblatex)                If you see this message, the .lbx file could not be
+(biblatex)                loaded, is faulty or does not contain a definition
+(biblatex)                for \mkbibdatelong.
+
+
+Package biblatex Warning: Using fallback definition for \mkbibdatelong.
+(biblatex)                The command should be defined in the .lbx file.
+(biblatex)                If you see this message, the .lbx file could not be
+(biblatex)                loaded, is faulty or does not contain a definition
+(biblatex)                for \mkbibdatelong.
+
+
+Package biblatex Warning: Using fallback definition for \mkbibdatelong.
+(biblatex)                The command should be defined in the .lbx file.
+(biblatex)                If you see this message, the .lbx file could not be
+(biblatex)                loaded, is faulty or does not contain a definition
+(biblatex)                for \mkbibdatelong.
+
+
+Package biblatex Warning: Using fallback definition for \mkbibdatelong.
+(biblatex)                The command should be defined in the .lbx file.
+(biblatex)                If you see this message, the .lbx file could not be
+(biblatex)                loaded, is faulty or does not contain a definition
+(biblatex)                for \mkbibdatelong.
+
+
+Package biblatex Warning: Using fallback definition for \mkbibdatelong.
+(biblatex)                The command should be defined in the .lbx file.
+(biblatex)                If you see this message, the .lbx file could not be
+(biblatex)                loaded, is faulty or does not contain a definition
+(biblatex)                for \mkbibdatelong.
+
+
+Package biblatex Warning: Using fallback definition for \mkbibdatelong.
+(biblatex)                The command should be defined in the .lbx file.
+(biblatex)                If you see this message, the .lbx file could not be
+(biblatex)                loaded, is faulty or does not contain a definition
+(biblatex)                for \mkbibdatelong.
+
+
+Package biblatex Warning: Using fallback definition for \mkbibdatelong.
+(biblatex)                The command should be defined in the .lbx file.
+(biblatex)                If you see this message, the .lbx file could not be
+(biblatex)                loaded, is faulty or does not contain a definition
+(biblatex)                for \mkbibdatelong.
+
+
+Package biblatex Warning: Using fallback definition for \mkbibdatelong.
+(biblatex)                The command should be defined in the .lbx file.
+(biblatex)                If you see this message, the .lbx file could not be
+(biblatex)                loaded, is faulty or does not contain a definition
+(biblatex)                for \mkbibdatelong.
+
+
+Package biblatex Warning: Using fallback definition for \mkbibdatelong.
+(biblatex)                The command should be defined in the .lbx file.
+(biblatex)                If you see this message, the .lbx file could not be
+(biblatex)                loaded, is faulty or does not contain a definition
+(biblatex)                for \mkbibdatelong.
+
+
+Package biblatex Warning: Using fallback definition for \mkbibdatelong.
+(biblatex)                The command should be defined in the .lbx file.
+(biblatex)                If you see this message, the .lbx file could not be
+(biblatex)                loaded, is faulty or does not contain a definition
+(biblatex)                for \mkbibdatelong.
+
+
+Package biblatex Warning: Using fallback definition for \mkbibdatelong.
+(biblatex)                The command should be defined in the .lbx file.
+(biblatex)                If you see this message, the .lbx file could not be
+(biblatex)                loaded, is faulty or does not contain a definition
+(biblatex)                for \mkbibdatelong.
+
+
+Package biblatex Warning: Bibliography string 'and' untranslated
+(biblatex)                at entry 'oecd2015jobquality' on input line 217.
+
+
+Package biblatex Warning: Using fallback definition for \mkbibdatelong.
+(biblatex)                The command should be defined in the .lbx file.
+(biblatex)                If you see this message, the .lbx file could not be
+(biblatex)                loaded, is faulty or does not contain a definition
+(biblatex)                for \mkbibdatelong.
+
+[124]
+
+Package biblatex Warning: Using fallback definition for \mkbibdatelong.
+(biblatex)                The command should be defined in the .lbx file.
+(biblatex)                If you see this message, the .lbx file could not be
+(biblatex)                loaded, is faulty or does not contain a definition
+(biblatex)                for \mkbibdatelong.
+
+
+Package biblatex Warning: Using fallback definition for \mkbibdatelong.
+(biblatex)                The command should be defined in the .lbx file.
+(biblatex)                If you see this message, the .lbx file could not be
+(biblatex)                loaded, is faulty or does not contain a definition
+(biblatex)                for \mkbibdatelong.
+
+
+Package biblatex Warning: Bibliography string 'and' untranslated
+(biblatex)                at entry 'opricovic2004' on input line 217.
+
+
+Package biblatex Warning: Bibliography string 'in' untranslated
+(biblatex)                at entry 'opricovic2004' on input line 217.
+
+
+Package biblatex Warning: Using fallback definition for \mkbibdatelong.
+(biblatex)                The command should be defined in the .lbx file.
+(biblatex)                If you see this message, the .lbx file could not be
+(biblatex)                loaded, is faulty or does not contain a definition
+(biblatex)                for \mkbibdatelong.
+
+
+Package biblatex Warning: Bibliography string 'pages' untranslated
+(biblatex)                at entry 'opricovic2004' on input line 217.
+
+
+Package biblatex Warning: Bibliography string 'in' untranslated
+(biblatex)                at entry 'roy1968' on input line 217.
+
+
+Package biblatex Warning: Using fallback definition for \mkbibdatelong.
+(biblatex)                The command should be defined in the .lbx file.
+(biblatex)                If you see this message, the .lbx file could not be
+(biblatex)                loaded, is faulty or does not contain a definition
+(biblatex)                for \mkbibdatelong.
+
+
+Package biblatex Warning: Bibliography string 'pages' untranslated
+(biblatex)                at entry 'roy1968' on input line 217.
+
+
+Underfull \hbox (badness 1448) in paragraph at lines 217--217
+\T2A/cmr/m/n/12 (la m^^Aethode ELEC-TRE)^^Q. []\T2A/cmr/m/it/12 Revue francais
+e d'in-for-ma-tique et de recherche
+
+Package biblatex Warning: Bibliography string 'and' untranslated
+(biblatex)                at entry 'brans1985' on input line 217.
+
+
+Package biblatex Warning: Bibliography string 'in' untranslated
+(biblatex)                at entry 'brans1985' on input line 217.
+
+
+Package biblatex Warning: Using fallback definition for \mkbibdatelong.
+(biblatex)                The command should be defined in the .lbx file.
+(biblatex)                If you see this message, the .lbx file could not be
+(biblatex)                loaded, is faulty or does not contain a definition
+(biblatex)                for \mkbibdatelong.
+
+
+Package biblatex Warning: Bibliography string 'pages' untranslated
+(biblatex)                at entry 'brans1985' on input line 217.
+
+
+Package biblatex Warning: Bibliography string 'and' untranslated
+(biblatex)                at entry 'brauers2006' on input line 217.
+
+
+Package biblatex Warning: Bibliography string 'in' untranslated
+(biblatex)                at entry 'brauers2006' on input line 217.
+
+
+Package biblatex Warning: Using fallback definition for \mkbibdatelong.
+(biblatex)                The command should be defined in the .lbx file.
+(biblatex)                If you see this message, the .lbx file could not be
+(biblatex)                loaded, is faulty or does not contain a definition
+(biblatex)                for \mkbibdatelong.
+
+
+Package biblatex Warning: Bibliography string 'pages' untranslated
+(biblatex)                at entry 'brauers2006' on input line 217.
+
+
+Package biblatex Warning: Bibliography string 'and' untranslated
+(biblatex)                at entry 'zavadskas1994' on input line 217.
+
+
+Package biblatex Warning: Bibliography string 'in' untranslated
+(biblatex)                at entry 'zavadskas1994' on input line 217.
+
+
+Package biblatex Warning: Using fallback definition for \mkbibdatelong.
+(biblatex)                The command should be defined in the .lbx file.
+(biblatex)                If you see this message, the .lbx file could not be
+(biblatex)                loaded, is faulty or does not contain a definition
+(biblatex)                for \mkbibdatelong.
+
+
+Package biblatex Warning: Bibliography string 'pages' untranslated
+(biblatex)                at entry 'zavadskas1994' on input line 217.
+
+
+Underfull \hbox (badness 2042) in paragraph at lines 217--217
+[]\T2A/cmr/m/n/12 Edmundas Kaz-imieras Zavad-skas, Ar-turas Kak-lauskas [] Vaid
+o-tas []Sarka.
+
+Underfull \hbox (badness 7468) in paragraph at lines 217--217
+\T2A/cmr/m/n/12 ^^P  The new method of mul-ti-cri-te-ria com-plex pro-por-tion-
+al as-sess-ment of
+
+Package biblatex Warning: Bibliography string 'and' untranslated
+(biblatex)                at entry 'salabun2020' on input line 217.
+
+
+Package biblatex Warning: Bibliography string 'in' untranslated
+(biblatex)                at entry 'salabun2020' on input line 217.
+
+
+Package biblatex Warning: Using fallback definition for \mkbibdatelong.
+(biblatex)                The command should be defined in the .lbx file.
+(biblatex)                If you see this message, the .lbx file could not be
+(biblatex)                loaded, is faulty or does not contain a definition
+(biblatex)                for \mkbibdatelong.
+
+
+Package biblatex Warning: Bibliography string 'page' untranslated
+(biblatex)                at entry 'salabun2020' on input line 217.
+
+
+Package biblatex Warning: Bibliography string 'and' untranslated
+(biblatex)                at entry 'saaty2012models' on input line 217.
+
+
+Package biblatex Warning: Using fallback definition for \mkbibordinal.
+(biblatex)                The command should be defined in the .lbx file.
+(biblatex)                If you see this message, the .lbx file could not be
+(biblatex)                loaded, is faulty or does not contain a definition
+(biblatex)                for \mkbibordinal.
+
+
+Package biblatex Warning: Bibliography string 'edition' untranslated
+(biblatex)                at entry 'saaty2012models' on input line 217.
+
+
+Package biblatex Warning: Using fallback definition for \mkbibdatelong.
+(biblatex)                The command should be defined in the .lbx file.
+(biblatex)                If you see this message, the .lbx file could not be
+(biblatex)                loaded, is faulty or does not contain a definition
+(biblatex)                for \mkbibdatelong.
+
+[125]
+
+Package biblatex Warning: Using fallback definition for \mkbibdatelong.
+(biblatex)                The command should be defined in the .lbx file.
+(biblatex)                If you see this message, the .lbx file could not be
+(biblatex)                loaded, is faulty or does not contain a definition
+(biblatex)                for \mkbibdatelong.
+
+
+Package biblatex Warning: Using fallback definition for \mkbibdatelong.
+(biblatex)                The command should be defined in the .lbx file.
+(biblatex)                If you see this message, the .lbx file could not be
+(biblatex)                loaded, is faulty or does not contain a definition
+(biblatex)                for \mkbibdatelong.
+
+
+Package biblatex Warning: Using fallback definition for \mkbibdatelong.
+(biblatex)                The command should be defined in the .lbx file.
+(biblatex)                If you see this message, the .lbx file could not be
+(biblatex)                loaded, is faulty or does not contain a definition
+(biblatex)                for \mkbibdatelong.
+
+
+Package biblatex Warning: Using fallback definition for \mkbibdatelong.
+(biblatex)                The command should be defined in the .lbx file.
+(biblatex)                If you see this message, the .lbx file could not be
+(biblatex)                loaded, is faulty or does not contain a definition
+(biblatex)                for \mkbibdatelong.
+
+
+Package biblatex Warning: Using fallback definition for \mkbibdatelong.
+(biblatex)                The command should be defined in the .lbx file.
+(biblatex)                If you see this message, the .lbx file could not be
+(biblatex)                loaded, is faulty or does not contain a definition
+(biblatex)                for \mkbibdatelong.
+
+
+Package biblatex Warning: Bibliography string 'in' untranslated
+(biblatex)                at entry 'topsis_rankreversal_iop' on input line 217.
+
+
+
+Package biblatex Warning: Bibliography string 'andothers' untranslated
+(biblatex)                at entry 'machanavajjhala2007' on input line 217.
+
+
+Package biblatex Warning: Bibliography string 'in' untranslated
+(biblatex)                at entry 'machanavajjhala2007' on input line 217.
+
+
+Package biblatex Warning: Using fallback definition for \mkbibdatelong.
+(biblatex)                The command should be defined in the .lbx file.
+(biblatex)                If you see this message, the .lbx file could not be
+(biblatex)                loaded, is faulty or does not contain a definition
+(biblatex)                for \mkbibdatelong.
+
+
+Package biblatex Warning: Bibliography string 'page' untranslated
+(biblatex)                at entry 'machanavajjhala2007' on input line 217.
+
+
+Package biblatex Warning: Bibliography string 'in' untranslated
+(biblatex)                at entry 'dwork2006' on input line 217.
+
+
+Package biblatex Warning: Bibliography string 'volume' untranslated
+(biblatex)                at entry 'dwork2006' on input line 217.
+
+
+Package biblatex Warning: Using fallback definition for \mkbibdatelong.
+(biblatex)                The command should be defined in the .lbx file.
+(biblatex)                If you see this message, the .lbx file could not be
+(biblatex)                loaded, is faulty or does not contain a definition
+(biblatex)                for \mkbibdatelong.
+
+
+Package biblatex Warning: Bibliography string 'pages' untranslated
+(biblatex)                at entry 'dwork2006' on input line 217.
+
+
+Package biblatex Warning: Using fallback definition for \mkbibdatelong.
+(biblatex)                The command should be defined in the .lbx file.
+(biblatex)                If you see this message, the .lbx file could not be
+(biblatex)                loaded, is faulty or does not contain a definition
+(biblatex)                for \mkbibdatelong.
+
+[126]
+
+Package biblatex Warning: Using fallback definition for \mkbibdatelong.
+(biblatex)                The command should be defined in the .lbx file.
+(biblatex)                If you see this message, the .lbx file could not be
+(biblatex)                loaded, is faulty or does not contain a definition
+(biblatex)                for \mkbibdatelong.
+
+
+Package biblatex Warning: Using fallback definition for \mkbibdatelong.
+(biblatex)                The command should be defined in the .lbx file.
+(biblatex)                If you see this message, the .lbx file could not be
+(biblatex)                loaded, is faulty or does not contain a definition
+(biblatex)                for \mkbibdatelong.
+
+
+Package biblatex Warning: Using fallback definition for \mkbibdatelong.
+(biblatex)                The command should be defined in the .lbx file.
+(biblatex)                If you see this message, the .lbx file could not be
+(biblatex)                loaded, is faulty or does not contain a definition
+(biblatex)                for \mkbibdatelong.
+
+
+Package biblatex Warning: Using fallback definition for \mkbibdatelong.
+(biblatex)                The command should be defined in the .lbx file.
+(biblatex)                If you see this message, the .lbx file could not be
+(biblatex)                loaded, is faulty or does not contain a definition
+(biblatex)                for \mkbibdatelong.
+
+
+Package biblatex Warning: Bibliography string 'andothers' untranslated
+(biblatex)                at entry 'agileManifesto' on input line 217.
+
+
+Package biblatex Warning: Using fallback definition for \mkbibdatelong.
+(biblatex)                The command should be defined in the .lbx file.
+(biblatex)                If you see this message, the .lbx file could not be
+(biblatex)                loaded, is faulty or does not contain a definition
+(biblatex)                for \mkbibdatelong.
+
+
+Package biblatex Warning: Bibliography string 'and' untranslated
+(biblatex)                at entry 'scrumGuide' on input line 217.
+
+
+Package biblatex Warning: Using fallback definition for \mkbibdatelong.
+(biblatex)                The command should be defined in the .lbx file.
+(biblatex)                If you see this message, the .lbx file could not be
+(biblatex)                loaded, is faulty or does not contain a definition
+(biblatex)                for \mkbibdatelong.
+
+
+Package biblatex Warning: Using fallback definition for \mkbibdatelong.
+(biblatex)                The command should be defined in the .lbx file.
+(biblatex)                If you see this message, the .lbx file could not be
+(biblatex)                loaded, is faulty or does not contain a definition
+(biblatex)                for \mkbibdatelong.
+
+
+Package biblatex Warning: Using fallback definition for \mkbibdatelong.
+(biblatex)                The command should be defined in the .lbx file.
+(biblatex)                If you see this message, the .lbx file could not be
+(biblatex)                loaded, is faulty or does not contain a definition
+(biblatex)                for \mkbibdatelong.
+
+
+Package biblatex Warning: Using fallback definition for \mkbibdatelong.
+(biblatex)                The command should be defined in the .lbx file.
+(biblatex)                If you see this message, the .lbx file could not be
+(biblatex)                loaded, is faulty or does not contain a definition
+(biblatex)                for \mkbibdatelong.
+
+
+Package biblatex Warning: Using fallback definition for \mkbibdatelong.
+(biblatex)                The command should be defined in the .lbx file.
+(biblatex)                If you see this message, the .lbx file could not be
+(biblatex)                loaded, is faulty or does not contain a definition
+(biblatex)                for \mkbibdatelong.
+
+
+Package biblatex Warning: Using fallback definition for \mkbibdatelong.
+(biblatex)                The command should be defined in the .lbx file.
+(biblatex)                If you see this message, the .lbx file could not be
+(biblatex)                loaded, is faulty or does not contain a definition
+(biblatex)                for \mkbibdatelong.
+
+
+Package biblatex Warning: Using fallback definition for \mkbibdatelong.
+(biblatex)                The command should be defined in the .lbx file.
+(biblatex)                If you see this message, the .lbx file could not be
+(biblatex)                loaded, is faulty or does not contain a definition
+(biblatex)                for \mkbibdatelong.
+
+
+Package biblatex Warning: Using fallback definition for \mkbibdatelong.
+(biblatex)                The command should be defined in the .lbx file.
+(biblatex)                If you see this message, the .lbx file could not be
+(biblatex)                loaded, is faulty or does not contain a definition
+(biblatex)                for \mkbibdatelong.
+
+
+Package biblatex Warning: Using fallback definition for \mkbibdatelong.
+(biblatex)                The command should be defined in the .lbx file.
+(biblatex)                If you see this message, the .lbx file could not be
+(biblatex)                loaded, is faulty or does not contain a definition
+(biblatex)                for \mkbibdatelong.
+
+
+Package biblatex Warning: Using fallback definition for \mkbibdatelong.
+(biblatex)                The command should be defined in the .lbx file.
+(biblatex)                If you see this message, the .lbx file could not be
+(biblatex)                loaded, is faulty or does not contain a definition
+(biblatex)                for \mkbibdatelong.
+
+
+Underfull \hbox (badness 3701) in paragraph at lines 217--217
+[]\T2A/cmr/m/n/12 Django Soft-ware Foun-da-tion. \T2A/cmr/m/it/12 Djan-go Doc-u
+-men-ta-tion\T2A/cmr/m/n/12 . [][]$\T2A/cmtt/m/n/12 https : / / docs .
+
+Package biblatex Warning: Using fallback definition for \mkbibdatelong.
+(biblatex)                The command should be defined in the .lbx file.
+(biblatex)                If you see this message, the .lbx file could not be
+(biblatex)                loaded, is faulty or does not contain a definition
+(biblatex)                for \mkbibdatelong.
+
+
+Package biblatex Warning: Using fallback definition for \mkbibdatelong.
+(biblatex)                The command should be defined in the .lbx file.
+(biblatex)                If you see this message, the .lbx file could not be
+(biblatex)                loaded, is faulty or does not contain a definition
+(biblatex)                for \mkbibdatelong.
+
+
+Package biblatex Warning: Using fallback definition for \mkbibdatelong.
+(biblatex)                The command should be defined in the .lbx file.
+(biblatex)                If you see this message, the .lbx file could not be
+(biblatex)                loaded, is faulty or does not contain a definition
+(biblatex)                for \mkbibdatelong.
+
+[127]
+
+Package biblatex Warning: Bibliography string 'and' untranslated
+(biblatex)                at entry 'rfc7519' on input line 217.
+
+
+Package biblatex Warning: Using fallback definition for \mkbibdatelong.
+(biblatex)                The command should be defined in the .lbx file.
+(biblatex)                If you see this message, the .lbx file could not be
+(biblatex)                loaded, is faulty or does not contain a definition
+(biblatex)                for \mkbibdatelong.
+
+
+Package biblatex Warning: Using fallback definition for \mkbibdatelong.
+(biblatex)                The command should be defined in the .lbx file.
+(biblatex)                If you see this message, the .lbx file could not be
+(biblatex)                loaded, is faulty or does not contain a definition
+(biblatex)                for \mkbibdatelong.
+
+
+Package biblatex Warning: Using fallback definition for \mkbibdatelong.
+(biblatex)                The command should be defined in the .lbx file.
+(biblatex)                If you see this message, the .lbx file could not be
+(biblatex)                loaded, is faulty or does not contain a definition
+(biblatex)                for \mkbibdatelong.
+
+
+Package biblatex Warning: Using fallback definition for \mkbibdatelong.
+(biblatex)                The command should be defined in the .lbx file.
+(biblatex)                If you see this message, the .lbx file could not be
+(biblatex)                loaded, is faulty or does not contain a definition
+(biblatex)                for \mkbibdatelong.
+
+
+Package biblatex Warning: Using fallback definition for \mkbibdatelong.
+(biblatex)                The command should be defined in the .lbx file.
+(biblatex)                If you see this message, the .lbx file could not be
+(biblatex)                loaded, is faulty or does not contain a definition
+(biblatex)                for \mkbibdatelong.
+
+
+Package biblatex Warning: Using fallback definition for \mkbibdatelong.
+(biblatex)                The command should be defined in the .lbx file.
+(biblatex)                If you see this message, the .lbx file could not be
+(biblatex)                loaded, is faulty or does not contain a definition
+(biblatex)                for \mkbibdatelong.
+
+
+Package biblatex Warning: Using fallback definition for \mkbibdatelong.
+(biblatex)                The command should be defined in the .lbx file.
+(biblatex)                If you see this message, the .lbx file could not be
+(biblatex)                loaded, is faulty or does not contain a definition
+(biblatex)                for \mkbibdatelong.
+
+
+Package biblatex Warning: Using fallback definition for \mkbibdatelong.
+(biblatex)                The command should be defined in the .lbx file.
+(biblatex)                If you see this message, the .lbx file could not be
+(biblatex)                loaded, is faulty or does not contain a definition
+(biblatex)                for \mkbibdatelong.
+
+
+Package biblatex Warning: Bibliography string 'and' untranslated
+(biblatex)                at entry 'booch2005uml' on input line 217.
+
+
+Package biblatex Warning: Using fallback definition for \mkbibordinal.
+(biblatex)                The command should be defined in the .lbx file.
+(biblatex)                If you see this message, the .lbx file could not be
+(biblatex)                loaded, is faulty or does not contain a definition
+(biblatex)                for \mkbibordinal.
+
+
+Package biblatex Warning: Bibliography string 'edition' untranslated
+(biblatex)                at entry 'booch2005uml' on input line 217.
+
+
+Package biblatex Warning: Using fallback definition for \mkbibdatelong.
+(biblatex)                The command should be defined in the .lbx file.
+(biblatex)                If you see this message, the .lbx file could not be
+(biblatex)                loaded, is faulty or does not contain a definition
+(biblatex)                for \mkbibdatelong.
+
+
+Package biblatex Warning: Using fallback definition for \mkbibdatelong.
+(biblatex)                The command should be defined in the .lbx file.
+(biblatex)                If you see this message, the .lbx file could not be
+(biblatex)                loaded, is faulty or does not contain a definition
+(biblatex)                for \mkbibdatelong.
+
+
+Package biblatex Warning: Using fallback definition for \mkbibordinal.
+(biblatex)                The command should be defined in the .lbx file.
+(biblatex)                If you see this message, the .lbx file could not be
+(biblatex)                loaded, is faulty or does not contain a definition
+(biblatex)                for \mkbibordinal.
+
+
+Package biblatex Warning: Bibliography string 'edition' untranslated
+(biblatex)                at entry 'larman2004' on input line 217.
+
+
+Package biblatex Warning: Using fallback definition for \mkbibdatelong.
+(biblatex)                The command should be defined in the .lbx file.
+(biblatex)                If you see this message, the .lbx file could not be
+(biblatex)                loaded, is faulty or does not contain a definition
+(biblatex)                for \mkbibdatelong.
+
+
+Package biblatex Warning: Using fallback definition for \mkbibdatelong.
+(biblatex)                The command should be defined in the .lbx file.
+(biblatex)                If you see this message, the .lbx file could not be
+(biblatex)                loaded, is faulty or does not contain a definition
+(biblatex)                for \mkbibdatelong.
+
+
+Package biblatex Warning: Using fallback definition for \mkbibordinal.
+(biblatex)                The command should be defined in the .lbx file.
+(biblatex)                If you see this message, the .lbx file could not be
+(biblatex)                loaded, is faulty or does not contain a definition
+(biblatex)                for \mkbibordinal.
+
+
+Package biblatex Warning: Bibliography string 'edition' untranslated
+(biblatex)                at entry 'fowler2003' on input line 217.
+
+
+Package biblatex Warning: Using fallback definition for \mkbibdatelong.
+(biblatex)                The command should be defined in the .lbx file.
+(biblatex)                If you see this message, the .lbx file could not be
+(biblatex)                loaded, is faulty or does not contain a definition
+(biblatex)                for \mkbibdatelong.
+
+
+Package biblatex Warning: Bibliography string 'and' untranslated
+(biblatex)                at entry 'bass2012' on input line 217.
+
+
+Package biblatex Warning: Using fallback definition for \mkbibordinal.
+(biblatex)                The command should be defined in the .lbx file.
+(biblatex)                If you see this message, the .lbx file could not be
+(biblatex)                loaded, is faulty or does not contain a definition
+(biblatex)                for \mkbibordinal.
+
+
+Package biblatex Warning: Bibliography string 'edition' untranslated
+(biblatex)                at entry 'bass2012' on input line 217.
+
+
+Package biblatex Warning: Using fallback definition for \mkbibdatelong.
+(biblatex)                The command should be defined in the .lbx file.
+(biblatex)                If you see this message, the .lbx file could not be
+(biblatex)                loaded, is faulty or does not contain a definition
+(biblatex)                for \mkbibdatelong.
+
+
+Package biblatex Warning: Using fallback definition for \mkbibdatelong.
+(biblatex)                The command should be defined in the .lbx file.
+(biblatex)                If you see this message, the .lbx file could not be
+(biblatex)                loaded, is faulty or does not contain a definition
+(biblatex)                for \mkbibdatelong.
+
+
+Package biblatex Warning: Bibliography string 'andothers' untranslated
+(biblatex)                at entry 'jacobson1992' on input line 217.
+
+
+Package biblatex Warning: Using fallback definition for \mkbibdatelong.
+(biblatex)                The command should be defined in the .lbx file.
+(biblatex)                If you see this message, the .lbx file could not be
+(biblatex)                loaded, is faulty or does not contain a definition
+(biblatex)                for \mkbibdatelong.
+
+[128]
+
+Package biblatex Warning: Bibliography string 'in' untranslated
+(biblatex)                at entry 'chen1976' on input line 217.
+
+
+Package biblatex Warning: Using fallback definition for \mkbibdatelong.
+(biblatex)                The command should be defined in the .lbx file.
+(biblatex)                If you see this message, the .lbx file could not be
+(biblatex)                loaded, is faulty or does not contain a definition
+(biblatex)                for \mkbibdatelong.
+
+
+Package biblatex Warning: Bibliography string 'pages' untranslated
+(biblatex)                at entry 'chen1976' on input line 217.
+
+
+Package biblatex Warning: Bibliography string 'and' untranslated
+(biblatex)                at entry 'myers2011' on input line 217.
+
+
+Package biblatex Warning: Using fallback definition for \mkbibordinal.
+(biblatex)                The command should be defined in the .lbx file.
+(biblatex)                If you see this message, the .lbx file could not be
+(biblatex)                loaded, is faulty or does not contain a definition
+(biblatex)                for \mkbibordinal.
+
+
+Package biblatex Warning: Bibliography string 'edition' untranslated
+(biblatex)                at entry 'myers2011' on input line 217.
+
+
+Package biblatex Warning: Using fallback definition for \mkbibdatelong.
+(biblatex)                The command should be defined in the .lbx file.
+(biblatex)                If you see this message, the .lbx file could not be
+(biblatex)                loaded, is faulty or does not contain a definition
+(biblatex)                for \mkbibdatelong.
+
+
+Package biblatex Warning: Using fallback definition for \mkbibdatelong.
+(biblatex)                The command should be defined in the .lbx file.
+(biblatex)                If you see this message, the .lbx file could not be
+(biblatex)                loaded, is faulty or does not contain a definition
+(biblatex)                for \mkbibdatelong.
+
+
+Package biblatex Warning: Using fallback definition for \mkbibdatelong.
+(biblatex)                The command should be defined in the .lbx file.
+(biblatex)                If you see this message, the .lbx file could not be
+(biblatex)                loaded, is faulty or does not contain a definition
+(biblatex)                for \mkbibdatelong.
+
+[129] (main.aux (FrontBackMatter/Titlepage.aux)
+(FrontBackMatter/Plan-Review.aux) (FrontBackMatter/Declaration.aux)
+(FrontBackMatter/Quotation.aux) (FrontBackMatter/Abstract.aux)
+(FrontBackMatter/Acknowledgments.aux) (FrontBackMatter/Abbreviations.aux)
+(Chapters/Introduction.aux) (Chapters/Chapter1.aux) (Chapters/Chapter2.aux)
+(Chapters/Chapter3.aux) (Chapters/Summary.aux) (Appendices/AppendixA.aux))
+
+LaTeX Warning: There were undefined references.
+
+
+Package biblatex Warning: Please (re)run BibTeX on the file(s):
+(biblatex)                main
+(biblatex)                and rerun LaTeX afterwards.
+
+ )
+(see the transcript file for additional information) <C:\Users\Hongor\AppData\L
+ocal\MiKTeX\2.9\fonts/pk/ljfour/lh/lh-t2a/dpi600\latt1200.pk> <C:\Users\Hongor\
+AppData\Local\MiKTeX\2.9\fonts/pk/ljfour/lh/lh-t2a/dpi600\lacc1200.pk> <C:\User
+s\Hongor\AppData\Local\MiKTeX\2.9\fonts/pk/ljfour/lh/lh-t2a/dpi600\larm1000.pk>
+ <C:\Users\Hongor\AppData\Local\MiKTeX\2.9\fonts/pk/ljfour/lh/lh-t2a/dpi600\lab
+x1000.pk> <C:\Users\Hongor\AppData\Local\MiKTeX\2.9\fonts/pk/ljfour/lh/lh-t2a/d
+pi600\latt1000.pk> <C:\Users\Hongor\AppData\Local\MiKTeX\2.9\fonts/pk/ljfour/lh
+/lh-t2a/dpi600\larm0600.pk> <C:\Users\Hongor\AppData\Local\MiKTeX\2.9\fonts/pk/
+ljfour/lh/lh-t2a/dpi600\labx1095.pk> <C:\Users\Hongor\AppData\Local\MiKTeX\2.9\
+fonts/pk/ljfour/lh/lh-t2a/dpi600\larm1095.pk> <C:\Users\Hongor\AppData\Local\Mi
+KTeX\2.9\fonts/pk/ljfour/lh/lh-t2a/dpi600\lacc1095.pk> <C:\Users\Hongor\AppData
+\Local\MiKTeX\2.9\fonts/pk/ljfour/lh/lh-t2a/dpi600\lasl1200.pk> <C:\Users\Hongo
+r\AppData\Local\MiKTeX\2.9\fonts/pk/ljfour/lh/lh-t2a/dpi600\labx2074.pk> <C:\Us
+ers\Hongor\AppData\Local\MiKTeX\2.9\fonts/pk/ljfour/lh/lh-t2a/dpi600\labx1200.p
+k> <C:\Users\Hongor\AppData\Local\MiKTeX\2.9\fonts/pk/ljfour/lh/lh-t2a/dpi600\l
+abi1200.pk> <C:\Users\Hongor\AppData\Local\MiKTeX\2.9\fonts/pk/ljfour/lh/lh-t2a
+/dpi600\larm1728.pk> <C:\Users\Hongor\AppData\Local\MiKTeX\2.9\fonts/pk/ljfour/
+jknappen/ec/dpi600\tcrm1200.pk> <C:\Users\Hongor\AppData\Local\MiKTeX\2.9\fonts
+/pk/ljfour/lh/lh-t2a/dpi600\labx1728.pk> <C:\Users\Hongor\AppData\Local\MiKTeX\
+2.9\fonts/pk/ljfour/lh/lh-t2a/dpi600\lacc1440.pk> <C:\Users\Hongor\AppData\Loca
+l\MiKTeX\2.9\fonts/pk/ljfour/lh/lh-t2a/dpi600\labx1440.pk> <C:\Users\Hongor\App
+Data\Local\MiKTeX\2.9\fonts/pk/ljfour/lh/lh-t2a/dpi600\lati1200.pk> <C:\Users\H
+ongor\AppData\Local\MiKTeX\2.9\fonts/pk/ljfour/lh/lh-t2a/dpi600\larm1200.pk> <C
+:\Users\Hongor\AppData\Local\MiKTeX\2.9\fonts/pk/ljfour/lh/lh-t2a/dpi600\labx24
+88.pk> <C:\Users\Hongor\AppData\Local\MiKTeX\2.9\fonts/pk/ljfour/lh/lh-t2a/dpi6
+00\larm1440.pk> <C:\Users\Hongor\AppData\Local\MiKTeX\2.9\fonts/pk/ljfour/lh/lh
+-t2a/dpi600\lacc1728.pk> <C:\Users\Hongor\AppData\Local\MiKTeX\2.9\fonts/pk/ljf
+our/lh/lh-t2a/dpi600\lacc2074.pk><C:/Users/Hongor/AppData/Roaming/MiKTeX/2.9/fo
+nts/type1/public/amsfonts/cm/cmex10.pfb><C:/Users/Hongor/AppData/Roaming/MiKTeX
+/2.9/fonts/type1/public/amsfonts/cm/cmmi10.pfb><C:/Users/Hongor/AppData/Roaming
+/MiKTeX/2.9/fonts/type1/public/amsfonts/cm/cmmi12.pfb><C:/Users/Hongor/AppData/
+Roaming/MiKTeX/2.9/fonts/type1/public/amsfonts/cm/cmmi6.pfb><C:/Users/Hongor/Ap
+pData/Roaming/MiKTeX/2.9/fonts/type1/public/amsfonts/cm/cmmi8.pfb><C:/Users/Hon
+gor/AppData/Roaming/MiKTeX/2.9/fonts/type1/public/amsfonts/cm/cmr10.pfb><C:/Use
+rs/Hongor/AppData/Roaming/MiKTeX/2.9/fonts/type1/public/amsfonts/cm/cmr12.pfb><
+C:/Users/Hongor/AppData/Roaming/MiKTeX/2.9/fonts/type1/public/amsfonts/cm/cmr8.
+pfb><C:/Users/Hongor/AppData/Roaming/MiKTeX/2.9/fonts/type1/public/amsfonts/cm/
+cmsy10.pfb><C:/Users/Hongor/AppData/Roaming/MiKTeX/2.9/fonts/type1/public/amsfo
+nts/cm/cmsy6.pfb><C:/Users/Hongor/AppData/Roaming/MiKTeX/2.9/fonts/type1/public
+/amsfonts/cm/cmsy8.pfb><C:/Users/Hongor/AppData/Roaming/MiKTeX/2.9/fonts/type1/
+public/amsfonts/symbols/msam10.pfb>
+Output written on main.pdf (151 pages, 15536262 bytes).
+Transcript written on main.log.
+pdflatex: major issue: So far, you have not checked for MiKTeX updates.

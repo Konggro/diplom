@@ -1,0 +1,3035 @@
+This is pdfTeX, Version 3.141592653-2.6-1.40.28 (MiKTeX 25.12) (preloaded format=pdflatex 2026.10.5)  19 OCT 2026 11:53
+entering extended mode
+ restricted \write18 enabled.
+ %&-line parsing enabled.
+**./main.tex
+(main.tex
+LaTeX2e <2026-06-01>
+L3 programming layer <2026-09-09>
+(MUST-Thesis.cls
+Document Class: MUST-Thesis 2016/03/25 v1.4 LaTeXTemplates.com
+(C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/latex/etoolbox\etoolbox.sty
+Package: etoolbox 2025/10/02 v2.5m e-TeX tools for LaTeX (JAW)
+\etb@tempcnta=\count276
+)
+(C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/latex/l3packages/xparse\xparse.
+sty (C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/latex/l3kernel\expl3.sty
+Package: expl3 2026-09-09 L3 programming layer (loader) 
+
+(C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/latex/l3kernel\l3backend-pdftex
+.def
+File: l3backend-pdftex.def 2026-09-09 L3 backend support: PDF output (pdfTeX)
+\l__color_backend_stack_int=\count277
+))
+Package: xparse 2025-10-09 L3 Experimental document command parser
+) (C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/latex/base\book.cls
+Document Class: book 2025/01/22 v1.4n Standard LaTeX document class
+(C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/latex/base\bk12.clo
+File: bk12.clo 2025/01/22 v1.4n Standard LaTeX file (size option)
+)
+\c@part=\count278
+\c@chapter=\count279
+\c@section=\count280
+\c@subsection=\count281
+\c@subsubsection=\count282
+\c@paragraph=\count283
+\c@subparagraph=\count284
+\c@figure=\count285
+\c@table=\count286
+\abovecaptionskip=\skip49
+\belowcaptionskip=\skip50
+\bibindent=\dimen150
+)
+(C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/latex/setspace\setspace.sty
+Package: setspace 2022/12/04 v6.7b set line spacing
+)
+(C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/latex/tools\longtable.sty
+Package: longtable 2026-01-28 v4.27 Multi-page Table package (DPC)
+\LTleft=\skip51
+\LTright=\skip52
+\LTpre=\skip53
+\LTpost=\skip54
+\LTchunksize=\count287
+\LTcapwidth=\dimen151
+\LT@head=\box53
+\LT@firsthead=\box54
+\LT@foot=\box55
+\LT@lastfoot=\box56
+\LT@gbox=\box57
+\LT@cols=\count288
+\LT@rows=\count289
+\c@LT@tables=\count290
+\c@LT@chunks=\count291
+\LT@p@ftn=\toks17
+)
+(C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/latex/siunitx\siunitx.sty
+Package: siunitx 2026-09-18 v3.6.2 A comprehensive (SI) units package
+\l__siunitx_number_uncert_offset_int=\count292
+\l__siunitx_number_exponent_fixed_int=\count293
+\l__siunitx_number_min_decimal_int=\count294
+\l__siunitx_number_min_integer_int=\count295
+\l__siunitx_number_round_precision_int=\count296
+\l__siunitx_number_lower_threshold_int=\count297
+\l__siunitx_number_upper_threshold_int=\count298
+\l__siunitx_number_group_first_int=\count299
+\l__siunitx_number_group_size_int=\count300
+\l__siunitx_number_group_min_int=\count301
+\l__siunitx_number_group_minimum_int=\count302
+\l__siunitx_compound_count_int=\count303
+
+(C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/latex/translations\translations
+.sty
+Package: translations 2022/02/05 v1.12 internationalization of LaTeX2e packages
+ (CN)
+
+(C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/generic/pdftexcmds\pdftexcmds.s
+ty
+Package: pdftexcmds 2020-06-27 v0.33 Utility functions of pdfTeX for LuaTeX (HO
+)
+
+(C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/generic/infwarerr\infwarerr.sty
+Package: infwarerr 2019/12/03 v1.5 Providing info/warning/error messages (HO)
+) (C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/generic/iftex\iftex.sty
+Package: iftex 2024/12/12 v1.0g TeX engine tests
+)
+(C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/generic/ltxcmds\ltxcmds.sty
+Package: ltxcmds 2023-12-04 v1.26 LaTeX kernel commands for general use (HO)
+)
+Package pdftexcmds Info: \pdf@primitive is available.
+Package pdftexcmds Info: \pdf@ifprimitive is available.
+Package pdftexcmds Info: \pdfdraftmode found.
+))
+Include code introduced on 2026-09-12
+(C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/latex/amsmath\amstext.sty
+Package: amstext 2024/11/17 v2.01 AMS text
+
+(C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/latex/amsmath\amsgen.sty
+File: amsgen.sty 1999/11/30 v2.0 generic functions
+\@emptytoks=\toks18
+\ex@=\dimen152
+))
+\l__siunitx_table_tmp_box=\box58
+\l__siunitx_table_tmp_dim=\dimen153
+\l__siunitx_table_column_width_dim=\dimen154
+\l__siunitx_table_integer_box=\box59
+\l__siunitx_table_decimal_box=\box60
+\l__siunitx_table_uncert_box=\box61
+\l__siunitx_table_before_box=\box62
+\l__siunitx_table_after_box=\box63
+\l__siunitx_table_before_dim=\dimen155
+\l__siunitx_table_carry_dim=\dimen156
+\l__siunitx_unit_tmp_int=\count304
+\l__siunitx_unit_position_int=\count305
+\l__siunitx_unit_total_int=\count306
+\l__siunitx_sexagesimal_tmp_dim=\dimen157
+\l__siunitx_sexagesimal_marker_box=\box64
+\l__siunitx_sexagesimal_unit_box=\box65
+
+(C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/latex/tools\array.sty
+Package: array 2026/02/24 v2.7b Tabular extension package (FMi)
+\col@sep=\dimen158
+\ar@mcellbox=\box66
+\extrarowheight=\dimen159
+\NC@list=\toks19
+\extratabsurround=\skip55
+\backup@length=\skip56
+\ar@cellbox=\box67
+))
+(C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/latex/graphics\graphicx.sty
+Package: graphicx 2026-05-17 v1.2e Enhanced LaTeX Graphics (DPC,SPQR)
+
+(C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/latex/graphics\keyval.sty
+Package: keyval 2026-05-17 v1.15 key=value parser (DPC)
+\KV@toks@=\toks20
+)
+(C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/latex/graphics\graphics.sty
+Package: graphics 2026-05-17 v1.4h Standard LaTeX Graphics (DPC,SPQR)
+
+(C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/latex/graphics\trig.sty
+Package: trig 2023/12/02 v1.11 sin cos tan (DPC)
+)
+(C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/latex/graphics-cfg\graphics.cfg
+File: graphics.cfg 2016/06/04 v1.11 sample graphics configuration
+)
+Package graphics Info: Driver file: pdftex.def on input line 106.
+ (C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/latex/graphics-def\pdftex.def
+File: pdftex.def 2025/09/29 v1.2d Graphics/color driver for pdftex
+))
+\Gin@req@height=\dimen160
+\Gin@req@width=\dimen161
+) (C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/latex/booktabs\booktabs.sty
+Package: booktabs 2020/01/12 v1.61803398 Publication quality tables
+\heavyrulewidth=\dimen162
+\lightrulewidth=\dimen163
+\cmidrulewidth=\dimen164
+\belowrulesep=\dimen165
+\belowbottomsep=\dimen166
+\aboverulesep=\dimen167
+\abovetopsep=\dimen168
+\cmidrulesep=\dimen169
+\cmidrulekern=\dimen170
+\defaultaddspace=\dimen171
+\@cmidla=\count307
+\@cmidlb=\count308
+\@aboverulesep=\dimen172
+\@belowrulesep=\dimen173
+\@thisruleclass=\count309
+\@lastruleclass=\count310
+\@thisrulewidth=\dimen174
+) (C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/latex/caption\caption.sty
+Package: caption 2023/08/05 v3.6o Customizing captions (AR)
+
+(C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/latex/caption\caption3.sty
+Package: caption3 2023/07/31 v2.4d caption3 kernel (AR)
+\caption@tempdima=\dimen175
+\captionmargin=\dimen176
+\caption@leftmargin=\dimen177
+\caption@rightmargin=\dimen178
+\caption@width=\dimen179
+\caption@indent=\dimen180
+\caption@parindent=\dimen181
+\caption@hangindent=\dimen182
+Package caption Info: Standard document class detected.
+)
+\c@caption@flags=\count311
+\c@continuedfloat=\count312
+Package caption Info: longtable package is loaded.
+
+(C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/latex/caption\ltcaption.sty
+Package: ltcaption 2021/01/08 v1.4c longtable captions (AR)
+))
+(C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/latex/geometry\geometry.sty
+Package: geometry 2026/03/07 v6.0 Page Geometry
+
+(C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/generic/iftex\ifvtex.sty
+Package: ifvtex 2019/10/25 v1.7 ifvtex legacy package. Use iftex instead.
+)
+\Gm@cnth=\count313
+\Gm@cntv=\count314
+\c@Gm@tempcnt=\count315
+\Gm@bindingoffset=\dimen183
+\Gm@wd@mp=\dimen184
+\Gm@odd@mp=\dimen185
+\Gm@even@mp=\dimen186
+\Gm@layoutwidth=\dimen187
+\Gm@layoutheight=\dimen188
+\Gm@layouthoffset=\dimen189
+\Gm@layoutvoffset=\dimen190
+\Gm@dimlist=\toks21
+
+(C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/latex/geometry\geometry.cfg))
+(C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/latex/koma-script\scrlayer-scrp
+age.sty
+Package: scrlayer-scrpage 2026/02/02 v3.49.2 KOMA-Script package (end user inte
+rface for scrlayer)
+
+(C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/latex/koma-script\scrlayer.sty
+Package: scrlayer 2026/02/02 v3.49.2 KOMA-Script package (defining layers and p
+age styles)
+
+(C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/latex/koma-script\scrkbase.sty
+Package: scrkbase 2026/02/02 v3.49.2 KOMA-Script package (KOMA-Script-dependent
+ basics and keyval usage)
+
+(C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/latex/koma-script\scrbase.sty
+Package: scrbase 2026/02/02 v3.49.2 KOMA-Script package (KOMA-Script-independen
+t basics and keyval usage)
+
+(C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/latex/koma-script\scrlfile.sty
+Package: scrlfile 2026/02/02 v3.49.2 KOMA-Script package (file load hooks)
+
+(C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/latex/koma-script\scrlfile-hook
+.sty
+Package: scrlfile-hook 2026/02/02 v3.49.2 KOMA-Script package (using LaTeX hook
+s)
+
+(C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/latex/koma-script\scrlogo.sty
+Package: scrlogo 2026/02/02 v3.49.2 KOMA-Script package (logo)
+)))
+Applying: [2021/05/01] Usage of raw or classic option list on input line 254.
+Already applied: [0000/00/00] Usage of raw or classic option list on input line
+ 370.
+))
+\footheight=\skip57
+Package scrlayer Info: patching LaTeX kernel macro \pagestyle on input line 217
+9.
+)
+Package scrbase Info: Unknown processing state.
+(scrbase)             Processing option `markcase=used'
+(scrbase)             of member `.scrlayer-scrpage.sty' of family
+(scrbase)             `KOMA' doesn't set
+(scrbase)             a valid state. This will be interpreted
+(scrbase)             as \FamilyKeyStateProcessed on input line 649.
+)) (C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/latex/base\inputenc.sty
+Package: inputenc 2024/02/08 v1.3d Input encoding file
+\inpenc@prehook=\toks22
+\inpenc@posthook=\toks23
+) (C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/latex/base\fontenc.sty
+Package: fontenc 2025/07/18 v2.1d Standard LaTeX package
+
+(C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/latex/cyrillic\t2aenc.def
+File: t2aenc.def 2023/11/07 v1.0k Cyrillic encoding definition file
+Now handling font encoding T2A ...
+... processing UTF-8 mapping file for font encoding T2A
+
+(C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/latex/base\t2aenc.dfu
+File: t2aenc.dfu 2022/06/07 v1.3c UTF-8 support
+   defining Unicode char U+00A4 (decimal 164)
+   defining Unicode char U+00A7 (decimal 167)
+   defining Unicode char U+00AB (decimal 171)
+   defining Unicode char U+00BB (decimal 187)
+   defining Unicode char U+0131 (decimal 305)
+   defining Unicode char U+0237 (decimal 567)
+   defining Unicode char U+0400 (decimal 1024)
+   defining Unicode char U+0401 (decimal 1025)
+   defining Unicode char U+0402 (decimal 1026)
+   defining Unicode char U+0403 (decimal 1027)
+   defining Unicode char U+0404 (decimal 1028)
+   defining Unicode char U+0405 (decimal 1029)
+   defining Unicode char U+0406 (decimal 1030)
+   defining Unicode char U+0407 (decimal 1031)
+   defining Unicode char U+0408 (decimal 1032)
+   defining Unicode char U+0409 (decimal 1033)
+   defining Unicode char U+040A (decimal 1034)
+   defining Unicode char U+040B (decimal 1035)
+   defining Unicode char U+040C (decimal 1036)
+   defining Unicode char U+040D (decimal 1037)
+   defining Unicode char U+040E (decimal 1038)
+   defining Unicode char U+040F (decimal 1039)
+   defining Unicode char U+0410 (decimal 1040)
+   defining Unicode char U+0411 (decimal 1041)
+   defining Unicode char U+0412 (decimal 1042)
+   defining Unicode char U+0413 (decimal 1043)
+   defining Unicode char U+0414 (decimal 1044)
+   defining Unicode char U+0415 (decimal 1045)
+   defining Unicode char U+0416 (decimal 1046)
+   defining Unicode char U+0417 (decimal 1047)
+   defining Unicode char U+0418 (decimal 1048)
+   defining Unicode char U+0419 (decimal 1049)
+   defining Unicode char U+041A (decimal 1050)
+   defining Unicode char U+041B (decimal 1051)
+   defining Unicode char U+041C (decimal 1052)
+   defining Unicode char U+041D (decimal 1053)
+   defining Unicode char U+041E (decimal 1054)
+   defining Unicode char U+041F (decimal 1055)
+   defining Unicode char U+0420 (decimal 1056)
+   defining Unicode char U+0421 (decimal 1057)
+   defining Unicode char U+0422 (decimal 1058)
+   defining Unicode char U+0423 (decimal 1059)
+   defining Unicode char U+0424 (decimal 1060)
+   defining Unicode char U+0425 (decimal 1061)
+   defining Unicode char U+0426 (decimal 1062)
+   defining Unicode char U+0427 (decimal 1063)
+   defining Unicode char U+0428 (decimal 1064)
+   defining Unicode char U+0429 (decimal 1065)
+   defining Unicode char U+042A (decimal 1066)
+   defining Unicode char U+042B (decimal 1067)
+   defining Unicode char U+042C (decimal 1068)
+   defining Unicode char U+042D (decimal 1069)
+   defining Unicode char U+042E (decimal 1070)
+   defining Unicode char U+042F (decimal 1071)
+   defining Unicode char U+0430 (decimal 1072)
+   defining Unicode char U+0431 (decimal 1073)
+   defining Unicode char U+0432 (decimal 1074)
+   defining Unicode char U+0433 (decimal 1075)
+   defining Unicode char U+0434 (decimal 1076)
+   defining Unicode char U+0435 (decimal 1077)
+   defining Unicode char U+0436 (decimal 1078)
+   defining Unicode char U+0437 (decimal 1079)
+   defining Unicode char U+0438 (decimal 1080)
+   defining Unicode char U+0439 (decimal 1081)
+   defining Unicode char U+043A (decimal 1082)
+   defining Unicode char U+043B (decimal 1083)
+   defining Unicode char U+043C (decimal 1084)
+   defining Unicode char U+043D (decimal 1085)
+   defining Unicode char U+043E (decimal 1086)
+   defining Unicode char U+043F (decimal 1087)
+   defining Unicode char U+0440 (decimal 1088)
+   defining Unicode char U+0441 (decimal 1089)
+   defining Unicode char U+0442 (decimal 1090)
+   defining Unicode char U+0443 (decimal 1091)
+   defining Unicode char U+0444 (decimal 1092)
+   defining Unicode char U+0445 (decimal 1093)
+   defining Unicode char U+0446 (decimal 1094)
+   defining Unicode char U+0447 (decimal 1095)
+   defining Unicode char U+0448 (decimal 1096)
+   defining Unicode char U+0449 (decimal 1097)
+   defining Unicode char U+044A (decimal 1098)
+   defining Unicode char U+044B (decimal 1099)
+   defining Unicode char U+044C (decimal 1100)
+   defining Unicode char U+044D (decimal 1101)
+   defining Unicode char U+044E (decimal 1102)
+   defining Unicode char U+044F (decimal 1103)
+   defining Unicode char U+0450 (decimal 1104)
+   defining Unicode char U+0451 (decimal 1105)
+   defining Unicode char U+0452 (decimal 1106)
+   defining Unicode char U+0453 (decimal 1107)
+   defining Unicode char U+0454 (decimal 1108)
+   defining Unicode char U+0455 (decimal 1109)
+   defining Unicode char U+0456 (decimal 1110)
+   defining Unicode char U+0457 (decimal 1111)
+   defining Unicode char U+0458 (decimal 1112)
+   defining Unicode char U+0459 (decimal 1113)
+   defining Unicode char U+045A (decimal 1114)
+   defining Unicode char U+045B (decimal 1115)
+   defining Unicode char U+045C (decimal 1116)
+   defining Unicode char U+045D (decimal 1117)
+   defining Unicode char U+045E (decimal 1118)
+   defining Unicode char U+045F (decimal 1119)
+   defining Unicode char U+0490 (decimal 1168)
+   defining Unicode char U+0491 (decimal 1169)
+   defining Unicode char U+0492 (decimal 1170)
+   defining Unicode char U+0493 (decimal 1171)
+   defining Unicode char U+0496 (decimal 1174)
+   defining Unicode char U+0497 (decimal 1175)
+   defining Unicode char U+0498 (decimal 1176)
+   defining Unicode char U+0499 (decimal 1177)
+   defining Unicode char U+049A (decimal 1178)
+   defining Unicode char U+049B (decimal 1179)
+   defining Unicode char U+049C (decimal 1180)
+   defining Unicode char U+049D (decimal 1181)
+   defining Unicode char U+04A0 (decimal 1184)
+   defining Unicode char U+04A1 (decimal 1185)
+   defining Unicode char U+04A2 (decimal 1186)
+   defining Unicode char U+04A3 (decimal 1187)
+   defining Unicode char U+04A4 (decimal 1188)
+   defining Unicode char U+04A5 (decimal 1189)
+   defining Unicode char U+04AA (decimal 1194)
+   defining Unicode char U+04AB (decimal 1195)
+   defining Unicode char U+04AE (decimal 1198)
+   defining Unicode char U+04AF (decimal 1199)
+   defining Unicode char U+04B0 (decimal 1200)
+   defining Unicode char U+04B1 (decimal 1201)
+   defining Unicode char U+04B2 (decimal 1202)
+   defining Unicode char U+04B3 (decimal 1203)
+   defining Unicode char U+04B6 (decimal 1206)
+   defining Unicode char U+04B7 (decimal 1207)
+   defining Unicode char U+04B8 (decimal 1208)
+   defining Unicode char U+04B9 (decimal 1209)
+   defining Unicode char U+04BA (decimal 1210)
+   defining Unicode char U+04BB (decimal 1211)
+   defining Unicode char U+04C0 (decimal 1216)
+   defining Unicode char U+04C1 (decimal 1217)
+   defining Unicode char U+04C2 (decimal 1218)
+   defining Unicode char U+04D0 (decimal 1232)
+   defining Unicode char U+04D1 (decimal 1233)
+   defining Unicode char U+04D2 (decimal 1234)
+   defining Unicode char U+04D3 (decimal 1235)
+   defining Unicode char U+04D4 (decimal 1236)
+   defining Unicode char U+04D5 (decimal 1237)
+   defining Unicode char U+04D6 (decimal 1238)
+   defining Unicode char U+04D7 (decimal 1239)
+   defining Unicode char U+04D8 (decimal 1240)
+   defining Unicode char U+04D9 (decimal 1241)
+   defining Unicode char U+04DA (decimal 1242)
+   defining Unicode char U+04DB (decimal 1243)
+   defining Unicode char U+04DC (decimal 1244)
+   defining Unicode char U+04DD (decimal 1245)
+   defining Unicode char U+04DE (decimal 1246)
+   defining Unicode char U+04DF (decimal 1247)
+   defining Unicode char U+04E2 (decimal 1250)
+   defining Unicode char U+04E3 (decimal 1251)
+   defining Unicode char U+04E4 (decimal 1252)
+   defining Unicode char U+04E5 (decimal 1253)
+   defining Unicode char U+04E6 (decimal 1254)
+   defining Unicode char U+04E7 (decimal 1255)
+   defining Unicode char U+04E8 (decimal 1256)
+   defining Unicode char U+04E9 (decimal 1257)
+   defining Unicode char U+04EC (decimal 1260)
+   defining Unicode char U+04ED (decimal 1261)
+   defining Unicode char U+04EE (decimal 1262)
+   defining Unicode char U+04EF (decimal 1263)
+   defining Unicode char U+04F0 (decimal 1264)
+   defining Unicode char U+04F1 (decimal 1265)
+   defining Unicode char U+04F2 (decimal 1266)
+   defining Unicode char U+04F3 (decimal 1267)
+   defining Unicode char U+04F4 (decimal 1268)
+   defining Unicode char U+04F5 (decimal 1269)
+   defining Unicode char U+04F8 (decimal 1272)
+   defining Unicode char U+04F9 (decimal 1273)
+   defining Unicode char U+200C (decimal 8204)
+   defining Unicode char U+2013 (decimal 8211)
+   defining Unicode char U+2014 (decimal 8212)
+   defining Unicode char U+2018 (decimal 8216)
+   defining Unicode char U+2019 (decimal 8217)
+   defining Unicode char U+201C (decimal 8220)
+   defining Unicode char U+201D (decimal 8221)
+   defining Unicode char U+201E (decimal 8222)
+   defining Unicode char U+2030 (decimal 8240)
+   defining Unicode char U+2031 (decimal 8241)
+   defining Unicode char U+2116 (decimal 8470)
+   defining Unicode char U+2329 (decimal 9001)
+   defining Unicode char U+3008 (decimal 12296)
+   defining Unicode char U+232A (decimal 9002)
+   defining Unicode char U+3009 (decimal 12297)
+   defining Unicode char U+2423 (decimal 9251)
+   defining Unicode char U+27E8 (decimal 10216)
+   defining Unicode char U+27E9 (decimal 10217)
+   defining Unicode char U+FB00 (decimal 64256)
+   defining Unicode char U+FB01 (decimal 64257)
+   defining Unicode char U+FB02 (decimal 64258)
+   defining Unicode char U+FB03 (decimal 64259)
+   defining Unicode char U+FB04 (decimal 64260)
+   defining Unicode char U+FB05 (decimal 64261)
+   defining Unicode char U+FB06 (decimal 64262)
+))
+LaTeX Font Info:    Trying to load font information for T2A+cmr on input line 1
+16.
+
+(C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/latex/cyrillic\t2acmr.fd
+File: t2acmr.fd 2001/08/11 v1.0a Computer Modern Cyrillic font definitions
+))
+(C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/generic/babel\babel.sty
+Package: babel 2026/09/09 v26.12 The multilingual framework for LuaLaTeX, pdfLa
+TeX and XeLaTeX
+\babel@savecnt=\count316
+LaTeX Encoding Info:    Redeclaring text command \ij (encoding OT1) on input li
+ne 2095.
+LaTeX Encoding Info:    Redeclaring text command \IJ (encoding OT1) on input li
+ne 2097.
+LaTeX Encoding Info:    Redeclaring text command \ij (encoding T1) on input lin
+e 2099.
+LaTeX Encoding Info:    Redeclaring text command \IJ (encoding T1) on input lin
+e 2100.
+LaTeX Encoding Info:    Ignoring declaration for text command \ij (encoding ?) 
+on input line 2101.
+LaTeX Encoding Info:    Ignoring declaration for text command \IJ (encoding ?) 
+on input line 2103.
+LaTeX Encoding Info:    Ignoring declaration for text command \SS (encoding ?) 
+on input line 2128.
+\U@D=\dimen191
+\l@unhyphenated=\language2
+
+(C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/generic/babel\txtbabel.def)
+\bbl@readstream=\read2
+\bbl@dirlevel=\count317
+Package babel Info: Configuration files are deprecated, as
+(babel)             they can break document portability.
+(babel)             Reported on input line 4331.
+
+*************************************
+* Local config file bblopts.cfg used
+*
+(C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/latex/arabi\bblopts.cfg
+File: bblopts.cfg 2005/09/08 v0.1 add Arabic and Farsi to "declared" options of
+ babel
+)
+(C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/generic/babel/locale/en\babel-e
+nglish.tex)
+(C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/generic/babel/locale/mn\babel-m
+ongolian.tex)
+Package babel Info: Importing font and identification data for 'english'
+(babel)             from babel-en.ini. Reported on input line 4459.
+
+(C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/latex/babel-english\english.ldf
+Language: english 2017/06/06 v3.3r English support from the babel system
+)
+Package babel Info: Importing font and identification data for 'mongolian'
+(babel)             from babel-mn.ini. Reported on input line 4459.
+
+(C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/latex/mongolian-babel\mongolian
+.ldf
+Language: mongolian 2008/03/30 v1.2 Mongolian support from the babel system
+
+
+Package babel Warning: No hyphenation patterns were preloaded for
+(babel)                the language 'Mongolian' into the format.
+(babel)                Please, configure your TeX system to add them and
+(babel)                rebuild the format. Now I will use the patterns
+(babel)                preloaded for \language=0 instead on input line 59.
+
+Package babel Info: Making " an active character on input line 175.
+)) (C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/latex/float\float.sty
+Package: float 2001/11/08 v1.3d Float enhancements (AL)
+\c@float@type=\count318
+\float@exts=\toks24
+\float@box=\box68
+\@float@everytoks=\toks25
+\@floatcapt=\box69
+)
+(C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/latex/listings\listings.sty
+\lst@mode=\count319
+\lst@gtempboxa=\box70
+\lst@token=\toks26
+\lst@length=\count320
+\lst@currlwidth=\dimen192
+\lst@column=\count321
+\lst@pos=\count322
+\lst@lostspace=\dimen193
+\lst@width=\dimen194
+\lst@newlines=\count323
+\lst@lineno=\count324
+\lst@maxwidth=\dimen195
+
+(C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/latex/listings\lstpatch.sty
+File: lstpatch.sty 2025/11/14 1.11b (Carsten Heinz)
+)
+(C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/latex/listings\lstmisc.sty
+File: lstmisc.sty 2025/11/14 1.11b (Carsten Heinz)
+\c@lstnumber=\count325
+\lst@skipnumbers=\count326
+\lst@framebox=\box71
+)
+(C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/latex/listings\listings.cfg
+File: listings.cfg 2025/11/14 1.11b listings configuration
+))
+Package: listings 2025/11/14 1.11b (Carsten Heinz)
+
+(C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/latex/anysize\anysize.sty
+Package: anysize 1994/08/13 setting margin sizes
+
+document style option `anysize' loaded
+Michael Salzenberg, Thomas Esser, Dirk Hillbrecht
+Version 1.0, Aug 13, 1994
+\@Leftmargin=\dimen196
+\@Rightmargin=\dimen197
+\@Topmargin=\dimen198
+\@Bottommargin=\dimen199
+) (C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/latex/titlesec\titlesec.sty
+Package: titlesec 2025/01/04 v2.17 Sectioning titles
+\ttl@box=\box72
+\beforetitleunit=\skip58
+\aftertitleunit=\skip59
+\ttl@plus=\dimen256
+\ttl@minus=\dimen257
+\ttl@toksa=\toks27
+\titlewidth=\dimen258
+\titlewidthlast=\dimen259
+\titlewidthfirst=\dimen260
+)
+(C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/latex/xcolor\xcolor.sty
+Package: xcolor 2024/09/29 v3.02 LaTeX color extensions (UK)
+
+(C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/latex/graphics-cfg\color.cfg
+File: color.cfg 2016/01/02 v1.6 sample color configuration
+)
+Package xcolor Info: Driver file: pdftex.def on input line 274.
+
+(C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/latex/graphics\mathcolor.ltx)
+Package xcolor Info: Model `cmy' substituted by `cmy0' on input line 1349.
+Package xcolor Info: Model `hsb' substituted by `rgb' on input line 1353.
+Package xcolor Info: Model `RGB' extended on input line 1365.
+Package xcolor Info: Model `HTML' substituted by `rgb' on input line 1367.
+Package xcolor Info: Model `Hsb' substituted by `hsb' on input line 1368.
+Package xcolor Info: Model `tHsb' substituted by `hsb' on input line 1369.
+Package xcolor Info: Model `HSB' substituted by `hsb' on input line 1370.
+Package xcolor Info: Model `Gray' substituted by `gray' on input line 1371.
+Package xcolor Info: Model `wave' substituted by `hsb' on input line 1372.
+)
+(C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/latex/colortbl\colortbl.sty
+Package: colortbl 2026/05/01 v1.0l Color table columns (DPC)
+
+new hooks used!!
+\minrowclearance=\skip60
+\rownum=\count327
+) (C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/latex/graphics\rotating.sty
+Package: rotating 2026-05-17 v2.16e rotated objects in LaTeX
+
+(C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/latex/base\ifthen.sty
+Package: ifthen 2024/03/16 v1.1e Standard LaTeX ifthen package (DPC)
+)
+\c@r@tfl@t=\count328
+\rotFPtop=\skip61
+\rotFPbot=\skip62
+\rot@float@box=\box73
+\rot@mess@toks=\toks28
+)
+(C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/latex/enumitem\enumitem.sty
+Package: enumitem 2025/02/06 v3.11 Customized lists
+\labelindent=\skip63
+\enit@outerparindent=\dimen261
+\enit@toks=\toks29
+\enit@inbox=\box74
+\enit@count@id=\count329
+\enitdp@description=\count330
+)
+(C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/latex/pgf/basiclayer\pgf.sty
+(C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/latex/pgf/utilities\pgfrcs.sty
+(C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/generic/pgf/utilities\pgfutil-c
+ommon.tex
+\pgfutil@everybye=\toks30
+\pgfutil@tempdima=\dimen262
+\pgfutil@tempdimb=\dimen263
+)
+(C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/generic/pgf/utilities\pgfutil-l
+atex.def
+\pgfutil@abb=\box75
+)
+(C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/generic/pgf/utilities\pgfrcs.co
+de.tex
+(C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/generic/pgf\pgf.revision.tex)
+Package: pgfrcs 2026-08-01 v3.1.12 (3.1.12)
+))
+Package: pgf 2026-08-01 v3.1.12 (3.1.12)
+
+(C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/latex/pgf/basiclayer\pgfcore.st
+y
+(C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/latex/pgf/systemlayer\pgfsys.st
+y
+(C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/generic/pgf/systemlayer\pgfsys.
+code.tex
+Package: pgfsys 2026-08-01 v3.1.12 (3.1.12)
+
+(C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/generic/pgf/utilities\pgfkeys.c
+ode.tex
+\pgfkeys@pathtoks=\toks31
+\pgfkeys@temptoks=\toks32
+
+(C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/generic/pgf/utilities\pgfkeysli
+braryfiltered.code.tex
+\pgfkeys@tmptoks=\toks33
+))
+\pgf@x=\dimen264
+\pgf@y=\dimen265
+\pgf@xa=\dimen266
+\pgf@ya=\dimen267
+\pgf@xb=\dimen268
+\pgf@yb=\dimen269
+\pgf@xc=\dimen270
+\pgf@yc=\dimen271
+\pgf@xd=\dimen272
+\pgf@yd=\dimen273
+\w@pgf@writea=\write3
+\r@pgf@reada=\read3
+\c@pgf@counta=\count331
+\c@pgf@countb=\count332
+\c@pgf@countc=\count333
+\c@pgf@countd=\count334
+\t@pgf@toka=\toks34
+\t@pgf@tokb=\toks35
+\t@pgf@tokc=\toks36
+\pgf@sys@id@count=\count335
+
+(C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/generic/pgf/systemlayer\pgf.cfg
+File: pgf.cfg 2026-08-01 v3.1.12 (3.1.12)
+)
+Driver file for pgf: pgfsys-pdftex.def
+
+(C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/generic/pgf/systemlayer\pgfsys-
+pdftex.def
+File: pgfsys-pdftex.def 2026-08-01 v3.1.12 (3.1.12)
+
+(C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/generic/pgf/systemlayer\pgfsys-
+common-pdf.def
+File: pgfsys-common-pdf.def 2026-08-01 v3.1.12 (3.1.12)
+)))
+(C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/generic/pgf/systemlayer\pgfsyss
+oftpath.code.tex
+File: pgfsyssoftpath.code.tex 2026-08-01 v3.1.12 (3.1.12)
+\pgfsyssoftpath@smallbuffer@items=\count336
+\pgfsyssoftpath@bigbuffer@items=\count337
+)
+(C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/generic/pgf/systemlayer\pgfsysp
+rotocol.code.tex
+File: pgfsysprotocol.code.tex 2026-08-01 v3.1.12 (3.1.12)
+))
+(C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/generic/pgf/basiclayer\pgfcore.
+code.tex
+Package: pgfcore 2026-08-01 v3.1.12 (3.1.12)
+
+(C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/generic/pgf/math\pgfmath.code.t
+ex
+(C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/generic/pgf/math\pgfmathutil.co
+de.tex)
+(C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/generic/pgf/math\pgfmathparser.
+code.tex
+\pgfmath@dimen=\dimen274
+\pgfmath@count=\count338
+\pgfmath@box=\box76
+\pgfmath@toks=\toks37
+\pgfmath@stack@operand=\toks38
+\pgfmath@stack@operation=\toks39
+)
+(C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/generic/pgf/math\pgfmathfunctio
+ns.code.tex)
+(C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/generic/pgf/math\pgfmathfunctio
+ns.basic.code.tex)
+(C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/generic/pgf/math\pgfmathfunctio
+ns.trigonometric.code.tex)
+(C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/generic/pgf/math\pgfmathfunctio
+ns.random.code.tex)
+(C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/generic/pgf/math\pgfmathfunctio
+ns.comparison.code.tex)
+(C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/generic/pgf/math\pgfmathfunctio
+ns.base.code.tex)
+(C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/generic/pgf/math\pgfmathfunctio
+ns.round.code.tex)
+(C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/generic/pgf/math\pgfmathfunctio
+ns.misc.code.tex)
+(C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/generic/pgf/math\pgfmathfunctio
+ns.integerarithmetics.code.tex)
+(C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/generic/pgf/math\pgfmathcalc.co
+de.tex)
+(C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/generic/pgf/math\pgfmathfloat.c
+ode.tex
+\c@pgfmathroundto@lastzeros=\count339
+))
+(C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/generic/pgf/math\pgfint.code.te
+x)
+(C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/generic/pgf/basiclayer\pgfcorep
+oints.code.tex
+File: pgfcorepoints.code.tex 2026-08-01 v3.1.12 (3.1.12)
+\pgf@picminx=\dimen275
+\pgf@picmaxx=\dimen276
+\pgf@picminy=\dimen277
+\pgf@picmaxy=\dimen278
+\pgf@pathminx=\dimen279
+\pgf@pathmaxx=\dimen280
+\pgf@pathminy=\dimen281
+\pgf@pathmaxy=\dimen282
+\pgf@xx=\dimen283
+\pgf@xy=\dimen284
+\pgf@yx=\dimen285
+\pgf@yy=\dimen286
+\pgf@zx=\dimen287
+\pgf@zy=\dimen288
+)
+(C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/generic/pgf/basiclayer\pgfcorep
+athconstruct.code.tex
+File: pgfcorepathconstruct.code.tex 2026-08-01 v3.1.12 (3.1.12)
+\pgf@path@lastx=\dimen289
+\pgf@path@lasty=\dimen290
+)
+(C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/generic/pgf/basiclayer\pgfcorep
+athusage.code.tex
+File: pgfcorepathusage.code.tex 2026-08-01 v3.1.12 (3.1.12)
+\pgf@shorten@end@additional=\dimen291
+\pgf@shorten@start@additional=\dimen292
+)
+(C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/generic/pgf/basiclayer\pgfcores
+copes.code.tex
+File: pgfcorescopes.code.tex 2026-08-01 v3.1.12 (3.1.12)
+\pgfpic=\box77
+\pgf@hbox=\box78
+\pgf@layerbox@main=\box79
+\pgf@picture@serial@count=\count340
+)
+(C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/generic/pgf/basiclayer\pgfcoreg
+raphicstate.code.tex
+File: pgfcoregraphicstate.code.tex 2026-08-01 v3.1.12 (3.1.12)
+\pgflinewidth=\dimen293
+)
+(C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/generic/pgf/basiclayer\pgfcoret
+ransformations.code.tex
+File: pgfcoretransformations.code.tex 2026-08-01 v3.1.12 (3.1.12)
+\pgf@pt@x=\dimen294
+\pgf@pt@y=\dimen295
+\pgf@pt@temp=\dimen296
+)
+(C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/generic/pgf/basiclayer\pgfcoreq
+uick.code.tex
+File: pgfcorequick.code.tex 2026-08-01 v3.1.12 (3.1.12)
+)
+(C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/generic/pgf/basiclayer\pgfcoreo
+bjects.code.tex
+File: pgfcoreobjects.code.tex 2026-08-01 v3.1.12 (3.1.12)
+)
+(C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/generic/pgf/basiclayer\pgfcorep
+athprocessing.code.tex
+File: pgfcorepathprocessing.code.tex 2026-08-01 v3.1.12 (3.1.12)
+)
+(C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/generic/pgf/basiclayer\pgfcorea
+rrows.code.tex
+File: pgfcorearrows.code.tex 2026-08-01 v3.1.12 (3.1.12)
+\pgfarrowsep=\dimen297
+)
+(C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/generic/pgf/basiclayer\pgfcores
+hade.code.tex
+File: pgfcoreshade.code.tex 2026-08-01 v3.1.12 (3.1.12)
+\pgf@max=\dimen298
+\pgf@sys@shading@range@num=\count341
+\pgf@shadingcount=\count342
+)
+(C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/generic/pgf/basiclayer\pgfcorei
+mage.code.tex
+File: pgfcoreimage.code.tex 2026-08-01 v3.1.12 (3.1.12)
+)
+(C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/generic/pgf/basiclayer\pgfcoree
+xternal.code.tex
+File: pgfcoreexternal.code.tex 2026-08-01 v3.1.12 (3.1.12)
+\pgfexternal@startupbox=\box80
+)
+(C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/generic/pgf/basiclayer\pgfcorel
+ayers.code.tex
+File: pgfcorelayers.code.tex 2026-08-01 v3.1.12 (3.1.12)
+)
+(C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/generic/pgf/basiclayer\pgfcoret
+ransparency.code.tex
+File: pgfcoretransparency.code.tex 2026-08-01 v3.1.12 (3.1.12)
+)
+(C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/generic/pgf/basiclayer\pgfcorep
+atterns.code.tex
+File: pgfcorepatterns.code.tex 2026-08-01 v3.1.12 (3.1.12)
+)
+(C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/generic/pgf/basiclayer\pgfcorer
+df.code.tex
+File: pgfcorerdf.code.tex 2026-08-01 v3.1.12 (3.1.12)
+)))
+(C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/generic/pgf/modules\pgfmodulesh
+apes.code.tex
+File: pgfmoduleshapes.code.tex 2026-08-01 v3.1.12 (3.1.12)
+\pgfnodeparttextbox=\box81
+)
+(C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/generic/pgf/modules\pgfmodulepl
+ot.code.tex
+File: pgfmoduleplot.code.tex 2026-08-01 v3.1.12 (3.1.12)
+)
+(C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/latex/pgf/compatibility\pgfcomp
+-version-0-65.sty
+Package: pgfcomp-version-0-65 2026-08-01 v3.1.12 (3.1.12)
+\pgf@nodesepstart=\dimen299
+\pgf@nodesepend=\dimen300
+)
+(C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/latex/pgf/compatibility\pgfcomp
+-version-1-18.sty
+Package: pgfcomp-version-1-18 2026-08-01 v3.1.12 (3.1.12)
+))
+(C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/latex/pgf/frontendlayer\tikz.st
+y
+(C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/latex/pgf/utilities\pgffor.sty
+(C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/latex/pgf/utilities\pgfkeys.sty
+
+(C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/generic/pgf/utilities\pgfkeys.c
+ode.tex))
+(C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/latex/pgf/math\pgfmath.sty
+(C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/generic/pgf/math\pgfmath.code.t
+ex))
+(C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/generic/pgf/utilities\pgffor.co
+de.tex
+Package: pgffor 2026-08-01 v3.1.12 (3.1.12)
+\pgffor@iter=\dimen301
+\pgffor@skip=\dimen302
+\pgffor@stack=\toks40
+\pgffor@toks=\toks41
+))
+(C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/generic/pgf/frontendlayer/tikz\
+tikz.code.tex
+Package: tikz 2026-08-01 v3.1.12 (3.1.12)
+
+(C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/generic/pgf/libraries\pgflibrar
+yplothandlers.code.tex
+File: pgflibraryplothandlers.code.tex 2026-08-01 v3.1.12 (3.1.12)
+\pgf@plot@mark@count=\count343
+\pgfplotmarksize=\dimen303
+)
+\tikz@lastx=\dimen304
+\tikz@lasty=\dimen305
+\tikz@lastxsaved=\dimen306
+\tikz@lastysaved=\dimen307
+\tikz@lastmovetox=\dimen308
+\tikz@lastmovetoy=\dimen309
+\tikzleveldistance=\dimen310
+\tikzsiblingdistance=\dimen311
+\tikz@figbox=\box82
+\tikz@figbox@bg=\box83
+\tikz@tempbox=\box84
+\tikz@tempbox@bg=\box85
+\tikztreelevel=\count344
+\tikznumberofchildren=\count345
+\tikznumberofcurrentchild=\count346
+\tikz@fig@count=\count347
+
+(C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/generic/pgf/modules\pgfmodulema
+trix.code.tex
+File: pgfmodulematrix.code.tex 2026-08-01 v3.1.12 (3.1.12)
+\pgfmatrixcurrentrow=\count348
+\pgfmatrixcurrentcolumn=\count349
+\pgf@matrix@numberofcolumns=\count350
+)
+\tikz@expandcount=\count351
+
+(C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/generic/pgf/frontendlayer/tikz/
+libraries\tikzlibrarytopaths.code.tex
+File: tikzlibrarytopaths.code.tex 2026-08-01 v3.1.12 (3.1.12)
+)))
+(C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/generic/pgf/frontendlayer/tikz/
+libraries\tikzlibraryshapes.code.tex
+File: tikzlibraryshapes.code.tex 2026-08-01 v3.1.12 (3.1.12)
+
+(C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/generic/pgf/frontendlayer/tikz/
+libraries\tikzlibraryshapes.geometric.code.tex
+File: tikzlibraryshapes.geometric.code.tex 2026-08-01 v3.1.12 (3.1.12)
+
+(C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/generic/pgf/libraries/shapes\pg
+flibraryshapes.geometric.code.tex
+File: pgflibraryshapes.geometric.code.tex 2026-08-01 v3.1.12 (3.1.12)
+))
+(C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/generic/pgf/frontendlayer/tikz/
+libraries\tikzlibraryshapes.misc.code.tex
+File: tikzlibraryshapes.misc.code.tex 2026-08-01 v3.1.12 (3.1.12)
+
+(C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/generic/pgf/libraries/shapes\pg
+flibraryshapes.misc.code.tex
+File: pgflibraryshapes.misc.code.tex 2026-08-01 v3.1.12 (3.1.12)
+))
+(C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/generic/pgf/frontendlayer/tikz/
+libraries\tikzlibraryshapes.symbols.code.tex
+File: tikzlibraryshapes.symbols.code.tex 2026-08-01 v3.1.12 (3.1.12)
+
+(C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/generic/pgf/libraries/shapes\pg
+flibraryshapes.symbols.code.tex
+File: pgflibraryshapes.symbols.code.tex 2026-08-01 v3.1.12 (3.1.12)
+))
+(C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/generic/pgf/frontendlayer/tikz/
+libraries\tikzlibraryshapes.arrows.code.tex
+File: tikzlibraryshapes.arrows.code.tex 2026-08-01 v3.1.12 (3.1.12)
+
+(C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/generic/pgf/libraries/shapes\pg
+flibraryshapes.arrows.code.tex
+File: pgflibraryshapes.arrows.code.tex 2026-08-01 v3.1.12 (3.1.12)
+))
+(C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/generic/pgf/frontendlayer/tikz/
+libraries\tikzlibraryshapes.callouts.code.tex
+(C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/generic/pgf/libraries/shapes\pg
+flibraryshapes.callouts.code.tex))
+(C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/generic/pgf/frontendlayer/tikz/
+libraries\tikzlibraryshapes.multipart.code.tex
+File: tikzlibraryshapes.multipart.code.tex 2026-08-01 v3.1.12 (3.1.12)
+
+(C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/generic/pgf/libraries/shapes\pg
+flibraryshapes.multipart.code.tex
+File: pgflibraryshapes.multipart.code.tex 2026-08-01 v3.1.12 (3.1.12)
+\pgfnodepartlowerbox=\box86
+\pgfnodeparttwobox=\box87
+\pgfnodepartthreebox=\box88
+\pgfnodepartfourbox=\box89
+\pgfnodeparttwentybox=\box90
+\pgfnodepartnineteenbox=\box91
+\pgfnodeparteighteenbox=\box92
+\pgfnodepartseventeenbox=\box93
+\pgfnodepartsixteenbox=\box94
+\pgfnodepartfifteenbox=\box95
+\pgfnodepartfourteenbox=\box96
+\pgfnodepartthirteenbox=\box97
+\pgfnodeparttwelvebox=\box98
+\pgfnodepartelevenbox=\box99
+\pgfnodeparttenbox=\box100
+\pgfnodepartninebox=\box101
+\pgfnodeparteightbox=\box102
+\pgfnodepartsevenbox=\box103
+\pgfnodepartsixbox=\box104
+\pgfnodepartfivebox=\box105
+)))
+(C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/generic/pgf/frontendlayer/tikz/
+libraries\tikzlibraryarrows.code.tex
+File: tikzlibraryarrows.code.tex 2026-08-01 v3.1.12 (3.1.12)
+
+(C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/generic/pgf/libraries\pgflibrar
+yarrows.code.tex
+File: pgflibraryarrows.code.tex 2026-08-01 v3.1.12 (3.1.12)
+\arrowsize=\dimen312
+))
+(C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/generic/pgf/frontendlayer/tikz/
+libraries\tikzlibraryautomata.code.tex
+File: tikzlibraryautomata.code.tex 2026-08-01 v3.1.12 (3.1.12)
+)
+(C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/latex/listings\lstlang1.sty
+File: lstlang1.sty 2025/11/14 1.11b listings language file
+)
+(C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/latex/listings\lstmisc.sty
+File: lstmisc.sty 2025/11/14 1.11b (Carsten Heinz)
+)
+(C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/latex/csquotes\csquotes.sty
+Package: csquotes 2026-05-19 v5.2p context-sensitive quotations (JAW)
+\csq@reset=\count352
+\csq@gtype=\count353
+\csq@glevel=\count354
+\csq@qlevel=\count355
+\csq@maxlvl=\count356
+\csq@tshold=\count357
+\csq@ltx@everypar=\toks42
+
+(C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/latex/csquotes\csquotes.def
+File: csquotes.def 2026-05-19 v5.2p csquotes generic definitions (JAW)
+)
+Package csquotes Info: Trying to load configuration file 'csquotes.cfg'...
+Package csquotes Info: ... configuration file loaded successfully.
+
+(C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/latex/csquotes\csquotes.cfg
+File: csquotes.cfg 
+)
+Package csquotes Info: Disabling multilingual quotes.
+)
+(C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/latex/biblatex\biblatex.sty
+Package: biblatex 2026/09/24 v3.22a programmable bibliographies (PK/MW)
+
+(C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/latex/kvoptions\kvoptions.sty
+Package: kvoptions 2022-06-15 v3.15 Key value format for package options (HO)
+
+(C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/latex/kvsetkeys\kvsetkeys.sty
+Package: kvsetkeys 2022-10-05 v1.19 Key value parser (HO)
+)) (C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/latex/logreq\logreq.sty
+Package: logreq 2010/08/04 v1.0 xml request logger
+\lrq@indent=\count358
+
+(C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/latex/logreq\logreq.def
+File: logreq.def 2010/08/04 v1.0 logreq spec v1.0
+))
+(C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/latex/url\url.sty
+\Urlmuskip=\muskip17
+Package: url 2013/09/16  ver 3.4  Verb mode for urls, etc.
+)
+\c@tabx@nest=\count359
+\c@listtotal=\count360
+\c@listcount=\count361
+\c@liststart=\count362
+\c@liststop=\count363
+\c@citecount=\count364
+\c@citetotal=\count365
+\c@multicitecount=\count366
+\c@multicitetotal=\count367
+\c@instcount=\count368
+\c@maxnames=\count369
+\c@minnames=\count370
+\c@maxitems=\count371
+\c@minitems=\count372
+\c@citecounter=\count373
+\c@maxcitecounter=\count374
+\c@savedcitecounter=\count375
+\c@uniquelist=\count376
+\c@uniquename=\count377
+\c@refsection=\count378
+\c@refsegment=\count379
+\c@maxextratitle=\count380
+\c@maxextratitleyear=\count381
+\c@maxextraname=\count382
+\c@maxextradate=\count383
+\c@maxextraalpha=\count384
+\c@abbrvpenalty=\count385
+\c@highnamepenalty=\count386
+\c@lownamepenalty=\count387
+\c@maxparens=\count388
+\c@parenlevel=\count389
+\blx@tempcnta=\count390
+\blx@tempcntb=\count391
+\blx@tempcntc=\count392
+\c@blx@maxsection=\count393
+\blx@maxsegment@0=\count394
+\blx@notetype=\count395
+\blx@parenlevel@text=\count396
+\blx@parenlevel@foot=\count397
+\blx@sectionciteorder@0=\count398
+\blx@sectionciteorderinternal@0=\count399
+\blx@entrysetcounter=\count400
+\blx@biblioinstance=\count401
+\labelnumberwidth=\skip64
+\labelalphawidth=\skip65
+\biblabelsep=\skip66
+\bibitemsep=\skip67
+\bibnamesep=\skip68
+\bibinitsep=\skip69
+\bibparsep=\skip70
+\bibhang=\skip71
+\blx@bcfin=\read4
+\blx@bcfout=\write4
+\blx@langwohyphens=\language3
+\c@mincomprange=\count402
+\c@maxcomprange=\count403
+\c@mincompwidth=\count404
+Package biblatex Info: Trying to load biblatex default data model...
+Package biblatex Info: ... file 'blx-dm.def' found.
+
+(C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/latex/biblatex\blx-dm.def
+File: blx-dm.def 2026/09/24 v3.22a biblatex datamodel (PK/MW)
+)
+Package biblatex Info: Trying to load biblatex custom data model...
+Package biblatex Info: ... file 'biblatex-dm.cfg' not found.
+\c@afterword=\count405
+\c@savedafterword=\count406
+\c@annotator=\count407
+\c@savedannotator=\count408
+\c@author=\count409
+\c@savedauthor=\count410
+\c@bookauthor=\count411
+\c@savedbookauthor=\count412
+\c@commentator=\count413
+\c@savedcommentator=\count414
+\c@editor=\count415
+\c@savededitor=\count416
+\c@editora=\count417
+\c@savededitora=\count418
+\c@editorb=\count419
+\c@savededitorb=\count420
+\c@editorc=\count421
+\c@savededitorc=\count422
+\c@foreword=\count423
+\c@savedforeword=\count424
+\c@holder=\count425
+\c@savedholder=\count426
+\c@introduction=\count427
+\c@savedintroduction=\count428
+\c@namea=\count429
+\c@savednamea=\count430
+\c@nameb=\count431
+\c@savednameb=\count432
+\c@namec=\count433
+\c@savednamec=\count434
+\c@translator=\count435
+\c@savedtranslator=\count436
+\c@shortauthor=\count437
+\c@savedshortauthor=\count438
+\c@shorteditor=\count439
+\c@savedshorteditor=\count440
+\c@labelname=\count441
+\c@savedlabelname=\count442
+\c@institution=\count443
+\c@savedinstitution=\count444
+\c@lista=\count445
+\c@savedlista=\count446
+\c@listb=\count447
+\c@savedlistb=\count448
+\c@listc=\count449
+\c@savedlistc=\count450
+\c@listd=\count451
+\c@savedlistd=\count452
+\c@liste=\count453
+\c@savedliste=\count454
+\c@listf=\count455
+\c@savedlistf=\count456
+\c@location=\count457
+\c@savedlocation=\count458
+\c@organization=\count459
+\c@savedorganization=\count460
+\c@origlocation=\count461
+\c@savedoriglocation=\count462
+\c@origpublisher=\count463
+\c@savedorigpublisher=\count464
+\c@publisher=\count465
+\c@savedpublisher=\count466
+\c@language=\count467
+\c@savedlanguage=\count468
+\c@origlanguage=\count469
+\c@savedoriglanguage=\count470
+\c@pageref=\count471
+\c@savedpageref=\count472
+\shorthandwidth=\skip72
+\shortjournalwidth=\skip73
+\shortserieswidth=\skip74
+\shorttitlewidth=\skip75
+\shortauthorwidth=\skip76
+\shorteditorwidth=\skip77
+\locallabelnumberwidth=\skip78
+\locallabelalphawidth=\skip79
+\localshorthandwidth=\skip80
+\localshortjournalwidth=\skip81
+\localshortserieswidth=\skip82
+\localshorttitlewidth=\skip83
+\localshortauthorwidth=\skip84
+\localshorteditorwidth=\skip85
+Package biblatex Info: Trying to load compatibility code...
+Package biblatex Info: ... file 'blx-compat.def' found.
+
+(C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/latex/biblatex\blx-compat.def
+File: blx-compat.def 2026/09/24 v3.22a biblatex compatibility (PK/MW)
+)
+Package biblatex Info: Trying to load BibTeX backend compatibility...
+Package biblatex Info: ... file 'blx-bibtex.def' found.
+
+(C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/latex/biblatex\blx-bibtex.def
+File: blx-bibtex.def 2026/09/24 v3.22a biblatex compatibility (PK/MW)
+
+
+Package biblatex Warning: Using fall-back bibtex backend:
+(biblatex)                functionality may be reduced/unavailable.
+
+)
+Package biblatex Info: Trying to load generic definitions...
+Package biblatex Info: ... file 'biblatex.def' found.
+ (C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/latex/biblatex\biblatex.def
+File: biblatex.def 2026/09/24 v3.22a biblatex compatibility (PK/MW)
+\c@textcitecount=\count473
+\c@textcitetotal=\count474
+\c@textcitemaxnames=\count475
+\c@biburlbigbreakpenalty=\count476
+\c@biburlbreakpenalty=\count477
+\c@biburlnumpenalty=\count478
+\c@biburlucpenalty=\count479
+\c@biburllcpenalty=\count480
+\biburlbigskip=\muskip18
+\biburlnumskip=\muskip19
+\biburlucskip=\muskip20
+\biburllcskip=\muskip21
+\c@smartand=\count481
+)
+Package biblatex Info: Trying to load natbib compatibility...
+Package biblatex Info: ... file 'blx-natbib.def' found.
+
+(C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/latex/biblatex\blx-natbib.def
+File: blx-natbib.def 2026/09/24 v3.22a biblatex compatibility (PK/MW)
+Package biblatex Info: Delimiter 'nameyeardelim' in context '' already defined,
+ overwriting.
+)
+Package biblatex Info: Trying to load bibliography style 'numeric'...
+Package biblatex Info: ... file 'numeric.bbx' found.
+
+(C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/latex/biblatex/bbx\numeric.bbx
+File: numeric.bbx 2026/09/24 v3.22a biblatex bibliography style (PK/MW)
+Package biblatex Info: Trying to load bibliography style 'standard'...
+Package biblatex Info: ... file 'standard.bbx' found.
+
+(C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/latex/biblatex/bbx\standard.bbx
+File: standard.bbx 2026/09/24 v3.22a biblatex bibliography style (PK/MW)
+\c@bbx:relatedcount=\count482
+\c@bbx:relatedtotal=\count483
+))
+Package biblatex Info: Trying to load citation style 'numeric'...
+Package biblatex Info: ... file 'numeric.cbx' found.
+
+(C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/latex/biblatex/cbx\numeric.cbx
+File: numeric.cbx 2026/09/24 v3.22a biblatex citation style (PK/MW)
+Package biblatex Info: Redefining '\cite'.
+Package biblatex Info: Redefining '\parencite'.
+Package biblatex Info: Redefining '\footcite'.
+Package biblatex Info: Redefining '\footcitetext'.
+Package biblatex Info: Redefining '\smartcite'.
+Package biblatex Info: Redefining '\supercite'.
+Package biblatex Info: Redefining '\textcite'.
+Package biblatex Info: Redefining '\textcites'.
+Package biblatex Info: Redefining '\cites'.
+Package biblatex Info: Redefining '\parencites'.
+Package biblatex Info: Redefining '\smartcites'.
+)
+Package biblatex Info: Trying to load configuration file...
+Package biblatex Info: ... file 'biblatex.cfg' found.
+(C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/latex/biblatex\biblatex.cfg
+File: biblatex.cfg 
+)
+Package biblatex Info: Input encoding 'utf8' detected.
+Package biblatex Info: Document encoding is UTF8 ....
+Package biblatex Info: ... and expl3
+(biblatex)             2026-09-09 L3 programming layer (loader) 
+(biblatex)             is new enough (at least 2020/04/06),
+(biblatex)             setting 'casechanger=expl3'.
+
+(C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/latex/biblatex\blx-case-expl3.s
+ty
+Package: blx-case-expl3 2026/09/24 v3.22a expl3 case changing code for biblatex
+
+))
+(C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/latex/hyperref\hyperref.sty
+Package: hyperref 2026-06-17 v7.01r Hypertext links for LaTeX
+
+(C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/generic/kvdefinekeys\kvdefineke
+ys.sty
+Package: kvdefinekeys 2019-12-19 v1.6 Define keys (HO)
+)
+(C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/generic/pdfescape\pdfescape.sty
+Package: pdfescape 2019/12/09 v1.15 Implements pdfTeX's escape features (HO)
+) (C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/latex/hycolor\hycolor.sty
+Package: hycolor 2020-01-27 v1.10 Color options for hyperref/bookmark (HO)
+)
+(C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/latex/hyperref\nameref.sty
+Package: nameref 2026-01-29 v2.58 Cross-referencing by name of section
+
+(C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/latex/refcount\refcount.sty
+Package: refcount 2019/12/15 v3.6 Data extraction from label references (HO)
+)
+(C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/generic/gettitlestring\gettitle
+string.sty
+Package: gettitlestring 2019/12/15 v1.6 Cleanup title references (HO)
+)
+\c@section@level=\count484
+)
+(C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/generic/stringenc\stringenc.sty
+Package: stringenc 2019/11/29 v1.12 Convert strings between diff. encodings (HO
+)
+)
+\@linkdim=\dimen313
+\Hy@linkcounter=\count485
+\Hy@pagecounter=\count486
+ (C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/latex/hyperref\pd1enc.def
+File: pd1enc.def 2026-06-17 v7.01r Hyperref: PDFDocEncoding definition (HO)
+Now handling font encoding PD1 ...
+... no UTF-8 mapping file for font encoding PD1
+)
+(C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/generic/intcalc\intcalc.sty
+Package: intcalc 2019/12/15 v1.3 Expandable calculations with integers (HO)
+)
+\Hy@SavedSpaceFactor=\count487
+
+(C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/latex/hyperref\puenc.def
+File: puenc.def 2026-06-17 v7.01r Hyperref: PDF Unicode definition (HO)
+Now handling font encoding PU ...
+... no UTF-8 mapping file for font encoding PU
+)
+Package hyperref Info: Hyper figures OFF on input line 4199.
+Package hyperref Info: Link nesting OFF on input line 4204.
+Package hyperref Info: Hyper index ON on input line 4207.
+Package hyperref Info: Plain pages OFF on input line 4214.
+Package hyperref Info: Backreferencing OFF on input line 4219.
+Package hyperref Info: Implicit mode ON; LaTeX internals redefined.
+Package hyperref Info: Bookmarks ON on input line 4466.
+\c@Hy@tempcnt=\count488
+LaTeX Info: Redefining \url on input line 4805.
+\XeTeXLinkMargin=\dimen314
+
+(C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/generic/bitset\bitset.sty
+Package: bitset 2019/12/09 v1.3 Handle bit-vector datatype (HO)
+
+(C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/generic/bigintcalc\bigintcalc.s
+ty
+Package: bigintcalc 2019/12/15 v1.5 Expandable calculations on big integers (HO
+)
+))
+\Fld@menulength=\count489
+\Field@Width=\dimen315
+\Fld@charsize=\dimen316
+Package hyperref Info: Hyper figures OFF on input line 6091.
+Package hyperref Info: Link nesting OFF on input line 6096.
+Package hyperref Info: Hyper index ON on input line 6099.
+Package hyperref Info: backreferencing OFF on input line 6106.
+Package hyperref Info: Link coloring OFF on input line 6111.
+Package hyperref Info: Link coloring with OCG OFF on input line 6116.
+Package hyperref Info: PDF/A mode OFF on input line 6121.
+\Hy@abspage=\count490
+\c@Item=\count491
+\c@Hfootnote=\count492
+)
+Package hyperref Info: Driver (autodetected): hpdftex.
+
+(C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/latex/hyperref\hpdftex.def
+File: hpdftex.def 2026-06-17 v7.01r Hyperref driver for pdfTeX
+\Fld@listcount=\count493
+\c@bookmark@seq@number=\count494
+
+(C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/latex/rerunfilecheck\rerunfilec
+heck.sty
+Package: rerunfilecheck 2025-06-21 v1.11 Rerun checks for auxiliary files (HO)
+
+(C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/generic/uniquecounter\uniquecou
+nter.sty
+Package: uniquecounter 2019/12/15 v1.4 Provide unlimited unique counter (HO)
+)
+Package uniquecounter Info: New unique counter `rerunfilecheck' on input line 2
+84.
+)
+\Hy@SectionHShift=\skip86
+)
+Package hyperref Info: Option `bookmarksopen' set `true' on input line 108.
+Package hyperref Info: Option `hypertexnames' set `false' on input line 108.
+Package hyperref Info: Option `colorlinks' set `true' on input line 108.
+Package hyperref Info: Option `unicode' set `true' on input line 108.
+Package hyperref Info: Option `breaklinks' set `true' on input line 108.
+
+(C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/latex/tools\tabularx.sty
+Package: tabularx 2023/12/11 v2.12a `tabularx' package (DPC)
+\TX@col@width=\dimen317
+\TX@old@table=\dimen318
+\TX@old@col=\dimen319
+\TX@target=\dimen320
+\TX@delta=\dimen321
+\TX@cols=\count495
+\TX@ftn=\toks43
+)
+(C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/generic/pgf/frontendlayer/tikz/
+libraries\tikzlibrarypositioning.code.tex
+File: tikzlibrarypositioning.code.tex 2026-08-01 v3.1.12 (3.1.12)
+)
+(C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/generic/pgf/frontendlayer/tikz/
+libraries\tikzlibraryfit.code.tex
+File: tikzlibraryfit.code.tex 2026-08-01 v3.1.12 (3.1.12)
+)
+(C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/generic/pgf/frontendlayer/tikz/
+libraries\tikzlibrarycalc.code.tex
+File: tikzlibrarycalc.code.tex 2026-08-01 v3.1.12 (3.1.12)
+)
+(C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/generic/pgf/libraries\pgflibrar
+yarrows.meta.code.tex
+File: pgflibraryarrows.meta.code.tex 2026-08-01 v3.1.12 (3.1.12)
+\pgfarrowinset=\dimen322
+\pgfarrowlength=\dimen323
+\pgfarrowwidth=\dimen324
+\pgfarrowlinewidth=\dimen325
+) (main.aux (FrontBackMatter/Titlepage.aux)
+Package babel Info: 'mongolian' activates 'mongolian' shorthands.
+(babel)             Reported on input line 13.
+
+(FrontBackMatter/Plan-Review.aux) (FrontBackMatter/Declaration.aux)
+(FrontBackMatter/Abstract.aux) (FrontBackMatter/Acknowledgments.aux)
+(FrontBackMatter/Abbreviations.aux) (Chapters/Introduction.aux)
+(Chapters/Chapter1.aux) (Chapters/Chapter2.aux) (Chapters/Chapter3.aux)
+(Chapters/Summary.aux))
+\openout1 = `main.aux'.
+
+LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 154.
+LaTeX Font Info:    ... okay on input line 154.
+LaTeX Font Info:    Checking defaults for OMS/cmsy/m/n on input line 154.
+LaTeX Font Info:    ... okay on input line 154.
+LaTeX Font Info:    Checking defaults for OT1/cmr/m/n on input line 154.
+LaTeX Font Info:    ... okay on input line 154.
+LaTeX Font Info:    Checking defaults for T1/cmr/m/n on input line 154.
+LaTeX Font Info:    ... okay on input line 154.
+LaTeX Font Info:    Checking defaults for TS1/cmr/m/n on input line 154.
+LaTeX Font Info:    ... okay on input line 154.
+LaTeX Font Info:    Checking defaults for OMX/cmex/m/n on input line 154.
+LaTeX Font Info:    ... okay on input line 154.
+LaTeX Font Info:    Checking defaults for U/cmr/m/n on input line 154.
+LaTeX Font Info:    ... okay on input line 154.
+LaTeX Font Info:    Checking defaults for T2A/cmr/m/n on input line 154.
+LaTeX Font Info:    ... okay on input line 154.
+LaTeX Font Info:    Checking defaults for PD1/pdf/m/n on input line 154.
+LaTeX Font Info:    ... okay on input line 154.
+LaTeX Font Info:    Checking defaults for PU/pdf/m/n on input line 154.
+LaTeX Font Info:    ... okay on input line 154.
+Package translations Info: no dictionary file `translations-basic-dictionary-mo
+ngolian.trsl' found. on input line 154.
+
+(C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/latex/translations/dicts\transl
+ations-basic-dictionary-english.trsl
+File: translations-basic-dictionary-english.trsl (english translation file `tra
+nslations-basic-dictionary')
+)
+Package translations Info: loading dictionary `translations-basic-dictionary' f
+or `english'. on input line 154.
+
+(C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/context/base/mkii\supp-pdf.mkii
+[Loading MPS to PDF converter (version 2006.09.02).]
+\scratchcounter=\count496
+\scratchdimen=\dimen326
+\scratchbox=\box106
+\nofMPsegments=\count497
+\nofMParguments=\count498
+\everyMPshowfont=\toks44
+\MPscratchCnt=\count499
+\MPscratchDim=\dimen327
+\MPnumerator=\count500
+\makeMPintoPDFobject=\count501
+\everyMPtoPDFconversion=\toks45
+)
+(C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/latex/epstopdf-pkg\epstopdf-bas
+e.sty
+Package: epstopdf-base 2020-01-24 v2.11 Base part for package epstopdf
+Package epstopdf-base Info: Redefining graphics rule for `.eps' on input line 4
+85.
+
+(C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/latex/00miktex\epstopdf-sys.cfg
+File: epstopdf-sys.cfg 2021/03/18 v2.0 Configuration of epstopdf for MiKTeX
+))
+Package caption Info: Begin \AtBeginDocument code.
+Package caption Info: float package is loaded.
+Package caption Info: hyperref package is loaded.
+Package caption Info: listings package is loaded.
+Package caption Info: rotating package is loaded.
+Package caption Info: End \AtBeginDocument code.
+
+*geometry* driver: auto-detecting
+*geometry* detected driver: pdftex
+*geometry* verbose mode - [ preamble ] result:
+* driver: pdftex
+* paper: a4paper
+* layout: <same size as paper>
+* layoutoffset:(h,v)=(0.0pt,0.0pt)
+* modes: 
+* h-part:(L,W,R)=(85.35826pt, 469.47049pt, 42.67912pt)
+* v-part:(T,H,B)=(56.9055pt, 731.23584pt, 56.9055pt)
+* \paperwidth=597.50787pt
+* \paperheight=845.04684pt
+* \textwidth=455.24411pt
+* \textheight=662.24261pt
+* \oddsidemargin=13.08827pt
+* \evensidemargin=-15.36449pt
+* \topmargin=-15.36449pt
+* \headheight=20.66669pt
+* \headsep=19.8738pt
+* \topskip=12.0pt
+* \footskip=28.45274pt
+* \marginparwidth=47.0pt
+* \marginparsep=7.0pt
+* \columnsep=10.0pt
+* \skip\footins=10.8pt plus 4.0pt minus 2.0pt
+* \hoffset=0.0pt
+* \voffset=0.0pt
+* \mag=1000
+* \@twocolumnfalse
+* \@twosidefalse
+* \@mparswitchfalse
+* \@reversemarginfalse
+* (1in=72.27pt=25.4mm, 1cm=28.453pt)
+
+\c@lstlisting=\count502
+Package biblatex Info: Trying to load language 'mongolian' -> 'english'...
+Package biblatex Info: ... file 'english.lbx' found.
+(C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/latex/biblatex/lbx\english.lbx
+File: english.lbx 2026/09/24 v3.22a biblatex localization (PK/MW)
+)
+Package biblatex Info: Input encoding 'utf8' detected.
+Package biblatex Info: Automatic encoding selection.
+(biblatex)             Assuming data encoding 'utf8'.
+Package biblatex Info: Input encoding 'utf8' detected.
+Package biblatex Info: Data encoding 'utf8' specified.
+(biblatex)             No need to reencode data.
+\openout4 = `main-blx.bib'.
+
+Package biblatex Info: Trying to load bibliographic data...
+Package biblatex Info: ... file 'main.bbl' found.
+(main.bbl)
+Package biblatex Info: Reference section=0 on input line 154.
+Package biblatex Info: Reference segment=0 on input line 154.
+Package hyperref Info: Link coloring ON on input line 154.
+ (main.out) (main.out)
+\@outlinefile=\write5
+\openout5 = `main.out'.
+
+Package babel Info: Main language set to 'mongolian'.
+\openout2 = `FrontBackMatter/Titlepage.aux'.
+
+ (FrontBackMatter/Titlepage.tex
+<Figures/MUST_logo.png, id=172, 221.82875pt x 406.51875pt>
+File: Figures/MUST_logo.png Graphic file (type png)
+<use Figures/MUST_logo.png>
+Package pdftex.def Info: Figures/MUST_logo.png  used on input line 13.
+(pdftex.def)             Requested size: 44.36496pt x 81.3023pt.
+ [1
+
+
+
+
+{C:/Users/Hongor/AppData/Local/MiKTeX/2.9/fonts/map/pdftex/pdftex.map} <./Figur
+es/MUST_logo.png>] [1
+
+])
+\openout2 = `FrontBackMatter/Plan-Review.aux'.
+
+ (FrontBackMatter/Plan-Review.tex
+LaTeX Font Info:    External font `cmex10' loaded for size
+(Font)              <12> on input line 25.
+LaTeX Font Info:    External font `cmex10' loaded for size
+(Font)              <8> on input line 25.
+LaTeX Font Info:    External font `cmex10' loaded for size
+(Font)              <6> on input line 25.
+ [1
+
+
+
+
+] [2]
+Overfull \hbox (0.10979pt too wide) in paragraph at lines 95--96
+[]\T2A/cmr/m/n/12 Компьютерын ухааны тэнхимийн т°гс°х курсийн оюутан Б.Хонгорзу
+лын "Монгол
+ []
+
+
+Overfull \hbox (12.36497pt too wide) in paragraph at lines 98--99
+[]\T2A/cmr/m/n/12 Т°сл°°р дэвшіілсэн асуудал, іінтэй холбоотой онолын материал 
+уншиж судалсан
+ []
+
+
+Overfull \hbox (10.40411pt too wide) in paragraph at lines 119--120
+\T2A/cmr/m/n/12 зійн гэх мэт /Хуудас дугаарлагдаагій, зураг хіснэгтийн дугаар, 
+тайлбар байхгій,
+ []
+
+[1
+
+] [2])
+\openout2 = `FrontBackMatter/Declaration.aux'.
+
+ (FrontBackMatter/Declaration.tex
+--------------------
+ Р—РѕС…РёРѕРіС‡ СЌСЂС…РёР№РЅ С…Р°РјРіР°Р°Р»Р°Р»
+--------------------
+
+Overfull \hbox (15.76558pt too wide) in paragraph at lines 7--8
+\T2A/cmr/m/n/12 Миний бие Б.Хонгорзул, "Монгол Улсын ажил олгогч байгууллагууды
+н нэрээ нууцалсан
+ []
+
+[1
+
+
+
+
+])
+\openout2 = `FrontBackMatter/Abstract.aux'.
+
+ (FrontBackMatter/Abstract.tex
+Overfull \hbox (16.26965pt too wide) in paragraph at lines 22--23
+[]\T2A/cmr/m/n/12 Монгол Улсад ажил хайгчид ажил олгогч байгууллагын цалингийн 
+тівшин, гэрээний
+ []
+
+
+Overfull \hbox (44.66136pt too wide) in paragraph at lines 24--25
+[]\T2A/cmr/m/n/12 Энэхіі ажлын зорилго нь Монголын ажил олгогч байгууллагуудын 
+талаарх ажилтнуудын
+ []
+
+
+Overfull \hbox (11.05411pt too wide) in paragraph at lines 24--25
+\T2A/cmr/m/n/12 інэлгээг нэрээ нууцлан цуглуулж, тайлбарлах боломжтой, тогтворт
+ой оноогоор нэгтгэн
+ []
+
+
+Overfull \hbox (5.67009pt too wide) in paragraph at lines 24--25
+\T2A/cmr/m/n/12 цалингийн мэдээлэл, ярилцлагын туршлага, гэрээний н°хц°л болон 
+шііхийн шийдвэр,
+ []
+
+
+Overfull \hbox (20.72107pt too wide) in paragraph at lines 26--27
+[]\T2A/cmr/m/n/12 Ажлын онолын хэсэгт Glass-door, In-deed, Ku-nunu, Zan-gia.mn 
+системіідийг харьцуулж,
+ []
+
+
+Overfull \hbox (19.19556pt too wide) in paragraph at lines 26--27
+\T2A/cmr/m/n/12 компанийн оноог TOP-SIS аргаар тооцоолох б°г°°д сонгодог TOPSIS
+-ийн эрэмбэ солигдох
+ []
+
+
+Overfull \hbox (7.46579pt too wide) in paragraph at lines 26--27
+\T2A/cmr/m/n/12 шинэ компани нэмэгдэхэд бусад компанийн оноо °°рчл°гд°хгій болг
+ов. “нэлгээ бичсэн
+ []
+
+
+Overfull \hbox (5.16537pt too wide) in paragraph at lines 26--27
+\T2A/cmr/m/n/12 баримтыг шалгасны дараа устгах, інэлгээг біртгэлтэй HMAC тілхіі
+рээр шууд бусаар
+ []
+
+
+Overfull \hbox (20.83607pt too wide) in paragraph at lines 26--27
+\T2A/cmr/m/n/12 холбох зарчмаар бууруулна. М°н Иргэний хууль болон Хіний хувийн
+ мэдээлэл хамгаалах
+ []
+
+) [2
+
+
+
+
+]
+\openout2 = `FrontBackMatter/Acknowledgments.aux'.
+
+ (FrontBackMatter/Acknowledgments.tex
+--------------------
+ РўР°Р»Р°СЂС…Р°Р»
+--------------------
+
+Overfull \hbox (8.93175pt too wide) in paragraph at lines 8--9
+[] [][] \T2A/cmr/m/n/12 Энэхіі т°гс°лтийн ажлыг гійцэтгэх явцад інэтэй з°вл°г°°
+ °гч, чигліілсэн удирдагч
+ []
+
+
+Overfull \hbox (29.31653pt too wide) in paragraph at lines 10--11
+[] [][] \T2A/cmr/m/n/12 М°н их сургуульд суралцсан хугацаанд мэдлэг олгосон Ком
+пьютерын ухааны тэнхимийн
+ []
+
+
+Overfull \hbox (4.19756pt too wide) in paragraph at lines 10--11
+\T2A/cmr/m/n/12 нийт багш нар болон Мэдээлэл, холбооны технологийн сургуулийн б
+агш, ажилтнуудад
+ []
+
+
+Overfull \hbox (19.21707pt too wide) in paragraph at lines 10--11
+\T2A/cmr/m/n/12 талархал илэрхийлье. Суралцах хугацаанд минь іргэлж дэмжиж ирсэ
+н гэр білийнхэндээ
+ []
+
+) [3
+
+
+
+
+]
+\openout2 = `FrontBackMatter/Abbreviations.aux'.
+
+ (FrontBackMatter/Abbreviations.tex) [4
+
+
+
+
+] (main.toc [5
+
+
+
+])
+\tf@toc=\write6
+\openout6 = `main.toc'.
+
+ [6] (main.lof)
+\tf@lof=\write7
+\openout7 = `main.lof'.
+
+
+[7
+
+] (main.lot)
+\tf@lot=\write8
+\openout8 = `main.lot'.
+
+ [8
+
+]
+\openout2 = `Chapters/Introduction.aux'.
+
+ (Chapters/Introduction.tex
+Overfull \hbox (8.76326pt too wide) in paragraph at lines 10--11
+[] [][] \T2A/cmr/m/n/12 Ажил хайгч хін ажлын байрны саналыг хілээн авахаасаа °м
+н° тухайн байгууллагын
+ []
+
+
+Overfull \hbox (18.8869pt too wide) in paragraph at lines 10--11
+\T2A/cmr/m/n/12 цалингийн тівшин, цалингаа цагтаа олгодог эсэх, гэрээний н°хц°л
+, удирдлагын харилцаа
+ []
+
+
+Overfull \hbox (10.23703pt too wide) in paragraph at lines 10--11
+\T2A/cmr/m/n/12 цалингийн харьцуулалт, ярилцлагын туршлагыг агуулдаггій тул энэ
+ мэдээлэл танилын
+ []
+
+
+Overfull \hbox (45.30984pt too wide) in paragraph at lines 12--13
+[] [][] \T2A/cmr/m/n/12 Энэхіі т°гс°лтийн ажлаар Монголын ажил олгогч байгуулла
+гуудын талаарх ажилтнуудын
+ []
+
+
+Overfull \hbox (5.01868pt too wide) in paragraph at lines 12--13
+\T2A/cmr/m/n/12 нэрээ нууцалсан інэлгээ, цалингийн мэдээлэл, ярилцлагын туршлаг
+а, гэрээний н°хц°л
+ []
+
+
+Overfull \hbox (9.74643pt too wide) in paragraph at lines 12--13
+\T2A/cmr/m/n/12 болон нийтэд ил албан јсны мэдээллийг нэг дор т°вл°ріілэх веб с
+истемийн шинжилгээ,
+ []
+
+
+Overfull \hbox (0.93967pt too wide) in paragraph at lines 12--13
+\T2A/cmr/m/n/12 зохиомжийг боловсруулав. Компанийн нийт оноог олон шалгуурт ший
+двэр гаргалтын
+ []
+
+
+Overfull \hbox (3.55327pt too wide) in paragraph at lines 21--22
+[]\T2A/cmr/m/n/12 k-нэрээ нууцлалт болон хувийн мэдээллийг хадгалахгій байх зар
+чимд суурилсан
+ []
+
+
+Overfull \hbox (22.6315pt too wide) in paragraph at lines 28--29
+[] [][] \T2A/cmr/m/n/12 Мэргэжлийн хяналтын ер°нхий газар 2022 онд татан буугдс
+анаас хойш ажил олгогчийн
+ []
+
+
+Overfull \hbox (20.84563pt too wide) in paragraph at lines 28--29
+\T2A/cmr/m/n/12 нийтлэгддэггій [[][]4[][]]. Ажлын туршлага багатай залуучууд ур
+т хугацааны гэрээ, торгуулийн
+ []
+
+
+Overfull \hbox (20.19182pt too wide) in paragraph at lines 28--29
+\T2A/cmr/m/n/12 тулгардаг ч энэ талаар урьдчилан мэдэх эх сурвалж байхгій байна
+. Иймээс ажилтнуудын
+ []
+
+[1
+
+
+]
+Overfull \hbox (2.57526pt too wide) in paragraph at lines 31--32
+\T2A/cmr/m/n/12 б°г°°д монгол хэлийг дэмждэггій [[][]5[][]]. Zan-gia.mn зэрэг д
+отоодын сайтууд орон нутгийн
+ []
+
+
+Overfull \hbox (0.61745pt too wide) in paragraph at lines 31--32
+\T2A/cmr/m/n/12 компаниудыг хамардаг ч ажилтны інэлгээгій [[][]6[][]]. Олон шал
+гуурт шийдвэр гаргалтын
+ []
+
+
+Overfull \hbox (7.13588pt too wide) in paragraph at lines 31--32
+\T2A/cmr/m/n/12 нууцлалтын загвар [[][]10[][]] нь онолын хувьд сайн судлагдсан 
+ч ажил олгогчийн інэлгээний
+ []
+
+
+Overfull \hbox (13.50287pt too wide) in paragraph at lines 38--39
+[]\T2A/cmr/m/n/12 Шііхийн шийдвэр, мэдээллийн хэрэгслийн нийтлэлийг эх сурвалжи
+йн холбоостой
+ []
+
+
+Overfull \hbox (6.16104pt too wide) in paragraph at lines 39--40
+[]\T2A/cmr/m/n/12 Ч°л°°т текстийг хиймэл оюунаар ізэл бодол, бодит баримтын шин
+жтэй мэдэгдэл
+ []
+
+
+Overfull \hbox (7.46605pt too wide) in paragraph at lines 39--40
+\T2A/cmr/m/n/12 гэж ангилж, Иргэний хуульд нийцсэн маргаан шийдвэрлэх журмыг хэ
+рэгжіілнэ. 
+ []
+
+
+Overfull \hbox (17.25273pt too wide) in paragraph at lines 43--44
+\T2A/cmr/m/n/12 ажил олгогчдыг ажилтнуудынхаа санал хісэлтийг сонсож, ажлын орч
+ноо сайжруулахад
+ []
+
+
+Overfull \hbox (2.72438pt too wide) in paragraph at lines 43--44
+\T2A/cmr/m/n/12 б°г°°д тогтмол жишиг цэгтэй TOPSIS-ийн хэрэгжіілэлт нь бусад ін
+элгээний системд
+ []
+
+[2])
+Overfull \hbox (15.4484pt too wide) in paragraph at lines 46--184
+[] [][] \T2A/cmr/m/n/12 Энэхіі ажил нь Монгол Улсад ійл ажиллагаа явуулдаг ажил
+ олгогч байгууллагуудыг
+ []
+
+[3]
+\openout2 = `Chapters/Chapter1.aux'.
+
+ (Chapters/Chapter1.tex
+{\Mongolian \CYRB \cyry \cyrl \cyrerev \cyrg } 1.
+[4
+
+
+
+
+]
+Overfull \hbox (38.6272pt too wide) in paragraph at lines 9--10
+\T2A/cmr/m/n/12 талаарх ажилтнуудын інэлгээ, цалингийн харьцуулалт, ярилцлагын 
+туршлагыг агуулдаггій
+ []
+
+
+Overfull \hbox (3.86862pt too wide) in paragraph at lines 11--12
+[] [][] \T2A/cmr/m/n/12 Мэдээллийн энэ хомсдол нь ялангуяа ажлын туршлага багат
+ай залуучуудад с°рг°°р
+ []
+
+
+Overfull \hbox (7.30028pt too wide) in paragraph at lines 13--14
+\T2A/cmr/m/n/12 татан буугдаж, чиг іірэг нь холбогдох яамдад шилжсэн [[][]4[][]
+] б°г°°д торгууль ногдуулсан
+ []
+
+
+Overfull \hbox (25.41183pt too wide) in paragraph at lines 18--19
+\T2A/cmr/m/n/12 оноо болон цалин урамшуулал, ажил амьдралын тэнцвэр, удирдлага 
+зэрэг дэд шалгуураар
+ []
+
+
+Overfull \hbox (13.01302pt too wide) in paragraph at lines 18--19
+\T2A/cmr/m/n/12 тулд °°р°° інэлгээ эсвэл цалингийн мэдээлэл оруулах шаардлагата
+й байдаг. Компанийн
+ []
+
+
+Overfull \hbox (7.46056pt too wide) in paragraph at lines 18--19
+\T2A/cmr/m/n/12 Монголын компаниудын мэдээлэл бараг байхгій, монгол хэлний дэмж
+лэггій, шііхийн
+ []
+
+Package babel Info: 'mongolian' activates 'mongolian' shorthands.
+(babel)             Reported on input line 19.
+[4
+
+]
+Overfull \hbox (14.31837pt too wide) in paragraph at lines 24--25
+\T2A/cmr/m/n/12 ажил олгогчийн інэлгээний платформ юм [[][]2[][]]. Ажилтан комп
+анийг олон дэд шалгуураар
+ []
+
+
+Overfull \hbox (6.64633pt too wide) in paragraph at lines 24--25
+\T2A/cmr/m/n/12 інэлэхээс гадна ажилд орох хісэлт гаргагчид ярилцлагын туршлага
+а тусад нь інэлдэг.
+ []
+
+
+Overfull \hbox (13.82785pt too wide) in paragraph at lines 27--28
+\T2A/cmr/m/n/12 нийтэлдэг ч компани тус бірийн ажилтны інэлгээ, цалингийн харьц
+уулалт, ярилцлагын
+ []
+
+[5]
+Underfull \hbox (badness 10000) in paragraph at lines 40--40
+[]|\T2A/cmr/m/n/12 Монголын компаниудын
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 42--42
+[]|\T2A/cmr/m/n/12 Шііхийн шийдвэр, мэдээний
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 43--43
+[]|\T2A/cmr/m/n/12 Ажил эрхлэлтийг
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 43--43
+\T2A/cmr/m/n/12 баталгаажуулж, нотлох
+ []
+
+
+Underfull \hbox (badness 6032) in paragraph at lines 44--44
+[]|\T2A/cmr/m/n/12 Тогтмол жишиг цэгтэй олон
+ []
+
+
+Overfull \hbox (18.78755pt too wide) in alignment at lines 32--45
+ [] [] [] [] [] [] 
+ []
+
+
+Overfull \hbox (23.28651pt too wide) in paragraph at lines 47--48
+[] [][] \T2A/cmr/m/n/12 Харьцуулалтаас ізэхэд гадаадын платформууд інэлгээ, цал
+ин, ярилцлагын мэдээллийг
+ []
+
+
+Overfull \hbox (24.10516pt too wide) in paragraph at lines 50--51
+\T2A/cmr/m/n/12 олгох эсэх, албан тушаал ахих боломж зэрэг °°р °°р шалгууруудыг
+ нэгтгэх шаардлагатай.
+ []
+
+
+Overfull \hbox (1.2582pt too wide) in paragraph at lines 50--51
+\T2A/cmr/m/n/12 Шалгуур бірийн ач холбогдол ялгаатай тул энгийн дундаж ашиглах 
+нь тохиромжгій.
+ []
+
+
+Overfull \hbox (21.65811pt too wide) in paragraph at lines 52--53
+[] [][] \T2A/cmr/m/n/12 Системд ашиглах шалгуурыг Хіснэгт [][]1.2[][]-д харуула
+в. Эдгээр нь Білэг [][]2[][]-т тодорхойлсон
+ []
+
+
+Overfull \hbox (9.74057pt too wide) in paragraph at lines 52--53
+\T2A/cmr/m/n/12 інэлгээний асуулт (UC-06), гэрээний н°хц°лийн мэдээлэл (UC-10),
+ албан јсны мэдээлэл
+ []
+
+[6]
+Underfull \hbox (badness 5302) in paragraph at lines 64--64
+[]|\T2A/cmr/m/n/12 Гэрээний н°хц°лийн мэдээлэл
+ []
+
+
+Underfull \hbox (badness 2189) in paragraph at lines 64--64
+\T2A/cmr/m/n/12 (гэрээний хугацаа, торгуулийн
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 64--64
+\T2A/cmr/m/n/12 заалт, ажлын байрны
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 65--65
+[]|\T2A/cmr/m/n/12 Х°д°лм°рийн хууль
+ []
+
+
+Underfull \hbox (badness 5533) in paragraph at lines 65--65
+[]|\T2A/cmr/m/n/12 Сіілийн 5 жилийн шііхийн
+ []
+
+[7]
+Overfull \hbox (18.0582pt too wide) in paragraph at lines 83--84
+[] [][] \T2A/cmr/m/n/12 AHP-г сонгосон шалтгаан нь шалгуурын жинг дур зоргоор б
+ус, тайлбарлах боломжтой
+ []
+
+
+Overfull \hbox (27.20872pt too wide) in paragraph at lines 83--84
+\T2A/cmr/m/n/12 хос харьцуулалтаас гаргадаг, нийцлийг тоон хэмжіірээр шалгадаг 
+явдал юм. Жингіідийг
+ []
+
+
+Overfull \hbox (1.24869pt too wide) in paragraph at lines 86--88
+[] [][] \T2A/cmr/m/n/12 TOP-SIS (Tech-nique for Or-der of Pref-er-ence by Sim-i
+-lar-i-ty to Ide-al So-lu-tion) нь хувилбар
+ []
+
+
+Overfull \hbox (18.88435pt too wide) in paragraph at lines 86--88
+\T2A/cmr/m/n/12 бірийг хамгийн сайн (идеал) шийдэлд хэр ойр, хамгийн муу шийдлэ
+эс хэр хол байгаагаар
+ []
+
+
+Overfull \hbox (7.4657pt too wide) in paragraph at lines 102--103
+\T2A/cmr/m/n/12 утгаас хамаардаг. Иймээс шинэ компани нэмэгдэх эсвэл хасагдахад
+ бусад компаниудын
+ []
+
+
+Overfull \hbox (16.93083pt too wide) in paragraph at lines 104--105
+\T2A/cmr/m/n/12 інэлгээний хуваарийн хязгаараас тогтмолоор авна. Біх шалгуурыг 
+1--5 ашгийн хуваарьт
+ []
+
+[8]
+Overfull \hbox (9.7464pt too wide) in paragraph at lines 111--113
+\T2A/cmr/m/n/12 нь з°вх°н тухайн компанийн °°рийн інэлгээ болон жингээс хамаара
+х тул шинэ компани
+ []
+
+
+Overfull \hbox (13.27725pt too wide) in paragraph at lines 119--120
+[]\T2A/cmr/bx/n/12 Ер°нхийл°лт: \T2A/cmr/m/n/12 утгыг иліі °рг°н ангилалд шилжі
+ілэх. Жишээ нь ``ахлах нягтлан
+ []
+
+
+Overfull \hbox (4.52673pt too wide) in paragraph at lines 124--125
+\T2A/cmr/m/n/12 нийгмийн даатгалын лавлагааг шалгасны дараа устгаж, з°вх°н ``ба
+талгаажсан'' тэмдэг
+ []
+
+
+Overfull \hbox (11.05101pt too wide) in paragraph at lines 124--125
+\T2A/cmr/m/n/12 болон ажилласан жилийн мужийг хадгална (UC-05). “нэлгээг хэрэгл
+эгчийн біртгэлтэй
+ []
+
+[9]
+Overfull \hbox (26.05753pt too wide) in paragraph at lines 127--128
+[] [][] \T2A/cmr/m/n/12 Нэрээ нууцалсан інэлгээний платформ нь гітгэлэг болон х
+увийн мэдээлэлтэй холбоотой
+ []
+
+
+Overfull \hbox (1.59541pt too wide) in paragraph at lines 131--132
+\T2A/cmr/m/n/12 уу'' гэсэн асуултын хариулт нь тухайн ажилтны туршлага б°г°°д х
+удал мэдээлэл
+ []
+
+
+Overfull \hbox (9.74898pt too wide) in paragraph at lines 132--133
+[]\T2A/cmr/m/n/12 Ч°л°°т текстэд ізэл бодлыг (``удирдлага ажилтнуудаа інэлдэггі
+й гэж санагдсан'')
+ []
+
+
+Overfull \hbox (5.84229pt too wide) in paragraph at lines 133--134
+\T2A/cmr/m/n/12 тухайн °гіілбэрийг хасаж, тоон інэлгээг хэвээр ілдээнэ. “зэл бо
+длыг компанийн
+ []
+
+
+Overfull \hbox (15.62674pt too wide) in paragraph at lines 134--135
+\T2A/cmr/m/n/12 нийтлэл зэрэг нийтэд ил эх сурвалжаас авсан мэдээллийг холбоосы
+н хамт харуулна
+ []
+
+
+Overfull \hbox (23.4539pt too wide) in paragraph at lines 137--138
+\T2A/cmr/m/n/12 тодорхой зорилгоор, шаардлагатай хэмжээнд цуглуулж, зорилго бие
+лсний дараа устгахыг
+ []
+
+[10]
+Overfull \hbox (12.03297pt too wide) in paragraph at lines 140--141
+[] [][] \T2A/cmr/m/n/12 Системийг нэг хэлээр, нэг т°с°лд х°гжіілэх, хайлтын сис
+темд сайн индексжіілэгдэх,
+ []
+
+
+Overfull \hbox (6.81654pt too wide) in paragraph at lines 143--144
+\T2A/cmr/m/n/12 боломжоор хэрэглэгчийн интерфейс болон серверийн логикийг нэг т
+°с°лд хамтад
+ []
+
+
+Overfull \hbox (39.45096pt too wide) in paragraph at lines 143--144
+\T2A/cmr/m/n/12 нь х°гжіілэх боломж олгодог [[][]16[][]]. Компанийн профайл хуу
+дсыг серверт рендерлэснээр
+ []
+
+
+Overfull \hbox (19.21875pt too wide) in paragraph at lines 144--145
+\T2A/cmr/m/n/12 end, °г°гдлийн загварыг нэг хэлээр бичиж, т°рлийн алдааг х°рвіі
+лэх іед илріілнэ. 
+ []
+
+
+Overfull \hbox (34.22635pt too wide) in paragraph at lines 146--147
+\T2A/cmr/m/n/12 функціідийг дэмждэг тул цалингийн статистик болон k-нэрээ нууцл
+алтын шалгалтыг
+ []
+
+)
+Overfull \hbox (25.73677pt too wide) in paragraph at lines 152--190
+\T2A/cmr/m/n/12 gia.mn системіідтэй харьцуулж, санал болгож буй системийн шинэл
+эг талыг тодорхойлов.
+ []
+
+
+Overfull \hbox (9.42354pt too wide) in paragraph at lines 152--190
+\T2A/cmr/m/n/12 оноог тогтвортой болгохыг індэслэв. Хэрэглэгчийн нэрээ нууцлалт
+ыг k-нэрээ нууцлалт
+ []
+
+[11] [12]
+\openout2 = `Chapters/Chapter2.aux'.
+
+ (Chapters/Chapter2.tex
+{\Mongolian \CYRB \cyry \cyrl \cyrerev \cyrg } 2.
+[13
+
+
+
+
+]
+Overfull \hbox (11.05428pt too wide) in paragraph at lines 7--8
+\T2A/cmr/m/n/12 тівшин, ярилцлагын явцын талаарх мэдээллийг ихэвчлэн танилын хі
+рээ, олон нийтийн
+ []
+
+
+Overfull \hbox (19.86314pt too wide) in paragraph at lines 7--8
+\T2A/cmr/m/n/12 egui.mn зэрэг сайтууд компанийн талаарх ажилтнуудын інэлгээ, ца
+лингийн харьцуулалт,
+ []
+
+
+Overfull \hbox (15.29715pt too wide) in paragraph at lines 9--10
+\T2A/cmr/m/n/12 гэрээний н°хц°лийн талаарх мэдээллээ оруулна. Ажил хайгч эдгээр
+ мэдээллийг компани
+ []
+
+
+Overfull \hbox (19.53812pt too wide) in paragraph at lines 11--12
+\T2A/cmr/m/n/12 бітэцлэгдсэн асуулт (1--5 оноо, тийм/ігій хариулт) хэлбэрээр цу
+глуулж, ч°л°°т текстийн
+ []
+
+
+Overfull \hbox (12.35681pt too wide) in paragraph at lines 11--12
+\T2A/cmr/m/n/12 іірэгтэй гэж заасан тул бодит баримтын шинжтэй мэдэгдлийг хиймэ
+л оюуны загвараар
+ []
+
+
+Overfull \hbox (7.14203pt too wide) in paragraph at lines 11--12
+\T2A/cmr/m/n/12 илріілж, эх сурвалжийн холбоосгій бол нийтлэхгій. Хојрдугаарт, 
+хэрэглэгч ажиллаж
+ []
+
+
+Overfull \hbox (20.57568pt too wide) in paragraph at lines 13--14
+[] [][] \T2A/cmr/m/n/12 “інээс гадна систем нь шііхийн шийдвэрийн цахим сан (sh
+uukh.mn) болон мэдээллийн
+ []
+
+[13
+
+]
+Underfull \hbox (badness 10000) in paragraph at lines 22--22
+[]|\T2A/cmr/m/n/12 Біртгэлгій хэрэглэгч. Компани хайх, компанийн
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 23--23
+[]|\T2A/cmr/m/n/12 Біртгэлтэй
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 24--24
+[]|\T2A/cmr/m/n/12 Баталгаажсан
+ []
+
+
+Underfull \hbox (badness 5504) in paragraph at lines 24--24
+[]|\T2A/cmr/m/n/12 Тухайн компанид ажиллаж байгаа эсвэл ажиллаж
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 25--25
+[]|\T2A/cmr/m/n/12 Компанийн
+ []
+
+
+Underfull \hbox (badness 1603) in paragraph at lines 25--25
+[]|\T2A/cmr/m/n/12 Компанийн албан јсны и-мэйл хаягаар баталгаажсан
+ []
+
+
+Underfull \hbox (badness 1331) in paragraph at lines 25--25
+\T2A/cmr/m/n/12 бодит баримтын шинжтэй мэдэгдлийг маргах эрхтэй.
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 27--27
+[]|\T2A/cmr/m/n/12 Компанийн біртгэл, хэрэглэгчийн эрх, інэлгээний
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 28--28
+[]|\T2A/cmr/m/n/12 Хиймэл оюуны
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 29--29
+[]|\T2A/cmr/m/n/12 Тогтоосон хугацаанд автоматаар ажиллах процесс.
+ []
+
+
+Overfull \hbox (8.12569pt too wide) in paragraph at lines 35--36
+[]\T2A/cmr/m/n/12 Систем компанийг нэр, салбар, байршил, оноогоор хайж шііх бол
+омжийг олгоно. 
+ []
+
+[14]
+Overfull \hbox (4.8544pt too wide) in paragraph at lines 44--45
+[]\T2A/cmr/m/n/12 Хэрэглэгч нийгмийн даатгалын лавлагаа эсвэл ажлын и-мэйлээр а
+жил эрхлэлтээ
+ []
+
+
+Overfull \hbox (2.73549pt too wide) in paragraph at lines 45--46
+[]\T2A/cmr/m/n/12 Баталгаажсан ажилтан компанийг бітэцлэгдсэн асуултаар інэлнэ 
+(цалин цагтаа
+ []
+
+
+Overfull \hbox (2.73816pt too wide) in paragraph at lines 47--48
+[]\T2A/cmr/m/n/12 Баталгаажсан ажилтан албан тушаалын ангилал, туршлага, цалинг
+ийн хэмжээг
+ []
+
+
+Overfull \hbox (5.18742pt too wide) in paragraph at lines 48--49
+\T2A/cmr/m/n/12 гадуурх ііргийн талаар мэдээлнэ (гэрээний хугацаа, туршилтын ху
+гацаа, ажлын
+ []
+
+
+Overfull \hbox (44.99466pt too wide) in paragraph at lines 52--53
+[]\T2A/cmr/m/n/12 Т°л°°л°гч компанийн и-мэйлээр компанийн біртгэлийг °°рийн бол
+гож баталгаажуулна. 
+ []
+
+
+Overfull \hbox (3.22844pt too wide) in paragraph at lines 54--55
+[]\T2A/cmr/m/n/12 Т°л°°л°гч бодит баримтын шинжтэй мэдэгдлийг маргаж, маргааны 
+шалтгааныг
+ []
+
+
+Overfull \hbox (10.73172pt too wide) in paragraph at lines 60--61
+[]\T2A/cmr/m/n/12 Модератор маргааныг шийдвэрлэнэ. Нотлох баримтгій бодит барим
+тын шинжтэй
+ []
+
+
+Overfull \hbox (20.85245pt too wide) in paragraph at lines 60--61
+\T2A/cmr/m/n/12 °гіілбэрийг хасаж, тоон інэлгээг хэвээр ілдээнэ. “зэл бодлыг ко
+мпанийн хісэлтээр
+ []
+
+
+Overfull \hbox (4.59756pt too wide) in paragraph at lines 61--62
+[]\T2A/cmr/m/n/12 Систем shuukh.mn болон мэдээллийн сайтуудаас компанитай холбо
+отой шііхийн
+ []
+
+[15]
+Overfull \hbox (20.99658pt too wide) in paragraph at lines 72--73
+[]\T2A/cmr/m/n/12 Біх холболт HTTPS-ээр явагдана. Хэрэглэгчийн эрхийг RBAC загв
+араар серверийн
+ []
+
+
+Overfull \hbox (5.83337pt too wide) in paragraph at lines 76--77
+[]\T2A/cmr/m/n/12 Компанийн профайл хуудас 95% тохиолдолд 2 секундээс бага хуга
+цаанд ачаална. 
+ []
+
+
+Overfull \hbox (19.86478pt too wide) in paragraph at lines 78--79
+[]\T2A/cmr/m/n/12 Хиймэл оюуны ійлчилгээ ажиллахгій іед ч°л°°т текстийг модерат
+орын дараалалд
+ []
+
+
+Overfull \hbox (19.05309pt too wide) in paragraph at lines 88--89
+\T2A/cmr/m/n/12 юзкейсээс бірдэнэ. Біртгэлтэй хэрэглэгч нь зочны, баталгаажсан 
+ажилтан нь біртгэлтэй
+ []
+
+(Figures/chapter2/usecase-tikz.tex) [16]
+Underfull \hbox (badness 10000) in paragraph at lines 97--97
+[]\T2A/cmr/m/sc/10.95 Хіснэгт 2.2: |\T2A/cmr/m/n/10.95 Ажил эрхлэлтээ баталгааж
+уулах юзкейсийн
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 103--103
+[]|\T2A/cmr/m/n/12 Хэрэглэгч тухайн компанид ажиллаж байсныг
+ []
+
+
+Underfull \hbox (badness 1616) in paragraph at lines 110--111
+[]\T2A/cmr/m/n/12 Хэрэглэгч компанийн профайлаас ``Ажилтан гэдгээ
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 115--116
+[]\T2A/cmr/m/n/12 Систем и-мэйлийн домэйныг компанийн
+ []
+
+
+Underfull \hbox (badness 7540) in paragraph at lines 115--116
+\T2A/cmr/m/n/12 біртгэлтэй домэйнтой тулгаж, нэг удаагийн
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 121--122
+\T2A/cmr/m/n/12 дугаар болон ажилласан хугацааг уншиж,
+ []
+
+
+Underfull \hbox (badness 3343) in paragraph at lines 123--124
+[]\T2A/cmr/m/n/12 Систем ажилласан хугацааг жилийн муж болгон
+ []
+
+
+Underfull \hbox (badness 5231) in paragraph at lines 124--125
+[]\T2A/cmr/m/n/12 Систем и-мэйл хаяг болон байршуулсан файлыг
+ []
+
+
+Underfull \hbox (badness 1365) in paragraph at lines 128--129
+[]\T2A/cmr/m/n/12 Хэрэглэгч тухайн компанийг інэлэх эрхтэй болсон
+ []
+
+
+Underfull \hbox (badness 1248) in paragraph at lines 131--131
+\T2A/cmr/m/n/12 биш байна'' гэж мэдэгдэнэ. 4.2а. Лавлагаанаас компани
+ []
+
+
+Overfull \hbox (8.75609pt too wide) in alignment at lines 96--132
+ [] [] 
+ []
+
+[17]
+Underfull \hbox (badness 2781) in paragraph at lines 142--142
+[]|\T2A/cmr/m/n/12 Ажилтан компанийг бітэцлэгдсэн асуултуудаар інэлнэ.
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 142--142
+\T2A/cmr/m/n/12 Эдгээр інэлгээ нь компанийн нийт оноог тооцоход
+ []
+
+
+Underfull \hbox (badness 1072) in paragraph at lines 150--151
+\T2A/cmr/m/n/12 х°лс олгодог уу'', ``найздаа санал болгох уу'' гэсэн
+ []
+
+
+Underfull \hbox (badness 3942) in paragraph at lines 151--152
+[]\T2A/cmr/m/n/12 Хэрэглэгч асуултуудад хариулж, албан тушаалын
+ []
+
+
+Underfull \hbox (badness 6526) in paragraph at lines 154--155
+[]\T2A/cmr/m/n/12 Систем утгуудыг шалгаж, інэлгээг хэрэглэгчийн
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 154--155
+\T2A/cmr/m/n/12 біртгэлтэй шууд бус, нууц тілхіірээр холбож
+ []
+
+
+Underfull \hbox (badness 2762) in paragraph at lines 155--156
+[]\T2A/cmr/m/n/12 Систем компанийн оноог дахин тооцоолох ажлыг
+ []
+
+
+Underfull \hbox (badness 1975) in paragraph at lines 162--162
+[]|\T2A/cmr/m/n/12 5а. Заавал б°гл°х асуулт хоосон бол тухайн талбарыг
+ []
+
+
+Overfull \hbox (8.75609pt too wide) in alignment at lines 135--163
+ [] [] 
+ []
+
+[18]
+Underfull \hbox (badness 10000) in paragraph at lines 183--184
+[]\T2A/cmr/m/n/12 Систем сэтгэгдлийг ``нийтлэгдсэн'' т°л°втэй
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 187--188
+[]\T2A/cmr/m/n/12 Систем тухайн °гіілбэрийг тодруулж, ``Энэ
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 187--188
+\T2A/cmr/m/n/12 мэдэгдлийг нотлох эх сурвалжийн холбоос
+ []
+
+
+Underfull \hbox (badness 1137) in paragraph at lines 187--188
+\T2A/cmr/m/n/12 (шііхийн шийдвэр, мэдээ) оруулах эсвэл ізэл
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 189--190
+[]\T2A/cmr/m/n/12 Холбоос нэмсэн бол систем сэтгэгдлийг
+ []
+
+
+Underfull \hbox (badness 2253) in paragraph at lines 195--195
+\T2A/cmr/m/n/12 хариу °г°хгій бол сэтгэгдлийг модераторын дараалалд
+ []
+
+
+Overfull \hbox (8.75609pt too wide) in alignment at lines 166--196
+ [] [] 
+ []
+
+[19]
+Underfull \hbox (badness 10000) in paragraph at lines 213--214
+[]\T2A/cmr/m/n/12 Систем албан тушаалын ангиллын жагсаалт,
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 215--216
+[]\T2A/cmr/m/n/12 Систем цалингийн хэмжээ боломжит мужид
+ []
+
+
+Overfull \hbox (8.75609pt too wide) in alignment at lines 199--223
+ [] [] 
+ []
+
+[20]
+Underfull \hbox (badness 10000) in paragraph at lines 227--227
+[]\T2A/cmr/m/sc/10.95 Хіснэгт 2.6: |\T2A/cmr/m/n/10.95 Ярилцлагын туршлага хува
+алцах юзкейсийн
+ []
+
+
+Underfull \hbox (badness 2409) in paragraph at lines 233--233
+[]|\T2A/cmr/m/n/12 Компанид ярилцлага °гс°н хэрэглэгч ярилцлагын шат,
+ []
+
+
+Underfull \hbox (badness 1460) in paragraph at lines 248--248
+[]|\T2A/cmr/m/n/12 4а. Ярилцлага авсан хіний нэр зэрэг хувийн мэдээлэл
+ []
+
+
+Overfull \hbox (8.75609pt too wide) in alignment at lines 226--249
+ [] [] 
+ []
+
+[21]
+Underfull \hbox (badness 4013) in paragraph at lines 253--253
+[]\T2A/cmr/m/sc/10.95 Хіснэгт 2.7: |\T2A/cmr/m/n/10.95 Гэрээний н°хц°лийн талаа
+р мэдээлэх юзкейсийн
+ []
+
+
+Underfull \hbox (badness 1199) in paragraph at lines 259--259
+[]|\T2A/cmr/m/n/12 Ажилтан гэрээний хугацаа, туршилтын хугацаа, ажлын
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 259--259
+\T2A/cmr/m/n/12 байрны тодорхойлолтод заагаагій ііргийн талаар
+ []
+
+
+Underfull \hbox (badness 2318) in paragraph at lines 259--259
+\T2A/cmr/m/n/12 бітэцлэгдсэн хэлбэрээр мэдээлнэ. Энэ нь дадлагажигч,
+ []
+
+
+Underfull \hbox (badness 5878) in paragraph at lines 259--259
+\T2A/cmr/m/n/12 шинэ ажилтныг шударга бус гэрээнээс сэрэмжліілэх
+ []
+
+
+Underfull \hbox (badness 1796) in paragraph at lines 266--267
+[]\T2A/cmr/m/n/12 Систем асуултууд харуулна: ажлын байрны т°р°л
+ []
+
+
+Underfull \hbox (badness 6316) in paragraph at lines 266--267
+\T2A/cmr/m/n/12 (дадлага, туршилтын, індсэн), гэрээний хугацаа,
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 266--267
+\T2A/cmr/m/n/12 туршилтын хугацаа, ажлаас гарахад торгууль
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 266--267
+\T2A/cmr/m/n/12 ногдуулах заалт байсан эсэх, ажлын байрны
+ []
+
+
+Underfull \hbox (badness 6741) in paragraph at lines 266--267
+\T2A/cmr/m/n/12 тодорхойлолтод заагаагій іірэг гійцэтгэдэг эсэх
+ []
+
+
+Underfull \hbox (badness 3657) in paragraph at lines 268--269
+[]\T2A/cmr/m/n/12 Систем хариултыг хадгалж, компанийн профайлд
+ []
+
+
+Overfull \hbox (8.75609pt too wide) in alignment at lines 252--275
+ [] [] 
+ []
+
+
+Underfull \hbox (badness 3557) in paragraph at lines 291--292
+[]\T2A/cmr/m/n/12 Хэрэглэгч компанийн профайл эсвэл хайлтын ір
+ []
+
+
+Underfull \hbox (badness 4242) in paragraph at lines 291--292
+\T2A/cmr/m/n/12 дінгээс ``Харьцуулах'' товчийг дарж компаниудыг
+ []
+
+
+Overfull \hbox (8.75609pt too wide) in alignment at lines 278--300
+ [] [] 
+ []
+
+[22]
+Underfull \hbox (badness 4024) in paragraph at lines 312--313
+[]\T2A/cmr/m/n/12 Т°л°°л°гч компанийн біртгэлийг баталгаажуулсан
+ []
+
+
+Underfull \hbox (badness 3386) in paragraph at lines 316--317
+[]\T2A/cmr/m/n/12 Т°л°°л°гч сэтгэгдлээс маргах °гіілбэрийг сонгож
+ []
+
+
+Underfull \hbox (badness 2671) in paragraph at lines 319--320
+[]\T2A/cmr/m/n/12 Систем сэтгэгдлийн зохиогчид 14 хоногийн дотор
+ []
+
+
+Overfull \hbox (8.75609pt too wide) in alignment at lines 303--326
+ [] [] 
+ []
+
+[23]
+Underfull \hbox (badness 2762) in paragraph at lines 336--336
+[]|\T2A/cmr/m/n/12 Модератор маргаан болон зохиогчийн оруулсан нотлох
+ []
+
+
+Underfull \hbox (badness 1668) in paragraph at lines 344--345
+[]\T2A/cmr/m/n/12 Систем маргаж буй °гіілбэр, компанийн тайлбар,
+ []
+
+
+Underfull \hbox (badness 7740) in paragraph at lines 347--348
+[]\T2A/cmr/m/n/12 Модератор ``Хэвээр ілдээх'' сонгоно. Систем
+ []
+
+
+Underfull \hbox (badness 1038) in paragraph at lines 351--352
+\T2A/cmr/m/n/12 з°вх°н тухайн °гіілбэрийг хасаж, бусад текст
+ []
+
+
+Overfull \hbox (8.75609pt too wide) in alignment at lines 329--359
+ [] [] 
+ []
+
+
+Underfull \hbox (badness 2495) in paragraph at lines 376--377
+[]\T2A/cmr/m/n/12 Хуваарьт ажил шинэ інэлгээ орсон компаниудын
+ []
+
+
+Underfull \hbox (badness 2096) in paragraph at lines 378--379
+[]\T2A/cmr/m/n/12 Утгыг жишиг цэгіідээр нормчилно: $\OML/cmm/m/it/12 r[] \OT1/c
+mr/m/n/12 = (\OML/cmm/m/it/12 x[] \OMS/cmsy/m/n/12 ^^@
+ []
+
+
+Underfull \hbox (badness 6001) in paragraph at lines 387--387
+\T2A/cmr/m/n/12 ``Мэдээлэл хангалтгій'' т°л°втэй хадгална. 1а. Админ
+ []
+
+
+Overfull \hbox (8.75609pt too wide) in alignment at lines 362--388
+ [] [] 
+ []
+
+[24]) [25]
+\openout2 = `Chapters/Chapter3.aux'.
+
+ (Chapters/Chapter3.tex
+{\Mongolian \CYRB \cyry \cyrl \cyrerev \cyrg } 3.
+[26
+
+
+
+
+] (Figures/chapter3/arch-tikz.tex
+Overfull \hbox (10.71768pt too wide) in paragraph at lines 83--83
+ []\T2A/cmr/m/n/10.95 (AHP+TOPSIS) 
+ []
+
+LaTeX Font Info:    External font `cmex10' loaded for size
+(Font)              <10.95> on input line 83.
+
+Overfull \hbox (0.67142pt too wide) in paragraph at lines 83--83
+ [][]\T2A/cmr/m/n/10.95 DisputeService 
+ []
+
+)
+Underfull \hbox (badness 10000) in paragraph at lines 17--17
+[]|\T2A/cmr/m/n/12 Компонентод суурилсан
+ []
+
+
+Underfull \hbox (badness 3291) in paragraph at lines 17--17
+\T2A/cmr/m/n/12 интерфейс, дэлгэцийн хэмжээнд
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 17--17
+\T2A/cmr/m/n/12 тохирох загварыг хурдан
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 18--18
+[]|\T2A/cmr/m/n/12 Серверийн талд рендерлэж
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 18--18
+\T2A/cmr/m/n/12 хайлтын системд сайн
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 18--18
+\T2A/cmr/m/n/12 индексжіілэгдэнэ. Нэг хэлээр
+ []
+
+
+Underfull \hbox (badness 3601) in paragraph at lines 18--18
+\T2A/cmr/m/n/12 біх давхаргыг бичиж, т°рлийн
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 19--19
+[]|\T2A/cmr/m/n/12 Нэг схемээр клиент болон
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 19--19
+\T2A/cmr/m/n/12 Type-Script т°рлийг автоматаар
+ []
+
+
+Underfull \hbox (badness 3601) in paragraph at lines 20--20
+\T2A/cmr/m/n/12 болон и-мэйлээр нэвтрэх аргыг
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 21--21
+[]|\T2A/cmr/m/n/12 Т°р°лжс°н асуулга, схемийн
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 22--22
+[]|\T2A/cmr/m/n/12 Харилцаат °г°гд°л, нэгтгэх
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 22--22
+\T2A/cmr/m/n/12 асуулга (медиан, хувь) болон
+ []
+
+
+Overfull \hbox (3.45673pt too wide) in alignment at lines 13--23
+ [] [] [] 
+ []
+
+[26
+
+]
+Overfull \hbox (0.93797pt too wide) in paragraph at lines 28--29
+[] [][] \T2A/cmr/m/n/12 Хэрэглэгчийн х°т°ч дээр ажиллах хэсэг юм. Компани хайх,
+ профайл харах, інэлгээ
+ []
+
+
+Overfull \hbox (15.45946pt too wide) in paragraph at lines 28--29
+\T2A/cmr/m/n/12 болон цалингийн маягт б°гл°х, компаниудыг радар диаграммаар хар
+ьцуулах, модератор
+ []
+
+
+Overfull \hbox (14.46954pt too wide) in paragraph at lines 28--29
+\T2A/cmr/m/n/12 болон API давхаргад илгээнэ. Нэрээ нууцлалтыг хангах ііднээс х°
+т°ч дээр хэрэглэгчийг
+ []
+
+
+Overfull \hbox (13.1787pt too wide) in paragraph at lines 31--32
+\T2A/cmr/m/n/12 ачаалах боломжийг бірдіілнэ. Маягт, шіілтіір, диаграмм зэрэг хэ
+рэглэгчийн ійлдэлд
+ []
+
+[27]
+LaTeX Font Info:    Trying to load font information for T2A+cmtt on input line 
+34.
+ (C:\Users\Hongor\AppData\Roaming\MiKTeX\2.9\tex/latex/cyrillic\t2acmtt.fd
+File: t2acmtt.fd 2001/08/11 v1.0a Computer Modern Cyrillic font definitions
+)
+Overfull \hbox (9.5575pt too wide) in paragraph at lines 37--38
+[] [][] \T2A/cmr/m/n/12 Auth.js сан ашиглан Google OAuth болон и-мэйлээр илгээс
+эн нэг удаагийн холбоосоор
+ []
+
+
+Overfull \hbox (31.45425pt too wide) in paragraph at lines 37--38
+\T2A/cmr/m/n/12 компанийн т°л°°л°гч, модератор, админ гэсэн ііргийн аль нэгийг 
+эзэмшинэ. Баталгаажсан
+ []
+
+
+Overfull \hbox (9.95488pt too wide) in paragraph at lines 42--43
+[]\T2A/cmr/bx/n/12 ReviewService \T2A/cmr/m/n/12 нь інэлгээ, сэтгэгдэл, ярилцла
+гын туршлага, гэрээний н°хц°лийн
+ []
+
+
+Overfull \hbox (12.83914pt too wide) in paragraph at lines 42--43
+\T2A/cmr/m/n/12 мэдээллийг хадгална. “нэлгээг хэрэглэгчийн ID-тай шууд бус, HMA
+C-аар іісгэсэн
+ []
+
+
+Overfull \hbox (13.01738pt too wide) in paragraph at lines 42--43
+\T2A/cmr/m/n/12 нууц тілхіірээр холбож, нэг хэрэглэгч нэг компанийг давхар інэл
+эхээс сэргийлнэ. 
+ []
+
+
+Overfull \hbox (2.41159pt too wide) in paragraph at lines 46--47
+\T2A/cmr/m/n/12 оноог тооцоолно. Сонгодог TOP-SIS нь жишиг цэгийг тухайн іеийн 
+компаниудын
+ []
+
+[28]
+Overfull \hbox (36.51321pt too wide) in paragraph at lines 47--48
+\T2A/cmr/m/n/12 нууж, зохиогчид нотлох баримт оруулах хугацааг тооцоолж, модера
+торын шийдвэрийг
+ []
+
+
+Overfull \hbox (35.86185pt too wide) in paragraph at lines 48--49
+\T2A/cmr/m/n/12 ``шііхийн шийдвэр'', ``цалингийн °р'', ``торгууль'' зэрэг шошго
+ор ангилж, эх сурвалжийн
+ []
+
+
+Overfull \hbox (37.20311pt too wide) in paragraph at lines 53--54
+[] [][] \T2A/cmr/m/n/12 Pris-ma ORM ашиглан °г°гдлийн сантай харьцана [[][]20[]
+[]]. ђг°гдлийн загварыг \T2A/cmtt/m/n/12 schema.prisma
+ []
+
+
+Overfull \hbox (16.76213pt too wide) in paragraph at lines 53--54
+\T2A/cmr/m/n/12 ііснэ. Ингэснээр бизнес логикийн давхарга SQL асуулга шууд бичи
+хгій б°г°°д талбарын
+ []
+
+
+Overfull \hbox (41.46638pt too wide) in paragraph at lines 53--54
+\T2A/cmr/m/n/12 файл хэлбэрээр хувилбарын хяналтад хадгална. Медиан, хувь зэрэг
+ Prisma-аар илэрхийлэхэд
+ []
+
+
+Overfull \hbox (1.9186pt too wide) in paragraph at lines 56--57
+\T2A/cmr/m/n/12 компанийн онооны хіснэгтіідийг хадгална. Компанийн оноог тооцоо
+лсон огноо болон
+ []
+
+
+Overfull \hbox (0.2845pt too wide) in paragraph at lines 56--57
+\T2A/cmr/m/n/12 мэдээллийг тусдаа хіснэгтэд хадгалж, хооронд нь шууд гадаад тіл
+хіірээр холбохгій. 
+ []
+
+)
+Overfull \hbox (4.6872pt too wide) in paragraph at lines 59--192
+\T2A/cmr/m/n/12 ангилна. И-мэйл ійлчилгээ (SMTP) нь нэвтрэх холбоос, баталгаажу
+улах код, мэдэгдэл
+ []
+
+[29] [30]
+\openout2 = `Chapters/Summary.aux'.
+
+ (Chapters/Summary.tex
+Overfull \hbox (10.72914pt too wide) in paragraph at lines 11--12
+\T2A/cmr/m/n/12 нууцалсан інэлгээний веб системийн онол, арга зійн судалгаа, ши
+нжилгээ, зохиомжийг
+ []
+
+
+Overfull \hbox (1.91429pt too wide) in paragraph at lines 13--14
+\T2A/cmr/m/n/12 платформууд Монголын зах зээлийг хамардаггій болохыг тогтоов. К
+омпанийг інэлэх
+ []
+
+
+Overfull \hbox (2.5615pt too wide) in paragraph at lines 13--14
+\T2A/cmr/m/n/12 TOP-SIS аргаар тооцоолохоор сонгов. Сонгодог TOPSIS-ийн эрэмбэ 
+солигдох асуудлыг
+ []
+
+
+Overfull \hbox (4.529pt too wide) in paragraph at lines 13--14
+\T2A/cmr/m/n/12 бірийн оноо з°вх°н °°рийн інэлгээ болон жингээс хамаардаг болов
+. Нэрээ нууцлалтыг
+ []
+
+
+Overfull \hbox (4.52808pt too wide) in paragraph at lines 15--16
+[] [][] \T2A/cmr/m/n/12 Системийн шинжилгээний хірээнд 8 тоглогч, 20 функцийн ш
+аардлага, 10 функцийн
+ []
+
+
+Overfull \hbox (34.22086pt too wide) in paragraph at lines 15--16
+\T2A/cmr/m/n/12 бус шаардлагыг тодорхойлж, 22 юзкейсээс бірдэх юзкейс диаграмм 
+болон гол юзкейсіідийн
+ []
+
+
+Overfull \hbox (6.99124pt too wide) in paragraph at lines 15--16
+\T2A/cmr/m/n/12 Type-Script, Tail-wind CSS, Zod, Auth.js, Pris-ma ORM, Post-gre
+SQL технологид суурилсан
+ []
+
+
+Overfull \hbox (2.2465pt too wide) in paragraph at lines 15--16
+\T2A/cmr/m/n/12 нууцлалт, оноо тооцоолол, маргаан, мэдээлэл импортлох, мэдэгдли
+йн бизнес логикийн
+ []
+
+)
+Overfull \hbox (2.72711pt too wide) in paragraph at lines 17--196
+\T2A/cmr/m/n/12 цэгтэй TOPSIS-ийн тооцоолол, k-нэрээ нууцлалтын шалгалт, хиймэл
+ оюунаар контент
+ []
+
+[31
+
+
+
+] [32
+
+
+
+] [33] (main.aux (FrontBackMatter/Titlepage.aux)
+(FrontBackMatter/Plan-Review.aux) (FrontBackMatter/Declaration.aux)
+(FrontBackMatter/Abstract.aux) (FrontBackMatter/Acknowledgments.aux)
+(FrontBackMatter/Abbreviations.aux) (Chapters/Introduction.aux)
+(Chapters/Chapter1.aux) (Chapters/Chapter2.aux) (Chapters/Chapter3.aux)
+(Chapters/Summary.aux))
+ ***********
+LaTeX2e <2026-06-01>
+L3 programming layer <2026-09-09>
+ ***********
+
+
+LaTeX Warning: There were undefined references.
+
+Package rerunfilecheck Info: File `main.out' has not changed.
+(rerunfilecheck)             Checksum: F8CFC4F68765FB11B876677D8F49E1BC;8794.
+
+Package biblatex Warning: Please (re)run BibTeX on the file(s):
+(biblatex)                main
+(biblatex)                and rerun LaTeX afterwards.
+
+Package logreq Info: Writing requests to 'main.run.xml'.
+\openout1 = `main.run.xml'.
+
+ ) 
+Here is how much of TeX's memory you used:
+ 46764 strings out of 469309
+ 1037345 string characters out of 5456511
+ 1650148 words of memory out of 5000000
+ 74885 multiletter control sequences out of 15000+600000
+ 650229 words of font info for 76 fonts, out of 8000000 for 9000
+ 14 hyphenation exceptions out of 8191
+ 138i,20n,135p,1852b,2913s stack positions out of 10000i,1000n,20000p,200000b,200000s
+ <C:\Users\Hongor\AppData\Local\MiKTeX\2.9\fonts/pk/ljfour/lh/lh-t2a/dpi600\l
+att1200.pk> <C:\Users\Hongor\AppData\Local\MiKTeX\2.9\fonts/pk/ljfour/public/cm
+/dpi657\cmr10.pk> <C:\Users\Hongor\AppData\Local\MiKTeX\2.9\fonts/pk/ljfour/pub
+lic/cm/dpi657\cmsy10.pk> <C:\Users\Hongor\AppData\Local\MiKTeX\2.9\fonts/pk/ljf
+our/public/cm/dpi657\cmmi10.pk> <C:\Users\Hongor\AppData\Local\MiKTeX\2.9\fonts
+/pk/ljfour/lh/lh-t2a/dpi600\labx1095.pk> <C:\Users\Hongor\AppData\Local\MiKTeX\
+2.9\fonts/pk/ljfour/lh/lh-t2a/dpi600\larm0800.pk> <C:\Users\Hongor\AppData\Loca
+l\MiKTeX\2.9\fonts/pk/ljfour/lh/lh-t2a/dpi600\larm1000.pk> <C:\Users\Hongor\App
+Data\Local\MiKTeX\2.9\fonts/pk/ljfour/public/cm/dpi600\cmsy8.pk> <C:\Users\Hong
+or\AppData\Local\MiKTeX\2.9\fonts/pk/ljfour/public/cm/dpi600\cmex10.pk> <C:\Use
+rs\Hongor\AppData\Local\MiKTeX\2.9\fonts/pk/ljfour/public/cm/dpi720\cmsy10.pk> 
+<C:\Users\Hongor\AppData\Local\MiKTeX\2.9\fonts/pk/ljfour/public/cm/dpi600\cmmi
+8.pk> <C:\Users\Hongor\AppData\Local\MiKTeX\2.9\fonts/pk/ljfour/public/cm/dpi60
+0\cmr8.pk> <C:\Users\Hongor\AppData\Local\MiKTeX\2.9\fonts/pk/ljfour/lh/lh-t2a/
+dpi600\larm1095.pk> <C:\Users\Hongor\AppData\Local\MiKTeX\2.9\fonts/pk/ljfour/l
+h/lh-t2a/dpi600\lacc1095.pk> <C:\Users\Hongor\AppData\Local\MiKTeX\2.9\fonts/pk
+/ljfour/lh/lh-t2a/dpi600\lasl1200.pk> <C:\Users\Hongor\AppData\Local\MiKTeX\2.9
+\fonts/pk/ljfour/lh/lh-t2a/dpi600\labx2074.pk> <C:\Users\Hongor\AppData\Local\M
+iKTeX\2.9\fonts/pk/ljfour/public/cm/dpi600\cmr12.pk> <C:\Users\Hongor\AppData\L
+ocal\MiKTeX\2.9\fonts/pk/ljfour/public/cm/dpi600\cmmi12.pk> <C:\Users\Hongor\Ap
+pData\Local\MiKTeX\2.9\fonts/pk/ljfour/lh/lh-t2a/dpi600\labi1200.pk> <C:\Users\
+Hongor\AppData\Local\MiKTeX\2.9\fonts/pk/ljfour/lh/lh-t2a/dpi600\larm1728.pk> <
+C:\Users\Hongor\AppData\Local\MiKTeX\2.9\fonts/pk/ljfour/jknappen/ec/dpi600\tcr
+m1200.pk> <C:\Users\Hongor\AppData\Local\MiKTeX\2.9\fonts/pk/ljfour/lh/lh-t2a/d
+pi600\labx1728.pk> <C:\Users\Hongor\AppData\Local\MiKTeX\2.9\fonts/pk/ljfour/lh
+/lh-t2a/dpi600\lacc1440.pk> <C:\Users\Hongor\AppData\Local\MiKTeX\2.9\fonts/pk/
+ljfour/lh/lh-t2a/dpi600\labx1440.pk> <C:\Users\Hongor\AppData\Local\MiKTeX\2.9\
+fonts/pk/ljfour/lh/lh-t2a/dpi600\labx1200.pk> <C:\Users\Hongor\AppData\Local\Mi
+KTeX\2.9\fonts/pk/ljfour/lh/lh-t2a/dpi600\lati1200.pk> <C:\Users\Hongor\AppData
+\Local\MiKTeX\2.9\fonts/pk/ljfour/lh/lh-t2a/dpi600\larm1200.pk> <C:\Users\Hongo
+r\AppData\Local\MiKTeX\2.9\fonts/pk/ljfour/lh/lh-t2a/dpi600\labx2488.pk> <C:\Us
+ers\Hongor\AppData\Local\MiKTeX\2.9\fonts/pk/ljfour/lh/lh-t2a/dpi600\larm1440.p
+k> <C:\Users\Hongor\AppData\Local\MiKTeX\2.9\fonts/pk/ljfour/lh/lh-t2a/dpi600\l
+acc1728.pk> <C:\Users\Hongor\AppData\Local\MiKTeX\2.9\fonts/pk/ljfour/lh/lh-t2a
+/dpi600\lacc2074.pk>
+Output written on main.pdf (50 pages, 655566 bytes).
+PDF statistics:
+ 2002 PDF objects out of 2073 (max. 8388607)
+ 877 compressed objects within 9 object streams
+ 305 named destinations out of 1000 (max. 500000)
+ 346 words of extra memory for PDF output out of 10000 (max. 10000000)
+

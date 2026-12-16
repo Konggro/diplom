@@ -1,0 +1,1599 @@
+% $ biblatex auxiliary file $
+% $ biblatex bbl format version 3.3 $
+% Do not modify the above lines!
+%
+% This is an auxiliary file used by the 'biblatex' package.
+% This file may safely be deleted. It will be recreated as
+% required.
+%
+\begingroup
+\makeatletter
+\@ifundefined{ver@biblatex.sty}
+  {\@latex@error
+     {Missing 'biblatex' package}
+     {The bibliography requires the 'biblatex' package.}
+      \aftergroup\endinput}
+  {}
+\endgroup
+
+\datalist[entry]{none/global//global/global/global}
+  \entry{ke2023glassdoor}{misc}{}{}
+    \name{author}{3}{}{%
+      {{hash=KM}{%
+         family={Ke},
+         familyi={K\bibinitperiod},
+         given={Ma},
+         giveni={M\bibinitperiod},
+      }}%
+      {{hash=SSY}{%
+         family={Sheng},
+         familyi={S\bibinitperiod},
+         given={Sophie\bibnamedelima Yanying},
+         giveni={S\bibinitperiod\bibinitdelim Y\bibinitperiod},
+      }}%
+      {{hash=XH}{%
+         family={Xie},
+         familyi={X\bibinitperiod},
+         given={Haitian},
+         giveni={H\bibinitperiod},
+      }}%
+    }
+    \strng{namehash}{KMSSYXH1}
+    \strng{fullhash}{KMSSYXH1}
+    \field{labelnamesource}{author}
+    \field{labeltitlesource}{title}
+    \field{howpublished}{arXiv:2305.02587}
+    \field{title}{Employer Reputation and the Labor Market: Evidence from
+  Glassdoor.com and Dice.com}
+    \verb{url}
+    \verb https://arxiv.org/abs/2305.02587
+    \endverb
+    \field{year}{2023}
+  \endentry
+
+  \entry{koenraadt2025}{misc}{}{}
+    \name{author}{2}{}{%
+      {{hash=KJ}{%
+         family={Koenraadt},
+         familyi={K\bibinitperiod},
+         given={Jeroen},
+         giveni={J\bibinitperiod},
+      }}%
+      {{hash=TO}{%
+         family={Timmermans},
+         familyi={T\bibinitperiod},
+         given={Oscar},
+         giveni={O\bibinitperiod},
+      }}%
+    }
+    \strng{namehash}{KJTO1}
+    \strng{fullhash}{KJTO1}
+    \field{labelnamesource}{author}
+    \field{labeltitlesource}{title}
+    \field{howpublished}{Working paper, London School of Economics}
+    \field{title}{Employee-Generated Disclosures and Labor Market Outcomes}
+    \verb{url}
+    \verb https://som.yale.edu/sites/default/files/2025-05/Employee-Generated%2
+    \verb 0Disclosures%20and%20Labor%20Market%20Outcomes.pdf
+    \endverb
+    \field{year}{2025}
+  \endentry
+
+  \entry{diasporaJobs}{misc}{}{}
+    \name{author}{1}{}{%
+      {{hash=D}{%
+         family={{Diaspora Careers}},
+         familyi={D\bibinitperiod},
+      }}%
+    }
+    \strng{namehash}{D1}
+    \strng{fullhash}{D1}
+    \field{labelnamesource}{author}
+    \field{labeltitlesource}{title}
+  \field{howpublished}{\url{https://medium.com/@diaspora.careers/i-tried-every-job-site-in-mongolia-heres-what-actually-works-64cd8bfebb33}}
+    \field{title}{I tried every job site in Mongolia: here's what actually
+  works}
+    \field{year}{2025}
+  \endentry
+
+  \entry{macrotrendsYouth}{misc}{}{}
+    \name{author}{1}{}{%
+      {{hash=M}{%
+         family={{Macrotrends}},
+         familyi={M\bibinitperiod},
+      }}%
+    }
+    \strng{namehash}{M1}
+    \strng{fullhash}{M1}
+    \field{labelnamesource}{author}
+    \field{labeltitlesource}{title}
+    \field{title}{Mongolia Youth Unemployment Rate 1991--2024 (World Bank
+  data)}
+    \verb{url}
+    \verb https://www.macrotrends.net/global-metrics/countries/mng/mongolia/you
+    \verb th-unemployment-rate
+    \endverb
+    \field{year}{2025}
+  \endentry
+
+  \entry{usstate2023mn}{misc}{}{}
+    \name{author}{1}{}{%
+      {{hash=U}{%
+         family={{U.S. Department of State}},
+         familyi={U\bibinitperiod},
+      }}%
+    }
+    \strng{namehash}{U3}
+    \strng{fullhash}{U3}
+    \field{labelnamesource}{author}
+    \field{labeltitlesource}{title}
+    \field{title}{2023 Country Reports on Human Rights Practices: Mongolia}
+    \verb{url}
+    \verb https://www.state.gov/reports/2023-country-reports-on-human-rights-pr
+    \verb actices/mongolia/
+    \endverb
+    \field{year}{2024}
+  \endentry
+
+  \entry{green2019}{article}{}{}
+    \name{author}{4}{}{%
+      {{hash=GTC}{%
+         family={Green},
+         familyi={G\bibinitperiod},
+         given={T.\bibnamedelima Clifton},
+         giveni={T\bibinitperiod\bibinitdelim C\bibinitperiod},
+      }}%
+      {{hash=HR}{%
+         family={Huang},
+         familyi={H\bibinitperiod},
+         given={Ruoyan},
+         giveni={R\bibinitperiod},
+      }}%
+      {{hash=WQ}{%
+         family={Wen},
+         familyi={W\bibinitperiod},
+         given={Quan},
+         giveni={Q\bibinitperiod},
+      }}%
+      {{hash=ZD}{%
+         family={Zhou},
+         familyi={Z\bibinitperiod},
+         given={Dexin},
+         giveni={D\bibinitperiod},
+      }}%
+    }
+    \strng{namehash}{GTC+1}
+    \strng{fullhash}{GTCHRWQZD1}
+    \field{labelnamesource}{author}
+    \field{labeltitlesource}{title}
+    \verb{doi}
+    \verb 10.1016/j.jfineco.2019.03.012
+    \endverb
+    \field{number}{1}
+    \field{pages}{236\bibrangedash 251}
+    \field{title}{Crowdsourced employer reviews and stock returns}
+    \field{volume}{134}
+    \field{journaltitle}{Journal of Financial Economics}
+    \field{year}{2019}
+  \endentry
+
+  \entry{marinescu2018}{report}{}{}
+    \name{author}{4}{}{%
+      {{hash=MI}{%
+         family={Marinescu},
+         familyi={M\bibinitperiod},
+         given={Ioana},
+         giveni={I\bibinitperiod},
+      }}%
+      {{hash=KN}{%
+         family={Klein},
+         familyi={K\bibinitperiod},
+         given={Nadav},
+         giveni={N\bibinitperiod},
+      }}%
+      {{hash=CA}{%
+         family={Chamberlain},
+         familyi={C\bibinitperiod},
+         given={Andrew},
+         giveni={A\bibinitperiod},
+      }}%
+      {{hash=SM}{%
+         family={Smart},
+         familyi={S\bibinitperiod},
+         given={Morgan},
+         giveni={M\bibinitperiod},
+      }}%
+    }
+    \strng{namehash}{MI+1}
+    \strng{fullhash}{MIKNCASM1}
+    \field{labelnamesource}{author}
+    \field{labeltitlesource}{title}
+    \field{number}{11367}
+    \field{title}{Incentives Can Reduce Bias in Online Reviews}
+    \verb{url}
+    \verb https://repec.iza.org/dp11367.pdf
+    \endverb
+    \list{institution}{1}{%
+      {IZA Institute of Labor Economics}%
+    }
+    \field{type}{Discussion Paper}
+    \field{year}{2018}
+  \endentry
+
+  \entry{saaty1980}{book}{}{}
+    \name{author}{1}{}{%
+      {{hash=STL}{%
+         family={Saaty},
+         familyi={S\bibinitperiod},
+         given={Thomas\bibnamedelima L.},
+         giveni={T\bibinitperiod\bibinitdelim L\bibinitperiod},
+      }}%
+    }
+    \list{publisher}{1}{%
+      {McGraw-Hill}%
+    }
+    \strng{namehash}{STL1}
+    \strng{fullhash}{STL1}
+    \field{labelnamesource}{author}
+    \field{labeltitlesource}{title}
+    \field{title}{The Analytic Hierarchy Process}
+    \list{location}{1}{%
+      {New York}%
+    }
+    \field{year}{1980}
+  \endentry
+
+  \entry{hwang1981}{book}{}{}
+    \name{author}{2}{}{%
+      {{hash=HCL}{%
+         family={Hwang},
+         familyi={H\bibinitperiod},
+         given={Ching-Lai},
+         giveni={C\bibinithyphendelim L\bibinitperiod},
+      }}%
+      {{hash=YK}{%
+         family={Yoon},
+         familyi={Y\bibinitperiod},
+         given={Kwangsun},
+         giveni={K\bibinitperiod},
+      }}%
+    }
+    \list{publisher}{1}{%
+      {Springer-Verlag}%
+    }
+    \strng{namehash}{HCLYK1}
+    \strng{fullhash}{HCLYK1}
+    \field{labelnamesource}{author}
+    \field{labeltitlesource}{title}
+    \field{title}{Multiple Attribute Decision Making: Methods and Applications}
+    \list{location}{1}{%
+      {Berlin}%
+    }
+    \field{year}{1981}
+  \endentry
+
+  \entry{garcia2012}{article}{}{}
+    \name{author}{2}{}{%
+      {{hash=GCMS}{%
+         family={Garc{\'i}a-Cascales},
+         familyi={G\bibinithyphendelim C\bibinitperiod},
+         given={M.\bibnamedelima Socorro},
+         giveni={M\bibinitperiod\bibinitdelim S\bibinitperiod},
+      }}%
+      {{hash=LMT}{%
+         family={Lamata},
+         familyi={L\bibinitperiod},
+         given={M.\bibnamedelima Teresa},
+         giveni={M\bibinitperiod\bibinitdelim T\bibinitperiod},
+      }}%
+    }
+    \strng{namehash}{GCMSLMT1}
+    \strng{fullhash}{GCMSLMT1}
+    \field{labelnamesource}{author}
+    \field{labeltitlesource}{title}
+    \field{number}{5--6}
+    \field{pages}{123\bibrangedash 132}
+    \field{title}{On rank reversal and TOPSIS method}
+    \field{volume}{56}
+    \field{journaltitle}{Mathematical and Computer Modelling}
+    \field{year}{2012}
+  \endentry
+
+  \entry{sweeney2002}{article}{}{}
+    \name{author}{1}{}{%
+      {{hash=SL}{%
+         family={Sweeney},
+         familyi={S\bibinitperiod},
+         given={Latanya},
+         giveni={L\bibinitperiod},
+      }}%
+    }
+    \strng{namehash}{SL1}
+    \strng{fullhash}{SL1}
+    \field{labelnamesource}{author}
+    \field{labeltitlesource}{title}
+    \field{number}{5}
+    \field{pages}{557\bibrangedash 570}
+    \field{title}{k-Anonymity: A Model for Protecting Privacy}
+    \field{volume}{10}
+    \field{journaltitle}{International Journal of Uncertainty, Fuzziness and
+  Knowledge-Based Systems}
+    \field{year}{2002}
+  \endentry
+
+  \entry{unfpa2025youth}{report}{}{}
+    \name{author}{1}{}{%
+      {{hash=U}{%
+         family={{UNFPA Mongolia}},
+         familyi={U\bibinitperiod},
+      }}%
+    }
+    \strng{namehash}{U2}
+    \strng{fullhash}{U2}
+    \field{labelnamesource}{author}
+    \field{labeltitlesource}{title}
+    \field{title}{Mongolia Youth Situation Analysis 2025}
+    \verb{url}
+    \verb https://mongolia.unfpa.org/sites/default/files/pub-pdf/2025-05/UNFPA_
+    \verb Youth%20Situation%20Analysis%20Report%202025.pdf
+    \endverb
+    \list{location}{1}{%
+      {Ulaanbaatar}%
+    }
+    \list{institution}{2}{%
+      {UNFPA Mongolia, Ministry of Culture, Sports, Tourism}%
+      {Youth}%
+    }
+    \field{type}{techreport}
+    \field{year}{2025}
+  \endentry
+
+  \entry{worldbank2024youth}{report}{}{}
+    \name{author}{4}{}{%
+      {{hash=AA}{%
+         family={Avdeenko},
+         familyi={A\bibinitperiod},
+         given={Alexandra},
+         giveni={A\bibinitperiod},
+      }}%
+      {{hash=FAL}{%
+         family={Fraikin},
+         familyi={F\bibinitperiod},
+         given={Anne-Lore},
+         giveni={A\bibinithyphendelim L\bibinitperiod},
+      }}%
+      {{hash=GC}{%
+         family={Gruen},
+         familyi={G\bibinitperiod},
+         given={Carola},
+         giveni={C\bibinitperiod},
+      }}%
+      {{hash=MN}{%
+         family={Millan},
+         familyi={M\bibinitperiod},
+         given={Natalia},
+         giveni={N\bibinitperiod},
+      }}%
+    }
+    \strng{namehash}{AA+1}
+    \strng{fullhash}{AAFALGCMN1}
+    \field{labelnamesource}{author}
+    \field{labeltitlesource}{title}
+    \field{number}{81}
+    \field{title}{Navigating Labor Market Challenges with a Focus on Youth and
+  Women's Employment: Labor Supply Analysis for Mongolia}
+    \verb{url}
+    \verb https://openknowledge.worldbank.org/entities/publication/aa07274e-da4
+    \verb 2-4364-9722-f70b101a3f20
+    \endverb
+    \list{institution}{1}{%
+      {World Bank}%
+    }
+    \field{type}{Jobs Working Paper}
+    \field{year}{2024}
+  \endentry
+
+  \entry{gasiDissolved}{misc}{}{}
+    \name{author}{1}{}{%
+      {{hash=N}{%
+         family={{News.mn}},
+         familyi={N\bibinitperiod},
+      }}%
+    }
+    \strng{namehash}{N1}
+    \strng{fullhash}{N1}
+    \field{labelnamesource}{author}
+    \field{labeltitlesource}{title}
+    \field{howpublished}{\url{https://news.mn/en/798097/}}
+    \field{title}{General Agency for Specialized Inspection to be dissolved}
+    \field{year}{2022}
+  \endentry
+
+  \entry{zangia}{misc}{}{}
+    \name{author}{1}{}{%
+      {{hash=Z}{%
+         family={{Zangia.mn}},
+         familyi={Z\bibinitperiod},
+      }}%
+    }
+    \strng{namehash}{Z1}
+    \strng{fullhash}{Z1}
+    \field{labelnamesource}{author}
+    \field{labeltitlesource}{title}
+    \field{howpublished}{\url{https://www.zangia.mn}}
+    \field{title}{Zangia.mn ажлын байрны сайт}
+    \field{year}{2026}
+  \endentry
+
+  \entry{unegui}{misc}{}{}
+    \name{author}{1}{}{%
+      {{hash=U}{%
+         family={{Unegui.mn}},
+         familyi={U\bibinitperiod},
+      }}%
+    }
+    \strng{namehash}{U1}
+    \strng{fullhash}{U1}
+    \field{labelnamesource}{author}
+    \field{labeltitlesource}{title}
+    \field{howpublished}{\url{https://www.unegui.mn/rabota/}}
+    \field{title}{Unegui.mn зарын сайт: Ажлын байр}
+    \field{year}{2026}
+  \endentry
+
+  \entry{glassdoor}{misc}{}{}
+    \name{author}{1}{}{%
+      {{hash=G}{%
+         family={{Glassdoor}},
+         familyi={G\bibinitperiod},
+      }}%
+    }
+    \strng{namehash}{G1}
+    \strng{fullhash}{G1}
+    \field{labelnamesource}{author}
+    \field{labeltitlesource}{title}
+    \field{howpublished}{\url{https://www.glassdoor.com}}
+    \field{title}{Glassdoor: Company Reviews, Salaries and Interviews}
+    \field{year}{2026}
+  \endentry
+
+  \entry{glassdoorMM}{misc}{}{}
+    \name{author}{1}{}{%
+      {{hash=G}{%
+         family={{Glassdoor}},
+         familyi={G\bibinitperiod},
+      }}%
+    }
+    \strng{namehash}{G1}
+    \strng{fullhash}{G1}
+    \field{labelnamesource}{author}
+    \field{labeltitlesource}{title}
+  \field{howpublished}{\url{https://www.glassdoor.com/Reviews/Mongolian-Mining-Reviews-E1821921.htm}}
+    \field{title}{Mongolian Mining Reviews}
+    \field{year}{2026}
+  \endentry
+
+  \entry{indeed}{misc}{}{}
+    \name{author}{1}{}{%
+      {{hash=I}{%
+         family={{Indeed}},
+         familyi={I\bibinitperiod},
+      }}%
+    }
+    \strng{namehash}{I2}
+    \strng{fullhash}{I2}
+    \field{labelnamesource}{author}
+    \field{labeltitlesource}{title}
+    \field{howpublished}{\url{https://www.indeed.com/companies}}
+    \field{title}{Indeed Company Reviews}
+    \field{year}{2026}
+  \endentry
+
+  \entry{kununu}{misc}{}{}
+    \name{author}{1}{}{%
+      {{hash=k}{%
+         family={{kununu}},
+         familyi={k\bibinitperiod},
+      }}%
+    }
+    \strng{namehash}{k1}
+    \strng{fullhash}{k1}
+    \field{labelnamesource}{author}
+    \field{labeltitlesource}{title}
+    \field{howpublished}{\url{https://www.kununu.com}}
+    \field{title}{kununu: Arbeitgeber-Bewertungen}
+    \field{year}{2026}
+  \endentry
+
+  \entry{blind}{misc}{}{}
+    \name{author}{1}{}{%
+      {{hash=T}{%
+         family={{Teamblind Inc.}},
+         familyi={T\bibinitperiod},
+      }}%
+    }
+    \strng{namehash}{T2}
+    \strng{fullhash}{T2}
+    \field{labelnamesource}{author}
+    \field{labeltitlesource}{title}
+    \field{title}{Blind: Anonymous professional community}
+    \verb{url}
+    \verb https://www.teamblind.com/
+    \endverb
+    \field{year}{2026}
+  \endentry
+
+  \entry{jobplanet}{misc}{}{}
+    \name{author}{1}{}{%
+      {{hash=J}{%
+         family={{Jobplanet}},
+         familyi={J\bibinitperiod},
+      }}%
+    }
+    \strng{namehash}{J1}
+    \strng{fullhash}{J1}
+    \field{labelnamesource}{author}
+    \field{labeltitlesource}{title}
+    \field{title}{Jobplanet: company reviews, salaries and interviews (Korea)}
+    \verb{url}
+    \verb https://www.jobplanet.co.kr/
+    \endverb
+    \field{year}{2026}
+  \endentry
+
+  \entry{ambitionbox}{misc}{}{}
+    \name{author}{1}{}{%
+      {{hash=A}{%
+         family={{AmbitionBox}},
+         familyi={A\bibinitperiod},
+      }}%
+    }
+    \strng{namehash}{A1}
+    \strng{fullhash}{A1}
+    \field{labelnamesource}{author}
+    \field{labeltitlesource}{title}
+    \field{title}{AmbitionBox: company reviews, salaries and interviews
+  (India)}
+    \verb{url}
+    \verb https://www.ambitionbox.com/
+    \endverb
+    \field{year}{2026}
+  \endentry
+
+  \entry{oecd2015jobquality}{report}{}{}
+    \name{author}{3}{}{%
+      {{hash=CS}{%
+         family={Cazes},
+         familyi={C\bibinitperiod},
+         given={Sandrine},
+         giveni={S\bibinitperiod},
+      }}%
+      {{hash=HA}{%
+         family={Hijzen},
+         familyi={H\bibinitperiod},
+         given={Alexander},
+         giveni={A\bibinitperiod},
+      }}%
+      {{hash=SMA}{%
+         family={Saint-Martin},
+         familyi={S\bibinithyphendelim M\bibinitperiod},
+         given={Anne},
+         giveni={A\bibinitperiod},
+      }}%
+    }
+    \strng{namehash}{CSHASMA1}
+    \strng{fullhash}{CSHASMA1}
+    \field{labelnamesource}{author}
+    \field{labeltitlesource}{title}
+    \field{number}{174}
+    \field{title}{Measuring and Assessing Job Quality: The OECD Job Quality
+  Framework}
+    \verb{url}
+    \verb https://ideas.repec.org/p/oec/elsaab/174-en.html
+    \endverb
+    \list{institution}{1}{%
+      {OECD}%
+    }
+    \field{type}{OECD Social, Employment and Migration Working Papers}
+    \field{year}{2015}
+  \endentry
+
+  \entry{eurofound_jobquality}{misc}{}{}
+    \name{author}{1}{}{%
+      {{hash=E}{%
+         family={{Eurofound}},
+         familyi={E\bibinitperiod},
+      }}%
+    }
+    \strng{namehash}{E1}
+    \strng{fullhash}{E1}
+    \field{labelnamesource}{author}
+    \field{labeltitlesource}{title}
+    \field{title}{Job quality}
+    \verb{url}
+    \verb https://www.eurofound.europa.eu/en/topics/job-quality
+    \endverb
+  \endentry
+
+  \entry{ilo_dwi}{misc}{}{}
+    \name{author}{1}{}{%
+      {{hash=I}{%
+         family={{International Labour Organization}},
+         familyi={I\bibinitperiod},
+      }}%
+    }
+    \strng{namehash}{I3}
+    \strng{fullhash}{I3}
+    \field{labelnamesource}{author}
+    \field{labeltitlesource}{title}
+    \field{title}{Overview of the ILO's Framework for Measuring Decent Work}
+    \verb{url}
+    \verb https://www.ilo.org/media/275991/download
+    \endverb
+  \endentry
+
+  \entry{mn_labor_law_2021}{misc}{}{}
+    \name{author}{1}{}{%
+      {{hash=�}{%
+         family={{Монгол Улсын Их Хурал}},
+         familyi={�\bibinitperiod},
+      }}%
+    }
+    \strng{namehash}{�1}
+    \strng{fullhash}{�1}
+    \field{labelnamesource}{author}
+    \field{labeltitlesource}{title}
+    \field{note}{Англи орчуулга: Invest Mongolia}
+    \field{title}{Хөдөлмөрийн тухай хууль
+  (шинэчилсэн найруулга, 2021.07.02)}
+    \verb{url}
+    \verb https://investmongolia.gov.mn/wp-content/uploads/2023/11/Law-on-Labor
+    \verb -1.pdf
+    \endverb
+  \endentry
+
+  \entry{triantaphyllou2000}{book}{}{}
+    \name{author}{1}{}{%
+      {{hash=TE}{%
+         family={Triantaphyllou},
+         familyi={T\bibinitperiod},
+         given={Evangelos},
+         giveni={E\bibinitperiod},
+      }}%
+    }
+    \list{publisher}{1}{%
+      {Springer}%
+    }
+    \strng{namehash}{TE1}
+    \strng{fullhash}{TE1}
+    \field{labelnamesource}{author}
+    \field{labeltitlesource}{title}
+    \verb{doi}
+    \verb 10.1007/978-1-4757-3157-6
+    \endverb
+    \field{title}{Multi-Criteria Decision Making Methods: A Comparative Study}
+    \list{location}{1}{%
+      {Boston}%
+    }
+    \field{year}{2000}
+  \endentry
+
+  \entry{saaty1996anp}{book}{}{}
+    \name{author}{1}{}{%
+      {{hash=STL}{%
+         family={Saaty},
+         familyi={S\bibinitperiod},
+         given={Thomas\bibnamedelima L.},
+         giveni={T\bibinitperiod\bibinitdelim L\bibinitperiod},
+      }}%
+    }
+    \list{publisher}{1}{%
+      {RWS Publications}%
+    }
+    \strng{namehash}{STL1}
+    \strng{fullhash}{STL1}
+    \field{labelnamesource}{author}
+    \field{labeltitlesource}{title}
+    \field{title}{Decision Making with Dependence and Feedback: The Analytic
+  Network Process}
+    \list{location}{1}{%
+      {Pittsburgh}%
+    }
+    \field{year}{1996}
+  \endentry
+
+  \entry{opricovic2004}{article}{}{}
+    \name{author}{2}{}{%
+      {{hash=OS}{%
+         family={Opricovic},
+         familyi={O\bibinitperiod},
+         given={Serafim},
+         giveni={S\bibinitperiod},
+      }}%
+      {{hash=TGH}{%
+         family={Tzeng},
+         familyi={T\bibinitperiod},
+         given={Gwo-Hshiung},
+         giveni={G\bibinithyphendelim H\bibinitperiod},
+      }}%
+    }
+    \strng{namehash}{OSTGH1}
+    \strng{fullhash}{OSTGH1}
+    \field{labelnamesource}{author}
+    \field{labeltitlesource}{title}
+    \verb{doi}
+    \verb 10.1016/S0377-2217(03)00020-1
+    \endverb
+    \field{number}{2}
+    \field{pages}{445\bibrangedash 455}
+    \field{title}{Compromise solution by MCDM methods: A comparative analysis
+  of VIKOR and TOPSIS}
+    \field{volume}{156}
+    \field{journaltitle}{European Journal of Operational Research}
+    \field{year}{2004}
+  \endentry
+
+  \entry{roy1968}{article}{}{}
+    \name{author}{1}{}{%
+      {{hash=RB}{%
+         family={Roy},
+         familyi={R\bibinitperiod},
+         given={Bernard},
+         giveni={B\bibinitperiod},
+      }}%
+    }
+    \strng{namehash}{RB1}
+    \strng{fullhash}{RB1}
+    \field{labelnamesource}{author}
+    \field{labeltitlesource}{title}
+    \field{number}{8}
+    \field{pages}{57\bibrangedash 75}
+    \field{title}{Classement et choix en présence de points de vue multiples
+  (la méthode ELECTRE)}
+    \field{volume}{2}
+    \field{journaltitle}{Revue française d'informatique et de recherche
+  opérationnelle}
+    \field{year}{1968}
+  \endentry
+
+  \entry{brans1985}{article}{}{}
+    \name{author}{2}{}{%
+      {{hash=BJP}{%
+         family={Brans},
+         familyi={B\bibinitperiod},
+         given={Jean-Pierre},
+         giveni={J\bibinithyphendelim P\bibinitperiod},
+      }}%
+      {{hash=VP}{%
+         family={Vincke},
+         familyi={V\bibinitperiod},
+         given={Philippe},
+         giveni={P\bibinitperiod},
+      }}%
+    }
+    \strng{namehash}{BJPVP1}
+    \strng{fullhash}{BJPVP1}
+    \field{labelnamesource}{author}
+    \field{labeltitlesource}{title}
+    \verb{doi}
+    \verb 10.1287/mnsc.31.6.647
+    \endverb
+    \field{number}{6}
+    \field{pages}{647\bibrangedash 656}
+    \field{title}{A Preference Ranking Organisation Method: The PROMETHEE
+  Method for Multiple Criteria Decision-Making}
+    \field{volume}{31}
+    \field{journaltitle}{Management Science}
+    \field{year}{1985}
+  \endentry
+
+  \entry{brauers2006}{article}{}{}
+    \name{author}{2}{}{%
+      {{hash=BWKM}{%
+         family={Brauers},
+         familyi={B\bibinitperiod},
+         given={Willem Karel\bibnamedelima M.},
+         giveni={W\bibinitperiod\bibinitdelim K\bibinitperiod\bibinitdelim
+  M\bibinitperiod},
+      }}%
+      {{hash=ZEK}{%
+         family={Zavadskas},
+         familyi={Z\bibinitperiod},
+         given={Edmundas\bibnamedelima Kazimieras},
+         giveni={E\bibinitperiod\bibinitdelim K\bibinitperiod},
+      }}%
+    }
+    \strng{namehash}{BWKMZEK1}
+    \strng{fullhash}{BWKMZEK1}
+    \field{labelnamesource}{author}
+    \field{labeltitlesource}{title}
+    \field{number}{2}
+    \field{pages}{445\bibrangedash 469}
+    \field{title}{The MOORA method and its application to privatization in a
+  transition economy}
+    \field{volume}{35}
+    \field{journaltitle}{Control and Cybernetics}
+    \field{year}{2006}
+  \endentry
+
+  \entry{zavadskas1994}{article}{}{}
+    \name{author}{3}{}{%
+      {{hash=ZEK}{%
+         family={Zavadskas},
+         familyi={Z\bibinitperiod},
+         given={Edmundas\bibnamedelima Kazimieras},
+         giveni={E\bibinitperiod\bibinitdelim K\bibinitperiod},
+      }}%
+      {{hash=KA}{%
+         family={Kaklauskas},
+         familyi={K\bibinitperiod},
+         given={Arturas},
+         giveni={A\bibinitperiod},
+      }}%
+      {{hash=�V}{%
+         family={Šarka},
+         familyi={�\bibinitperiod},
+         given={Vaidotas},
+         giveni={V\bibinitperiod},
+      }}%
+    }
+    \strng{namehash}{ZEKKA�V1}
+    \strng{fullhash}{ZEKKA�V1}
+    \field{labelnamesource}{author}
+    \field{labeltitlesource}{title}
+    \field{number}{3}
+    \field{pages}{131\bibrangedash 139}
+    \field{title}{The new method of multicriteria complex proportional
+  assessment of projects}
+    \field{volume}{1}
+    \field{journaltitle}{Technological and Economic Development of Economy}
+    \field{year}{1994}
+  \endentry
+
+  \entry{salabun2020}{article}{}{}
+    \name{author}{3}{}{%
+      {{hash=SW}{%
+         family={Sałabun},
+         familyi={S\bibinitperiod},
+         given={Wojciech},
+         giveni={W\bibinitperiod},
+      }}%
+      {{hash=WJ}{%
+         family={Wątróbski},
+         familyi={W\bibinitperiod},
+         given={Jarosław},
+         giveni={J\bibinitperiod},
+      }}%
+      {{hash=SA}{%
+         family={Shekhovtsov},
+         familyi={S\bibinitperiod},
+         given={Andrii},
+         giveni={A\bibinitperiod},
+      }}%
+    }
+    \strng{namehash}{SWWJSA1}
+    \strng{fullhash}{SWWJSA1}
+    \field{labelnamesource}{author}
+    \field{labeltitlesource}{title}
+    \verb{doi}
+    \verb 10.3390/sym12091549
+    \endverb
+    \field{number}{9}
+    \field{pages}{1549}
+    \field{title}{Are MCDA Methods Benchmarkable? A Comparative Study of
+  TOPSIS, VIKOR, COPRAS, and PROMETHEE II Methods}
+    \field{volume}{12}
+    \field{journaltitle}{Symmetry}
+    \field{year}{2020}
+  \endentry
+
+  \entry{miller_stars}{misc}{}{}
+    \name{author}{1}{}{%
+      {{hash=ME}{%
+         family={Miller},
+         familyi={M\bibinitperiod},
+         given={Evan},
+         giveni={E\bibinitperiod},
+      }}%
+    }
+    \strng{namehash}{ME1}
+    \strng{fullhash}{ME1}
+    \field{labelnamesource}{author}
+    \field{labeltitlesource}{title}
+    \field{title}{Ranking Items With Star Ratings}
+    \verb{url}
+    \verb https://www.evanmiller.org/ranking-items-with-star-ratings.html
+    \endverb
+  \endentry
+
+  \entry{topsis_rankreversal_iop}{article}{}{}
+    \field{labeltitlesource}{title}
+    \field{title}{Materials selection method using improved TOPSIS without rank
+  reversal based on linear max-min normalization with absolute maximum and
+  minimum values}
+    \verb{url}
+    \verb https://iopscience.iop.org/article/10.1088/2053-1591/ac2d6b
+    \endverb
+    \field{journaltitle}{Materials Research Express}
+  \endentry
+
+  \entry{machanavajjhala2007}{article}{}{}
+    \name{author}{4}{}{%
+      {{hash=MA}{%
+         family={Machanavajjhala},
+         familyi={M\bibinitperiod},
+         given={Ashwin},
+         giveni={A\bibinitperiod},
+      }}%
+      {{hash=KD}{%
+         family={Kifer},
+         familyi={K\bibinitperiod},
+         given={Daniel},
+         giveni={D\bibinitperiod},
+      }}%
+      {{hash=GJ}{%
+         family={Gehrke},
+         familyi={G\bibinitperiod},
+         given={Johannes},
+         giveni={J\bibinitperiod},
+      }}%
+      {{hash=VM}{%
+         family={Venkitasubramaniam},
+         familyi={V\bibinitperiod},
+         given={Muthuramakrishnan},
+         giveni={M\bibinitperiod},
+      }}%
+    }
+    \strng{namehash}{MA+1}
+    \strng{fullhash}{MAKDGJVM1}
+    \field{labelnamesource}{author}
+    \field{labeltitlesource}{title}
+    \verb{doi}
+    \verb 10.1145/1217299.1217302
+    \endverb
+    \field{number}{1}
+    \field{pages}{3}
+    \field{title}{l-Diversity: Privacy Beyond k-Anonymity}
+    \field{volume}{1}
+    \field{journaltitle}{ACM Transactions on Knowledge Discovery from Data}
+    \field{year}{2007}
+  \endentry
+
+  \entry{dwork2006}{inproceedings}{}{}
+    \name{author}{1}{}{%
+      {{hash=DC}{%
+         family={Dwork},
+         familyi={D\bibinitperiod},
+         given={Cynthia},
+         giveni={C\bibinitperiod},
+      }}%
+    }
+    \list{publisher}{1}{%
+      {Springer}%
+    }
+    \strng{namehash}{DC1}
+    \strng{fullhash}{DC1}
+    \field{labelnamesource}{author}
+    \field{labeltitlesource}{title}
+    \field{booktitle}{Automata, Languages and Programming (ICALP 2006)}
+    \verb{doi}
+    \verb 10.1007/11787006_1
+    \endverb
+    \field{pages}{1\bibrangedash 12}
+    \field{series}{Lecture Notes in Computer Science}
+    \field{title}{Differential Privacy}
+    \field{volume}{4052}
+    \field{year}{2006}
+  \endentry
+
+  \entry{civilCode}{misc}{}{}
+    \name{author}{1}{}{%
+      {{hash=�}{%
+         family={{Монгол Улсын Их Хурал}},
+         familyi={�\bibinitperiod},
+      }}%
+    }
+    \strng{namehash}{�1}
+    \strng{fullhash}{�1}
+    \field{labelnamesource}{author}
+    \field{labeltitlesource}{title}
+    \field{howpublished}{\url{https://legalinfo.mn/en/edtl/16532510240071}}
+    \field{title}{Монгол Улсын Иргэний хууль}
+    \field{year}{2002}
+  \endentry
+
+  \entry{icnlMongolia}{misc}{}{}
+    \name{author}{1}{}{%
+      {{hash=I}{%
+         family={{ICNL}},
+         familyi={I\bibinitperiod},
+      }}%
+    }
+    \strng{namehash}{I1}
+    \strng{fullhash}{I1}
+    \field{labelnamesource}{author}
+    \field{labeltitlesource}{title}
+  \field{howpublished}{\url{https://www.icnl.org/resources/civic-freedom-monitor/mongolia}}
+    \field{title}{Civic Freedom Monitor: Mongolia}
+    \field{year}{2026}
+  \endentry
+
+  \entry{montsameVeto}{misc}{}{}
+    \name{author}{1}{}{%
+      {{hash=M}{%
+         family={{Montsame}},
+         familyi={M\bibinitperiod},
+      }}%
+    }
+    \strng{namehash}{M3}
+    \strng{fullhash}{M3}
+    \field{labelnamesource}{author}
+    \field{labeltitlesource}{title}
+    \field{howpublished}{\url{https://montsame.mn/en/read/314889}}
+    \field{title}{Parliament accepts President's veto on social media law}
+    \field{year}{2023}
+  \endentry
+
+  \entry{personalDataLaw}{misc}{}{}
+    \name{author}{1}{}{%
+      {{hash=�}{%
+         family={{Монгол Улсын Их Хурал}},
+         familyi={�\bibinitperiod},
+      }}%
+    }
+    \strng{namehash}{�1}
+    \strng{fullhash}{�1}
+    \field{labelnamesource}{author}
+    \field{labeltitlesource}{title}
+    \field{howpublished}{\url{https://legalinfo.mn}}
+    \field{title}{Хүний хувийн мэдээлэл хамгаалах
+  тухай хууль}
+    \field{year}{2021}
+  \endentry
+
+  \entry{legalEntityRegLaw}{misc}{}{}
+    \name{author}{1}{}{%
+      {{hash=�}{%
+         family={{Монгол Улсын Их Хурал}},
+         familyi={�\bibinitperiod},
+      }}%
+    }
+    \strng{namehash}{�1}
+    \strng{fullhash}{�1}
+    \field{labelnamesource}{author}
+    \field{labeltitlesource}{title}
+    \field{howpublished}{\url{https://legalinfo.mn/mn/detail/15589}}
+    \field{title}{Хуулийн этгээдийн улсын
+  бүртгэлийн тухай хууль}
+    \field{year}{2003}
+  \endentry
+
+  \entry{agileManifesto}{misc}{}{}
+    \true{moreauthor}
+    \true{morelabelname}
+    \name{author}{1}{}{%
+      {{hash=BK}{%
+         family={Beck},
+         familyi={B\bibinitperiod},
+         given={Kent},
+         giveni={K\bibinitperiod},
+      }}%
+    }
+    \strng{namehash}{BK+1}
+    \strng{fullhash}{BK+1}
+    \field{labelnamesource}{author}
+    \field{labeltitlesource}{title}
+    \field{title}{Manifesto for Agile Software Development}
+    \verb{url}
+    \verb https://agilemanifesto.org/
+    \endverb
+    \field{year}{2001}
+  \endentry
+
+  \entry{scrumGuide}{misc}{}{}
+    \name{author}{2}{}{%
+      {{hash=SK}{%
+         family={Schwaber},
+         familyi={S\bibinitperiod},
+         given={Ken},
+         giveni={K\bibinitperiod},
+      }}%
+      {{hash=SJ}{%
+         family={Sutherland},
+         familyi={S\bibinitperiod},
+         given={Jeff},
+         giveni={J\bibinitperiod},
+      }}%
+    }
+    \strng{namehash}{SKSJ1}
+    \strng{fullhash}{SKSJ1}
+    \field{labelnamesource}{author}
+    \field{labeltitlesource}{title}
+    \field{title}{The Scrum Guide}
+    \verb{url}
+    \verb https://scrumguides.org/scrum-guide.html
+    \endverb
+    \field{year}{2020}
+  \endentry
+
+  \entry{nextjs}{misc}{}{}
+    \name{author}{1}{}{%
+      {{hash=V}{%
+         family={{Vercel}},
+         familyi={V\bibinitperiod},
+      }}%
+    }
+    \strng{namehash}{V1}
+    \strng{fullhash}{V1}
+    \field{labelnamesource}{author}
+    \field{labeltitlesource}{title}
+    \field{howpublished}{\url{https://nextjs.org/docs}}
+    \field{title}{Next.js Documentation}
+    \field{year}{2026}
+  \endentry
+
+  \entry{vite}{misc}{}{}
+    \name{author}{1}{}{%
+      {{hash=V}{%
+         family={{Vite Team}},
+         familyi={V\bibinitperiod},
+      }}%
+    }
+    \strng{namehash}{V2}
+    \strng{fullhash}{V2}
+    \field{labelnamesource}{author}
+    \field{labeltitlesource}{title}
+    \field{title}{Vite Documentation}
+    \verb{url}
+    \verb https://vite.dev/guide/
+    \endverb
+    \field{year}{2026}
+  \endentry
+
+  \entry{reactRouter}{misc}{}{}
+    \name{author}{1}{}{%
+      {{hash=S}{%
+         family={{Shopify / Remix Team}},
+         familyi={S\bibinitperiod},
+      }}%
+    }
+    \strng{namehash}{S1}
+    \strng{fullhash}{S1}
+    \field{labelnamesource}{author}
+    \field{labeltitlesource}{title}
+    \field{title}{React Router Documentation (framework mode)}
+    \verb{url}
+    \verb https://reactrouter.com/
+    \endverb
+    \field{year}{2026}
+  \endentry
+
+  \entry{nuxt}{misc}{}{}
+    \name{author}{1}{}{%
+      {{hash=N}{%
+         family={{Nuxt Team}},
+         familyi={N\bibinitperiod},
+      }}%
+    }
+    \strng{namehash}{N2}
+    \strng{fullhash}{N2}
+    \field{labelnamesource}{author}
+    \field{labeltitlesource}{title}
+    \field{title}{Nuxt Documentation}
+    \verb{url}
+    \verb https://nuxt.com/docs
+    \endverb
+    \field{year}{2026}
+  \endentry
+
+  \entry{typescript}{misc}{}{}
+    \name{author}{1}{}{%
+      {{hash=M}{%
+         family={{Microsoft}},
+         familyi={M\bibinitperiod},
+      }}%
+    }
+    \strng{namehash}{M2}
+    \strng{fullhash}{M2}
+    \field{labelnamesource}{author}
+    \field{labeltitlesource}{title}
+    \field{howpublished}{\url{https://www.typescriptlang.org/docs}}
+    \field{title}{TypeScript Documentation}
+    \field{year}{2026}
+  \endentry
+
+  \entry{tailwind}{misc}{}{}
+    \name{author}{1}{}{%
+      {{hash=T}{%
+         family={{Tailwind Labs}},
+         familyi={T\bibinitperiod},
+      }}%
+    }
+    \strng{namehash}{T1}
+    \strng{fullhash}{T1}
+    \field{labelnamesource}{author}
+    \field{labeltitlesource}{title}
+    \field{howpublished}{\url{https://tailwindcss.com/docs}}
+    \field{title}{Tailwind CSS Documentation}
+    \field{year}{2026}
+  \endentry
+
+  \entry{postgresql}{misc}{}{}
+    \name{author}{1}{}{%
+      {{hash=T}{%
+         family={{The PostgreSQL Global Development Group}},
+         familyi={T\bibinitperiod},
+      }}%
+    }
+    \strng{namehash}{T3}
+    \strng{fullhash}{T3}
+    \field{labelnamesource}{author}
+    \field{labeltitlesource}{title}
+    \field{howpublished}{\url{https://www.postgresql.org/docs}}
+    \field{title}{PostgreSQL Documentation}
+    \field{year}{2026}
+  \endentry
+
+  \entry{supabase}{misc}{}{}
+    \name{author}{1}{}{%
+      {{hash=S}{%
+         family={{Supabase}},
+         familyi={S\bibinitperiod},
+      }}%
+    }
+    \strng{namehash}{S2}
+    \strng{fullhash}{S2}
+    \field{labelnamesource}{author}
+    \field{labeltitlesource}{title}
+    \field{title}{Supabase Documentation}
+    \verb{url}
+    \verb https://supabase.com/docs
+    \endverb
+    \field{year}{2026}
+  \endentry
+
+  \entry{firebase}{misc}{}{}
+    \name{author}{1}{}{%
+      {{hash=G}{%
+         family={{Google}},
+         familyi={G\bibinitperiod},
+      }}%
+    }
+    \strng{namehash}{G2}
+    \strng{fullhash}{G2}
+    \field{labelnamesource}{author}
+    \field{labeltitlesource}{title}
+    \field{title}{Firebase Documentation}
+    \verb{url}
+    \verb https://firebase.google.com/docs
+    \endverb
+    \field{year}{2026}
+  \endentry
+
+  \entry{prisma}{misc}{}{}
+    \name{author}{1}{}{%
+      {{hash=P}{%
+         family={{Prisma}},
+         familyi={P\bibinitperiod},
+      }}%
+    }
+    \strng{namehash}{P1}
+    \strng{fullhash}{P1}
+    \field{labelnamesource}{author}
+    \field{labeltitlesource}{title}
+    \field{howpublished}{\url{https://www.prisma.io/docs}}
+    \field{title}{Prisma ORM Documentation}
+    \field{year}{2026}
+  \endentry
+
+  \entry{drizzle}{misc}{}{}
+    \name{author}{1}{}{%
+      {{hash=D}{%
+         family={{Drizzle Team}},
+         familyi={D\bibinitperiod},
+      }}%
+    }
+    \strng{namehash}{D2}
+    \strng{fullhash}{D2}
+    \field{labelnamesource}{author}
+    \field{labeltitlesource}{title}
+    \field{title}{Drizzle ORM Documentation}
+    \verb{url}
+    \verb https://orm.drizzle.team/docs/overview
+    \endverb
+    \field{year}{2026}
+  \endentry
+
+  \entry{authjs}{misc}{}{}
+    \name{author}{1}{}{%
+      {{hash=A}{%
+         family={{Auth.js}},
+         familyi={A\bibinitperiod},
+      }}%
+    }
+    \strng{namehash}{A2}
+    \strng{fullhash}{A2}
+    \field{labelnamesource}{author}
+    \field{labeltitlesource}{title}
+    \field{howpublished}{\url{https://authjs.dev}}
+    \field{title}{Auth.js Documentation}
+    \field{year}{2026}
+  \endentry
+
+  \entry{iso25010}{book}{}{}
+    \name{author}{1}{}{%
+      {{hash=I}{%
+         family={{ISO/IEC}},
+         familyi={I\bibinitperiod},
+      }}%
+    }
+    \list{publisher}{1}{%
+      {International Organization for Standardization}%
+    }
+    \strng{namehash}{I4}
+    \strng{fullhash}{I4}
+    \field{labelnamesource}{author}
+    \field{labeltitlesource}{title}
+    \field{title}{ISO/IEC 25010:2023 Systems and software engineering --
+  Systems and software Quality Requirements and Evaluation (SQuaRE) -- Product
+  quality model}
+    \field{year}{2023}
+  \endentry
+
+  \entry{booch2005uml}{book}{}{}
+    \name{author}{3}{}{%
+      {{hash=BG}{%
+         family={Booch},
+         familyi={B\bibinitperiod},
+         given={Grady},
+         giveni={G\bibinitperiod},
+      }}%
+      {{hash=RJ}{%
+         family={Rumbaugh},
+         familyi={R\bibinitperiod},
+         given={James},
+         giveni={J\bibinitperiod},
+      }}%
+      {{hash=JI}{%
+         family={Jacobson},
+         familyi={J\bibinitperiod},
+         given={Ivar},
+         giveni={I\bibinitperiod},
+      }}%
+    }
+    \list{publisher}{1}{%
+      {Addison-Wesley}%
+    }
+    \strng{namehash}{BGRJJI1}
+    \strng{fullhash}{BGRJJI1}
+    \field{labelnamesource}{author}
+    \field{labeltitlesource}{title}
+    \field{edition}{2}
+    \field{title}{The Unified Modeling Language User Guide}
+    \field{year}{2005}
+  \endentry
+
+  \entry{cockburn2000}{book}{}{}
+    \name{author}{1}{}{%
+      {{hash=CA}{%
+         family={Cockburn},
+         familyi={C\bibinitperiod},
+         given={Alistair},
+         giveni={A\bibinitperiod},
+      }}%
+    }
+    \list{publisher}{1}{%
+      {Addison-Wesley}%
+    }
+    \strng{namehash}{CA1}
+    \strng{fullhash}{CA1}
+    \field{labelnamesource}{author}
+    \field{labeltitlesource}{title}
+    \field{title}{Writing Effective Use Cases}
+    \field{year}{2000}
+  \endentry
+
+  \entry{larman2004}{book}{}{}
+    \name{author}{1}{}{%
+      {{hash=LC}{%
+         family={Larman},
+         familyi={L\bibinitperiod},
+         given={Craig},
+         giveni={C\bibinitperiod},
+      }}%
+    }
+    \list{publisher}{1}{%
+      {Prentice Hall}%
+    }
+    \strng{namehash}{LC1}
+    \strng{fullhash}{LC1}
+    \field{labelnamesource}{author}
+    \field{labeltitlesource}{title}
+    \field{edition}{3}
+    \field{title}{Applying UML and Patterns: An Introduction to Object-Oriented
+  Analysis and Design and Iterative Development}
+    \field{year}{2004}
+  \endentry
+
+  \entry{omgUml}{misc}{}{}
+    \name{author}{1}{}{%
+      {{hash=O}{%
+         family={{Object Management Group}},
+         familyi={O\bibinitperiod},
+      }}%
+    }
+    \strng{namehash}{O1}
+    \strng{fullhash}{O1}
+    \field{labelnamesource}{author}
+    \field{labeltitlesource}{title}
+    \field{howpublished}{\url{https://www.omg.org/spec/UML/2.5.1}}
+    \field{title}{OMG Unified Modeling Language (OMG UML), Version 2.5.1}
+    \field{year}{2017}
+  \endentry
+
+  \entry{fowler2003}{book}{}{}
+    \name{author}{1}{}{%
+      {{hash=FM}{%
+         family={Fowler},
+         familyi={F\bibinitperiod},
+         given={Martin},
+         giveni={M\bibinitperiod},
+      }}%
+    }
+    \list{publisher}{1}{%
+      {Addison-Wesley}%
+    }
+    \strng{namehash}{FM1}
+    \strng{fullhash}{FM1}
+    \field{labelnamesource}{author}
+    \field{labeltitlesource}{title}
+    \field{edition}{3}
+    \field{title}{UML Distilled: A Brief Guide to the Standard Object Modeling
+  Language}
+    \field{year}{2003}
+  \endentry
+
+  \entry{bass2012}{book}{}{}
+    \name{author}{3}{}{%
+      {{hash=BL}{%
+         family={Bass},
+         familyi={B\bibinitperiod},
+         given={Len},
+         giveni={L\bibinitperiod},
+      }}%
+      {{hash=CP}{%
+         family={Clements},
+         familyi={C\bibinitperiod},
+         given={Paul},
+         giveni={P\bibinitperiod},
+      }}%
+      {{hash=KR}{%
+         family={Kazman},
+         familyi={K\bibinitperiod},
+         given={Rick},
+         giveni={R\bibinitperiod},
+      }}%
+    }
+    \list{publisher}{1}{%
+      {Addison-Wesley}%
+    }
+    \strng{namehash}{BLCPKR1}
+    \strng{fullhash}{BLCPKR1}
+    \field{labelnamesource}{author}
+    \field{labeltitlesource}{title}
+    \field{edition}{3}
+    \field{title}{Software Architecture in Practice}
+    \field{year}{2012}
+  \endentry
+
+  \entry{jacobson1992}{book}{}{}
+    \name{author}{4}{}{%
+      {{hash=JI}{%
+         family={Jacobson},
+         familyi={J\bibinitperiod},
+         given={Ivar},
+         giveni={I\bibinitperiod},
+      }}%
+      {{hash=CM}{%
+         family={Christerson},
+         familyi={C\bibinitperiod},
+         given={Magnus},
+         giveni={M\bibinitperiod},
+      }}%
+      {{hash=JP}{%
+         family={Jonsson},
+         familyi={J\bibinitperiod},
+         given={Patrik},
+         giveni={P\bibinitperiod},
+      }}%
+      {{hash=OG}{%
+         family={{\"O}vergaard},
+         familyi={{\"O}\bibinitperiod},
+         given={Gunnar},
+         giveni={G\bibinitperiod},
+      }}%
+    }
+    \list{publisher}{1}{%
+      {Addison-Wesley}%
+    }
+    \strng{namehash}{JI+1}
+    \strng{fullhash}{JICMJPOG1}
+    \field{labelnamesource}{author}
+    \field{labeltitlesource}{title}
+    \field{title}{Object-Oriented Software Engineering: A Use Case Driven
+  Approach}
+    \field{year}{1992}
+  \endentry
+
+  \entry{chen1976}{article}{}{}
+    \name{author}{1}{}{%
+      {{hash=CPPS}{%
+         family={Chen},
+         familyi={C\bibinitperiod},
+         given={Peter Pin-Shan},
+         giveni={P\bibinitperiod\bibinitdelim P\bibinithyphendelim
+  S\bibinitperiod},
+      }}%
+    }
+    \strng{namehash}{CPPS1}
+    \strng{fullhash}{CPPS1}
+    \field{labelnamesource}{author}
+    \field{labeltitlesource}{title}
+    \field{number}{1}
+    \field{pages}{9\bibrangedash 36}
+    \field{title}{The Entity-Relationship Model: Toward a Unified View of Data}
+    \field{volume}{1}
+    \field{journaltitle}{ACM Transactions on Database Systems}
+    \field{year}{1976}
+  \endentry
+
+  \entry{myers2011}{book}{}{}
+    \name{author}{3}{}{%
+      {{hash=MGJ}{%
+         family={Myers},
+         familyi={M\bibinitperiod},
+         given={Glenford\bibnamedelima J.},
+         giveni={G\bibinitperiod\bibinitdelim J\bibinitperiod},
+      }}%
+      {{hash=SC}{%
+         family={Sandler},
+         familyi={S\bibinitperiod},
+         given={Corey},
+         giveni={C\bibinitperiod},
+      }}%
+      {{hash=BT}{%
+         family={Badgett},
+         familyi={B\bibinitperiod},
+         given={Tom},
+         giveni={T\bibinitperiod},
+      }}%
+    }
+    \list{publisher}{1}{%
+      {Wiley}%
+    }
+    \strng{namehash}{MGJSCBT1}
+    \strng{fullhash}{MGJSCBT1}
+    \field{labelnamesource}{author}
+    \field{labeltitlesource}{title}
+    \field{edition}{3}
+    \field{title}{The Art of Software Testing}
+    \field{year}{2011}
+  \endentry
+
+  \entry{vitest}{misc}{}{}
+    \name{author}{1}{}{%
+      {{hash=V}{%
+         family={{Vitest}},
+         familyi={V\bibinitperiod},
+      }}%
+    }
+    \strng{namehash}{V3}
+    \strng{fullhash}{V3}
+    \field{labelnamesource}{author}
+    \field{labeltitlesource}{title}
+    \field{howpublished}{\url{https://vitest.dev/guide/}}
+    \field{title}{Vitest: Next Generation Testing Framework}
+    \field{year}{2024}
+  \endentry
+\enddatalist
+\endinput

@@ -1,0 +1,4 @@
+{
+  // Use Command Prompt so npm works without changing the PowerShell script policy.
+  "terminal.integrated.defaultProfile.windows": "Command Prompt"
+}

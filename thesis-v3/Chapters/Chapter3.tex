@@ -1,0 +1,1158 @@
+% Бүлэг 3
+
+\chapter{Ажил олгогч байгууллагыг үнэлэх системийн зохиомж ба хөгжүүлэлт}
+\label{Chapter3}
+
+\paragraph{} Энэ бүлэгт Бүлэг \ref{Chapter2}-ын шинжилгээнд үндэслэн системийн архитектур, зохиомжийн шатны класс болон дарааллын диаграмм, өгөгдлийн сангийн схем, туршилтын загварыг боловсруулав. Дараа нь системийн гол хэсэг болох ажил олгогч байгууллагын оноо тооцох алгоритмыг сервер талд хэрэгжүүлж, нэгжийн тест болон туршилтын өгөгдлөөр шалгав. Эцэст нь сервер талын REST API, түүний нэвтрэлт, мэдээлэл оруулах, агуулгын шүүлтүүр, байгууллагын төлөөлөгч, админы модулиуд, өгөгдлийн сантай холбосон байдал, клиент талын дэлгэцүүд болон гурван түвшний туршилтын үр дүнг тайлбарлав.
+
+%-------------------------------------------------------------------------------
+\section{Системийн архитектурын зохиомж}
+\label{sec:architecture}
+\paragraph{} Программ хангамжийн архитектур гэдэг нь системийн бүрэлдэхүүн хэсгүүд, тэдгээрийн гадаад шинж чанар болон хоорондын харилцааг тодорхойлсон бүтэц юм \cite{bass2012}. Системийг клиент тал, сервер тал, өгөгдлийн сан гэсэн гурван түвшинд (three-tier) хуваан зохион бүтээв. Клиент тал нь хэрэглэгчийн интерфейсийг, сервер тал нь бизнес логик, эрхийн шалгалт, онооны тооцооллыг, өгөгдлийн сан нь мэдээллийг хадгалахыг тус тус хариуцна. Клиент тал сервер талтай зөвхөн REST \cite{fielding2000rest} зарчмаар JSON өгөгдөл солилцох тул хоёр тал бие биеэсээ хамааралгүй хөгжиж, ирээдүйд гар утасны програм нэмэхэд ижил API-г ашиглах боломжтой. Зураг \ref{fig:architecture}-д бүрэлдэхүүн хэсгүүд болон тэдгээрийн харилцааг харуулав.
+
+\begin{sidewaysfigure}
+    \centering
+    \includegraphics[width=\textheight]{Figures/chapter3/architecture.png}
+    \caption{Системийн архитектурын загвар}
+    \label{fig:architecture}
+\end{sidewaysfigure}
+
+\paragraph{Клиент тал:} Клиент тал нь хэрэглэгчтэй шууд харилцах интерфейсийг хариуцах бөгөөд дараах бүрэлдэхүүнээс бүрдэнэ. Үүнд:
+\begin{itemize}
+    \item \textbf{Next.js хуудас} нь хуудсыг сервер дээр үүсгэж (SSR), React бүрэлдэхүүн болон Tailwind CSS-ээр интерфейсийг бүтээнэ. Хуудас бүр шаардлагатай өгөгдлөө REST API-аас уншина;
+    \item \textbf{Server Action} нь маягтын өгөгдлийг хүлээн авч, REST API-ийн тохирох зам руу дамжуулаад, хариуны дагуу хэрэглэгчийг дараагийн хуудас руу шилжүүлнэ;
+    \item \textbf{API клиент} нь нэвтрэх үед олгогдсон JWT токеныг хөтөчийн JavaScript уншиж чадахгүй httpOnly күүкид хадгалж, API руу илгээх хүсэлт бүрт Authorization толгойгоор дамжуулна.
+\end{itemize}
+
+\paragraph{Сервер тал:} Сервер тал нь Spring Boot \cite{springboot} дээр хөгжүүлсэн REST API бөгөөд дараах давхаргуудаас бүрдэнэ. Үүнд:
+\begin{itemize}
+    \item \textbf{Spring Security} нь хүсэлт бүрийн JWT токены гарын үсэг, хүчинтэй хугацааг шалгаж, нийтэд нээлттэй унших хүсэлтээс бусдыг нэвтрэлтгүйгээр хүлээн авахгүй. Мөн зөвхөн клиент талын хаягаас ирсэн хүсэлтийг CORS тохиргоогоор зөвшөөрнө;
+    \item \textbf{Controller} давхарга нь HTTP хүсэлтийг хүлээн авч, JSON өгөгдлийг Java объект болгон тохирох service рүү дамжуулна. Controller нь бизнес логикгүй бөгөөд зөвхөн замыг тодорхойлно;
+    \item \textbf{Service} давхарга нь системийн бизнес логик, эрхийн шалгалт, оролтын шалгалт, гүйлгээг хариуцна. Онооны тооцооллыг ScoreService, түүний ашигладаг AHP, Байесын дундаж, тогтмол жишиг цэгтэй TOPSIS-ийн цэвэр функцууд гүйцэтгэнэ;
+    \item \textbf{Repository} давхарга нь Spring Data JPA \cite{springdatajpa} интерфейсүүдээс бүрдэх бөгөөд Hibernate \cite{hibernate} ашиглан Java объектыг PostgreSQL-ийн хүснэгттэй холбоно.
+\end{itemize}
+
+\paragraph{Өгөгдлийн сан ба файлын сан:} Системийн өгөгдлийг PostgreSQL \cite{postgresql} өгөгдлийн санд хадгалж, хүснэгтийн бүтцийг Flyway \cite{flyway} migration файлаар удирдана. Байгууллагын улсын бүртгэлийн лавлагаа, итгэмжлэл зэрэг баримтыг сервер талын хувийн файлын санд хадгалж, админ шийдвэр гаргасны дараа устгана. Байгууллагын логог нийтийн файлын санд хадгална.
+
+\paragraph{Гадаад үйлчилгээ:} Нэвтрэх кодыг SMS үйлчилгээгээр, байгууллагын албан ёсны и-мэйл хаягийн баталгаажуулах кодыг и-мэйл үйлчилгээгээр илгээнэ.
+
+\paragraph{} Давхаргат архитектурыг сонгосны давуу тал нь давхарга бүр зөвхөн доод давхаргаасаа хамаарах явдал \cite{fowler2003}. Жишээлбэл, онооны алгоритм нь өгөгдлийн сан, HTTP-аас хамааралгүй тул нэгжийн тестээр тусад нь шалгах боломжтой. Харин сул тал нь энгийн унших үйлдэл мөн гурван давхаргаар дамжих нэмэлт код бичих шаардлагатай болдог.
+
+%-------------------------------------------------------------------------------
+\section{Зохиомжийн шатны классын диаграмм}
+\paragraph{} Зохиомжийн шатны класс диаграммыг Бүлэг \ref{Chapter2}-ын шинжилгээний класс диаграмм дээр тулгуурлан, классуудыг хэрэглэгчтэй харьцах (boundary), удирдах (control), өгөгдөл хадгалах (entity) гэсэн гурван төрөлд хуваан боловсруулав \cite{jacobson1992}. Boundary классууд нь туршилтын загварын дэлгэцүүдэд, control классууд нь шинжилгээний шатны үйлдлүүдэд, entity классууд нь өгөгдлийн сангийн хүснэгтүүдэд харгалзана. Entity класс бүр аттрибут, байгуулагч (constructor), аттрибут тус бүрийн get, set үйлдэлтэй. Харин id, createdAt зэрэг өөрчлөгдөх ёсгүй аттрибут зөвхөн get үйлдэлтэй. Зохиомжийн шатны класс диаграмм нь нийт 15 boundary, 11 control, 10 entity буюу 36 классаас бүрдэнэ.
+\begin{itemize}
+    \item Boundary буюу хэрэглэгчтэй харьцах класс
+    \begin{itemize}
+        \item LoginUI -- Утасны дугаар, SMS кодоор нэвтрэх;
+        \item SearchUI -- Байгууллага хайх, шүүх;
+        \item CompanyProfileUI -- Байгууллагын профайл, оноо, үнэлгээ, цалин, ярилцлага харах;
+        \item CompareUI -- Байгууллагуудыг харьцуулах;
+        \item ReviewFormUI -- Байгууллагын үнэлгээ оруулах;
+        \item SalaryFormUI -- Цалин, гэрээний нөхцөл оруулах;
+        \item InterviewFormUI -- Ярилцлагын туршлага оруулах;
+        \item MyContributionsUI -- Өөрийн оруулсан мэдээллийг засах, устгах;
+        \item AccountUI -- Бүртгэлийн мэдээлэл, бүртгэл устгах;
+        \item CompanyRequestUI -- Байгууллага бүртгүүлэх хүсэлт гаргах;
+        \item CompanyDashboardUI -- Байгууллагын мэдээлэл засах, үнэлгээнд хариу бичих;
+        \item AdminRequestsUI -- Байгууллагын хүсэлт шийдвэрлэх;
+        \item AdminModerationUI -- Маргаантай үнэлгээ шалгах;
+        \item AdminUsersUI -- Хэрэглэгчийн эрх хязгаарлах;
+        \item AdminCriteriaUI -- Шалгуурын жин тохируулах.
+    \end{itemize}
+    \item Control буюу удирдах класс
+    \begin{itemize}
+        \item UserController -- Нэвтрэлт, бүртгэл, зохиогчийн түлхүүр үүсгэх;
+        \item CompanyController -- Байгууллага хайх, профайл, харьцуулалт;
+        \item ReviewController -- Үнэлгээ хүлээн авах, засах, маргаантай болгох;
+        \item SalaryReportController -- Цалингийн мэдээлэл, статистик;
+        \item InterviewController -- Ярилцлагын туршлага;
+        \item CompanyResponseController -- Байгууллагын хариу, мэдээлэл засах;
+        \item CompanyRequestController -- Байгууллага бүртгүүлэх хүсэлт, баримт шалгах;
+        \item AdminController -- Хүсэлт, маргаантай үнэлгээ, хэрэглэгч удирдах;
+        \item CriterionController -- AHP жин, нийцлийн харьцаа тооцох;
+        \item ScoreCalculator -- Байесын дундаж, TOPSIS оноо тооцох;
+        \item ContentFilter -- Бичвэрт хувийн мэдээлэл, хориотой үг илрүүлэх.
+    \end{itemize}
+    \item Entity буюу өгөгдөл хадгалах класс
+    \begin{itemize}
+        \item User, Company, Review, ReviewRating, Criterion, SalaryReport, InterviewExperience, CompanyResponse, CompanyRequest, BannedWord.
+    \end{itemize}
+\end{itemize}
+
+\paragraph{} Зураг \ref{fig:design-class}-д классуудын хоорондын холбоог харуулав. Boundary класс бүр нэг control класстай, control класс бүр өөрийн удирдах entity класстай 1 ба 0..* үржвэртэй холбогдоно. Байгууллага олон үнэлгээ, цалингийн мэдээлэл, ярилцлагын туршлагатай, үнэлгээ бүр долоон шалгуурын одтой (ReviewRating), хамгийн ихдээ нэг байгууллагын хариутай байна. ReviewController бичвэрийг ContentFilter-ээр шалгуулах ба ContentFilter нь хориотой үгсийн жагсаалтыг (BannedWord) ашиглана. Нэрээ нууцлах шаардлагын дагуу Review, SalaryReport, InterviewExperience классууд User класстай холбоогүй бөгөөд зөвхөн authorKey аттрибутаар зохиогчийг ялгана.
+
+\begin{sidewaysfigure}
+    \centering
+    \includegraphics[width=\textheight]{Figures/chapter3/design-class.png}
+    \caption{Зохиомжийн шатны класс диаграмм}
+    \label{fig:design-class}
+\end{sidewaysfigure}
+
+%-------------------------------------------------------------------------------
+\section{Зохиомжийн шатны дарааллын диаграмм}
+\paragraph{} Зохиомжийн шатны дарааллын диаграммд шинжилгээний шатных дээр boundary болон entity төрлийн амьдралын шугам нэмэгдэж, мессеж бүр зохиомжийн класс диаграммын үйлдэлтэй харгалзана. Зураг \ref{fig:design-seq-uc04}-д системийн хамгийн чухал юзкейс болох ``Байгууллагыг үнэлж тайлбарлах'' (UC-04)-ын дарааллыг харуулав.
+
+\paragraph{} Хэрэглэгч ReviewFormUI дэлгэцэнд шалгуурын од, давуу ба сул талаа оруулж илгээнэ. ReviewFormUI нь UserController-оор хэрэглэгчийн эрх хаагдаагүйг шалгаж, зохиогчийн түлхүүрийг авна. ReviewController өгөгдлийг шалгаж, жилийн хязгаарыг хянаад, 12 сарын дотор өмнөх үнэлгээтэй бол түүнийг архивлана. Дараа нь ContentFilter бичвэрийг шалгаж, Review объект үүснэ. Зөрчил илэрвэл үнэлгээ маргаантай төлөвтэй болж, хэрэглэгчид ``Админ шалгасны дараа нийтлэгдэнэ'' гэсэн мэдэгдэл очно. Эс бөгөөс үнэлгээ нийтлэгдэж, ScoreCalculator шалгуурын жин болон байгууллагын нийтлэгдсэн үнэлгээнүүдийг уншин, Байесын дундаж, жигнэсэн нормчлол, жишиг цэг хүртэлх зай, ойролцоо байдлыг тооцож, Company объектын оноог шинэчилнэ.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=\textwidth]{Figures/chapter3/design-seq-uc04.png}
+    \caption{Байгууллагыг үнэлж тайлбарлах зохиомжийн дарааллын диаграмм}
+    \label{fig:design-seq-uc04}
+\end{figure}
+
+%-------------------------------------------------------------------------------
+\section{Өгөгдлийн сангийн зохиомж}
+\label{sec:db-design}
+\paragraph{} ER (Entity-Relationship) диаграмм нь системд хадгалагдах объект буюу entity, тэдгээрийн шинж чанар, хоорондын холбоог дүрсэлж, харилцаат өгөгдлийн санг зохион бүтээхэд ашиглагддаг загвар юм \cite{chen1976}. Системийн өгөгдлийн санг PostgreSQL дээр 10 хүснэгтээр зохион байгуулсныг Зураг \ref{fig:erd}-д харуулав. Хүснэгт бүр id үндсэн түлхүүртэй бөгөөд review\_ratings хүснэгт нь review\_id, criterion\_id хоёроос бүрдсэн нийлмэл түлхүүртэй.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=\textwidth]{Figures/chapter3/erd.png}
+    \caption{Системийн өгөгдлийн сангийн ерөнхий схем}
+    \label{fig:erd}
+\end{figure}
+
+\begin{longtable}{|p{4.4cm}|p{10.0cm}|}
+    \caption{Өгөгдлийн сангийн хүснэгтүүд}
+    \label{table:db-tables}\\ \hline
+    \textbf{Хүснэгт} & \textbf{Агуулга} \\ \hline
+    \endfirsthead
+    \hline
+    \textbf{Хүснэгт} & \textbf{Агуулга} \\ \hline
+    \endhead
+    users & Хэрэглэгч. Утасны дугаарыг зөвхөн HMAC хэш (phone\_hash) хэлбэрээр хадгална. role нь USER, COMPANY\_REP, ADMIN утгатай, company\_id нь төлөөлөгчийн төлөөлж буй байгууллага. \\ \hline
+    companies & Байгууллагын профайл. overall\_score, review\_count нь тооцоолсон оноог хадгална. \\ \hline
+    reviews & Байгууллагын үнэлгээ: давуу, сул тал, нэрээ нууцлах эсэх, төлөв (PUBLISHED, DISPUTED, INVALID, ARCHIVED). \\ \hline
+    review\_ratings & Үнэлгээ бүрийн долоон шалгуурын од (1--5). Үнэлгээ ба шалгуурын олон-олон холбоог задлана. \\ \hline
+    criteria & Ш1--Ш7 шалгуур, AHP-аар тооцсон жин, TOPSIS-ийн идеал (5) ба анти-идеал (1) цэг. \\ \hline
+    salary\_reports & Цалин, гэрээний нөхцөл (туршилтын хугацаа, торгуулийн заалт гэх мэт). Үргэлж нэрээ нууцална. \\ \hline
+    interview\_experiences & Ярилцлагын шат, асуулт, хүндийн зэрэг, үр дүн. \\ \hline
+    company\_responses & Байгууллагын төлөөлөгчийн үнэлгээнд бичсэн нээлттэй хариу. Нэг үнэлгээнд хамгийн ихдээ нэг. \\ \hline
+    company\_requests & Байгууллага бүртгүүлэх хүсэлт: лавлагаа, эрх олгосон баримт, албан и-мэйлийн баталгаажуулалт, админы шийдвэр. \\ \hline
+    banned\_words & Агуулгын шүүлтүүрийн хориотой үгсийн жагсаалт. \\ \hline
+\end{longtable}
+
+\paragraph{} Нэрээ нууцлалтыг хангахын тулд reviews, salary\_reports, interview\_experiences хүснэгтүүд users хүснэгттэй гадаад түлхүүрээр холбогдоогүй. Оронд нь $\mathrm{HMAC}(\mathrm{userId}, \mathrm{companyId})$ утгыг author\_key баганад хадгална. Ингэснээр өгөгдлийн сан алдагдсан тохиолдолд мэдээллийг хэн оруулсныг тогтоох боломжгүй, харин системд жилд нэг удаагийн хязгаарыг шалгах, хэрэглэгч өөрийн оруулсан мэдээллийг засах боломж хадгалагдана. Байгууллагын хүсэлтийн баримтын файлыг шийдвэр гарсны дараа устгаж, холбоосыг хоосолно.
+
+%-------------------------------------------------------------------------------
+\section{Хэрэглэгчийн интерфейсийн загвар}
+\label{sec:ui-prototype}
+\paragraph{} Системийн туршилтын загвар (prototype) нь хөгжүүлэлт эхлэхээс өмнө дэлгэцийн бүтэц, хэрэглэгчийн шилжих урсгалыг шалгах зорилготой. Загварыг Figma хэрэгслээр боловсруулсан бөгөөд дэлгэц бүр зохиомжийн класс диаграммын boundary класст харгалзана. Хэрэглэгчийн судалгаанд оролцогчид мэдээллийг хурдан, ойлгомжтой авахыг илүүд үзсэн тул дэлгэцийг энгийн бүтэцтэй, өгөгдлийг түрүүнд харуулахаар зохион бүтээв.
+
+\paragraph{}\textbf{Үндсэн дэлгэцүүд:}
+\begin{enumerate}
+    \item Нүүр хуудас -- Байгууллага, цалин, ярилцлагаар хайх талбар, түгээмэл байгууллагуудын жагсаалт.
+    \begin{figure}[H]
+        \centering
+        \includegraphics[width=0.85\textwidth]{Figures/chapter3/prototype/home.png}
+        \caption{Нүүр хуудас}
+        \label{fig:proto-home}
+    \end{figure}
+    \item Хайлтын үр дүн -- Салбар, байршил, оноогоор шүүх, харьцуулах байгууллага сонгох.
+    \begin{figure}[H]
+        \centering
+        \includegraphics[width=0.85\textwidth]{Figures/chapter3/prototype/search.png}
+        \caption{Хайлтын үр дүн}
+        \label{fig:proto-search}
+    \end{figure}
+    \item Байгууллагын хуудас -- Нийт оноо, Ш1--Ш7 шалгуурын оноо, үнэлгээ, цалингийн муж, ярилцлагын туршлага. 5-аас цөөн мэдээлэлтэй бол тоог харуулахгүй.
+    \begin{figure}[H]
+        \centering
+        \includegraphics[width=0.85\textwidth]{Figures/chapter3/prototype/company.png}
+        \caption{Байгууллагын хуудас}
+        \label{fig:proto-company}
+    \end{figure}
+    \item Нэвтрэх цонх -- Утасны дугаар оруулж, SMS-ээр ирсэн кодоор нэвтрэх.
+    \begin{figure}[H]
+        \centering
+        \includegraphics[width=0.85\textwidth]{Figures/chapter3/prototype/login.png}
+        \caption{Нэвтрэх цонх}
+        \label{fig:proto-login}
+    \end{figure}
+    \item Үнэлгээ оруулах маягт -- Долоон шалгуурыг 1--5 одоор үнэлэх, давуу ба сул тал бичих, нэрээ нууцлах эсэхийг сонгох.
+    \begin{figure}[H]
+        \centering
+        \includegraphics[width=0.85\textwidth]{Figures/chapter3/prototype/review-form.png}
+        \caption{Үнэлгээ оруулах маягт}
+        \label{fig:proto-review}
+    \end{figure}
+    \item Байгууллага бүртгүүлэх хүсэлт -- Улсын бүртгэлийн лавлагаа, эрх олгосон баримт хавсаргах, албан ёсны и-мэйл баталгаажуулах.
+    \begin{figure}[H]
+        \centering
+        \includegraphics[width=0.85\textwidth]{Figures/chapter3/prototype/company-request.png}
+        \caption{Байгууллага бүртгүүлэх хүсэлт}
+        \label{fig:proto-request}
+    \end{figure}
+    \item Байгууллагын самбар -- Байгууллагын мэдээлэл засах, үнэлгээнд хариу бичих.
+    \begin{figure}[H]
+        \centering
+        \includegraphics[width=0.85\textwidth]{Figures/chapter3/prototype/company-dashboard.png}
+        \caption{Байгууллагын самбар}
+        \label{fig:proto-dashboard}
+    \end{figure}
+    \item Админы самбар -- Байгууллагын хүсэлт, маргаантай үнэлгээ, хэрэглэгч, шалгуурын жинг удирдах.
+    \begin{figure}[H]
+        \centering
+        \includegraphics[width=0.85\textwidth]{Figures/chapter3/prototype/admin.png}
+        \caption{Админы самбар}
+        \label{fig:proto-admin}
+    \end{figure}
+\end{enumerate}
+
+%-------------------------------------------------------------------------------
+%-------------------------------------------------------------------------------
+\section{Ажил олгогч байгууллагын үнэлгээний оноо тооцоолох алгоритмын хэрэгжүүлэлт}
+\label{sec:scoring-impl}
+\paragraph{} Agile аргачлалын хоёрдугаар давталтын дагуу системийн хамгийн эрсдэлтэй хэсэг болох онооны алгоритмыг эхэлж хэрэгжүүлэв. Алгоритмыг Java 21 хэлээр бичиж, сервер талын scoring багцад бие даасан модуль болгон байршуулсан. Модуль нь өгөгдлийн сан, сүлжээ зэрэг гадаад хамааралгүй, төлөвгүй цэвэр функцуудаас бүрдэх тул тусад нь туршихад хялбар бөгөөд зохиомжийн класс диаграммын ScoreCalculator, CriterionController классуудын тооцооллын үйлдлийг хэрэгжүүлнэ. Модулийн классуудыг Хүснэгт \ref{table:scoring-files}-д үзүүлэв.
+
+\begin{table}[H]
+    \centering
+    \begin{tabular}{|l|L{10.4cm}|}
+        \hline
+        \textbf{Класс} & \textbf{Агуулга} \\ \hline
+        Ahp & Хос харьцуулалтын матриц шалгах, жин, $\lambda_{max}$, $CI$, $CR$ тооцох \\ \hline
+        BayesianAverage & Байесын дундаж, тэгшитгэлийн хүч $c = 5$ \\ \hline
+        Topsis & Тогтмол жишиг цэгтэй TOPSIS, харьцуулах зорилготой сонгодог TOPSIS, од руу хөрвүүлэх, эрэмбэлэх \\ \hline
+        CompanyScorer & Нэг байгууллагын үнэлгээнээс оноо гаргах бүрэн дамжлага, $k = 5$ босго \\ \hline
+        ScoringTest & 17 нэгжийн тест (сервер талын тестийн хавтсанд) \\ \hline
+    \end{tabular}
+    \caption{Онооны модулийн классууд}
+    \label{table:scoring-files}
+\end{table}
+
+\paragraph{AHP аргаар жин тооцох}
+\paragraph{} Шалгуурын жинг хос харьцуулалтын матрицын хамгийн их хувийн утгад харгалзах хувийн вектороор олно. Хувийн векторыг зэрэгт итерацийн аргаар тооцно. Өөрөөр хэлбэл тэнцүү жингээс эхлэн матрицаар үржүүлж, нийлбэрээр нь хуваах үйлдлийг дараалсан хоёр векторын зөрүү $10^{-12}$-оос бага болох хүртэл давтана. Дараа нь $\lambda_{max}$, $CI$, $CR$-ийг Бүлэг \ref{Chapter1}-д тайлбарласан томьёогоор тооцно. Админ матрицыг өөрчлөхөд validate функц матриц квадрат, диагональ нь 1, бүх элемент эерэг, $a_{ij} a_{ji} = 1$ эсэхийг шалгаж, алдаатай оролтыг тооцоололд оруулахгүй.
+
+\begin{lstlisting}[language=Java, caption={AHP жин ба нийцлийн харьцаа тооцох функц (Ahp.java)}, label={lst:ahp}, basicstyle=\footnotesize\ttfamily]
+public static Result compute(double[][] m) {
+    validate(m);
+    int n = m.length;
+    double[] w = new double[n];
+    Arrays.fill(w, 1.0 / n);
+    for (int iter = 0; iter < 1000; iter++) {
+        double[] next = multiply(m, w);
+        double sum = 0;
+        for (double v : next) sum += v;
+        double diff = 0;
+        for (int i = 0; i < n; i++) {
+            next[i] /= sum;
+            diff = Math.max(diff, Math.abs(next[i] - w[i]));
+        }
+        w = next;
+        if (diff < 1e-12) break;
+    }
+    double[] mw = multiply(m, w);
+    double lambdaMax = 0;
+    for (int i = 0; i < n; i++) lambdaMax += mw[i] / w[i];
+    lambdaMax /= n;
+    double ci = n > 2 ? (lambdaMax - n) / (n - 1) : 0;
+    double ri = RANDOM_INDEX[n - 1];
+    double cr = ri == 0 ? 0 : Math.max(ci / ri, 0);
+    return new Result(w, lambdaMax, ci, cr);
+}
+\end{lstlisting}
+
+\paragraph{} Бүлэг \ref{Chapter1}-д олон улсын судалгаанд тулгуурлан байгуулсан хос харьцуулалтын матрицад функцийг ажиллуулахад $\lambda_{max} = 7.050$, $CR = 0.0064$ гарч, жин (0.201, 0.185, 0.100, 0.113, 0.201, 0.100, 0.100) буюу Бүлэг \ref{Chapter1}-д тооцсон утгатай таарав. Энэ матриц болон жинг Flyway-ийн V2 migration-аар өгөгдлийн сангийн criteria хүснэгтэд анхдагч утга болгон оруулсан.
+
+\paragraph{Байесын дундаж}
+\paragraph{} Шалгуур тус бүрийн дундажийг сайтын дундаж $\mu_j$ болон тэгшитгэлийн хүч $c = 5$-аар тооцно. Үнэлгээгүй байгууллагын хувьд функц сайтын дунджийг буцаана.
+
+\begin{lstlisting}[language=Java, caption={Байесын дундаж (BayesianAverage.java)}, label={lst:bayes}, basicstyle=\footnotesize\ttfamily]
+public static double of(List<? extends Number> ratings,
+                        double siteAverage, double c) {
+    double sum = 0;
+    for (Number r : ratings) sum += r.doubleValue();
+    return (c * siteAverage + sum) / (c + ratings.size());
+}
+\end{lstlisting}
+
+\paragraph{Тогтмол жишиг цэгтэй TOPSIS}
+\paragraph{} Шалгуурын дундаж бүрийг $A^- = 1$, $A^+ = 5$ хязгаараар нормчилж, AHP жингээр үржүүлнэ. Нормчилсны дараа идеал цэг нь $w_j$, анти-идеал цэг нь 0 тул тэдгээр хүртэлх зайг шууд тооцно. Тооцоололд зөвхөн тухайн байгууллагын утга ба жин орох тул нэг байгууллагын оноо бусад байгууллагаас хамаарахгүй.
+
+\begin{lstlisting}[language=Java, caption={Тогтмол жишиг цэгтэй TOPSIS (Topsis.java)}, label={lst:topsis}, basicstyle=\footnotesize\ttfamily]
+public static double fixedReference(double[] values, double[] weights) {
+    if (values.length != weights.length)
+        throw new IllegalArgumentException("Length mismatch");
+    checkWeights(weights);
+    double dPlus = 0, dMinus = 0;
+    for (int j = 0; j < values.length; j++) {
+        double x = Math.min(Math.max(values[j], RATING_MIN), RATING_MAX);
+        double r = (x - RATING_MIN) / (RATING_MAX - RATING_MIN);  // r_ij
+        double v = weights[j] * r;                                 // v_ij
+        dPlus += Math.pow(v - weights[j], 2);   // ideal point:      w_j
+        dMinus += v * v;                         // anti-ideal point: 0
+    }
+    dPlus = Math.sqrt(dPlus);
+    dMinus = Math.sqrt(dMinus);
+    return dPlus + dMinus == 0 ? 0 : dMinus / (dPlus + dMinus);
+}
+
+public static double toStars(double closeness) {
+    return RATING_MIN + (RATING_MAX - RATING_MIN) * closeness;   // 1 + 4C
+}
+\end{lstlisting}
+
+\paragraph{Бүрэн дамжлага}
+\paragraph{} CompanyScorer.score функц дээрх алхмуудыг нэгтгэнэ. Зөвхөн нийтлэгдсэн (PUBLISHED) үнэлгээг тооцож, маргаантай, хүчингүй болон архивласан үнэлгээг оруулахгүй. 5-аас цөөн үнэлгээтэй байгууллагын оноог тооцсон хэдий ч visible утгыг false болгож, вэб хуудсанд ``Мэдээлэл хангалтгүй'' гэж харуулна.
+
+\begin{lstlisting}[language=Java, caption={Байгууллагын оноо тооцох дамжлага (CompanyScorer.java)}, label={lst:company-score}, basicstyle=\footnotesize\ttfamily]
+public static Score score(List<Rated> ratings, double[] siteAverages,
+                          double[] weights, double c) {
+    List<double[]> rows = ratings.stream()
+            .filter(r -> r.status() == ContentStatus.PUBLISHED)
+            .map(Rated::stars).toList();
+    double[] averages = new double[weights.length];
+    for (int j = 0; j < weights.length; j++) {
+        final int col = j;
+        averages[j] = BayesianAverage.of(
+                rows.stream().map(r -> r[col]).toList(), siteAverages[j], c);
+    }
+    double closeness = Topsis.fixedReference(averages, weights);
+    return new Score(rows.size(), rows.size() >= MIN_REVIEWS_TO_SHOW,
+            averages, closeness, Topsis.toStars(closeness));
+}
+\end{lstlisting}
+
+\paragraph{} Нэг байгууллагын оноо тооцоход $R$ үнэлгээ, $n$ шалгуураар нэг удаа гүйх тул тооцооллын төвөгшил $O(Rn)$, TOPSIS алхам $O(n)$ байна. Тогтмол жишиг цэгтэй тул нэг үнэлгээ нийтлэгдэхэд зөвхөн тухайн байгууллагын оноог дахин тооцоход хангалттай. Сонгодог TOPSIS-д идеал цэг өөрчлөгдөж болох тул бүх байгууллагыг дахин тооцох шаардлагатай болдог.
+
+%-------------------------------------------------------------------------------
+\section{Үнэлгээний алгоритмын туршилт ба үр дүнгийн шинжилгээ}
+\label{sec:scoring-test}
+\paragraph{} Нэгжийн тест нь программын хамгийн жижиг бүрэлдэхүүн хэсэг буюу функц, классыг бусад хэсгээс тусгаарлан, мэдэгдэж буй оролтод хүлээгдэж буй гаралт өгч байгаа эсэхийг шалгадаг \cite{myers2011}. Онооны модулийг JUnit 5 тестийн хүрээгээр шалгав \cite{junit5}. Тестүүд нь гараар тооцоолж болох хариутай жишээ болон алгоритмд шаардлагатай шинж чанаруудыг шалгана. Бүх 17 тестийг Хүснэгт \ref{table:unit-tests}-д жагсаав.
+
+\begin{longtable}{|c|L{6.2cm}|L{5.6cm}|c|}
+    \caption{Онооны модулийн нэгжийн тестүүд}
+    \label{table:unit-tests}\\ \hline
+    \textbf{№} & \textbf{Тест} & \textbf{Хүлээгдэж буй үр дүн} & \textbf{Дүн} \\ \hline
+    \endfirsthead
+    \hline
+    \textbf{№} & \textbf{Тест} & \textbf{Хүлээгдэж буй үр дүн} & \textbf{Дүн} \\ \hline
+    \endhead
+    \multicolumn{4}{|l|}{\textbf{AHP}} \\ \hline
+    1 & Төгс нийцтэй матриц, $w = (0.5, 0.3, 0.2)$ & Жинг сэргээнэ, $CR = 0$ & Тэнцсэн \\ \hline
+    2 & Сурах бичгийн $3 \times 3$ жишээ & $w = (0.637, 0.258, 0.105)$, $\lambda_{max} = 3.0385$, $CR = 0.033$ & Тэнцсэн \\ \hline
+    3 & Мөчлөгтэй (A$>$B$>$C$>$A) матриц & Нийцгүй гэж тэмдэглэнэ & Тэнцсэн \\ \hline
+    4 & Олон улсын судалгаанд тулгуурласан $7 \times 7$ матриц & $\lambda_{max} = 7.050$, $CR = 0.0064$, жин 0.201, 0.185, 0.100, 0.113, 0.201, 0.100, 0.100 & Тэнцсэн \\ \hline
+    5 & Урвуу тэгш хэмгүй матриц & Алдаа шиднэ & Тэнцсэн \\ \hline
+    \multicolumn{4}{|l|}{\textbf{Байесын дундаж}} \\ \hline
+    6 & Ганц 5 одтой үнэлгээ, $\mu = 3$ & 3.33 & Тэнцсэн \\ \hline
+    7 & 100 ширхэг 5 одтой үнэлгээ & 4.9-өөс их & Тэнцсэн \\ \hline
+    8 & Үнэлгээгүй байгууллага & Сайтын дундаж & Тэнцсэн \\ \hline
+    \multicolumn{4}{|l|}{\textbf{Тогтмол жишиг цэгтэй TOPSIS}} \\ \hline
+    9 & Бүх шалгуураар 5, 1, 3 & $C = 1$, $0$, $0.5$ & Тэнцсэн \\ \hline
+    10 & Од руу хөрвүүлэх & $C = 0$ үед 1 од, $C = 1$ үед 5 од & Тэнцсэн \\ \hline
+    11 & Ш1 (жин 0.201) ба Ш6 (жин 0.100)-г тус бүр 3-аас 5 болгох & Ш1 өссөн нь өндөр оноотой & Тэнцсэн \\ \hline
+    12 & Нийлбэр нь 1 биш жин & Алдаа шиднэ & Тэнцсэн \\ \hline
+    \multicolumn{4}{|l|}{\textbf{Эрэмбэ солигдох асуудал}} \\ \hline
+    13 & Сонгодог TOPSIS-д гурав дахь байгууллага нэмэх & A$>$B байснаа B$>$A болно & Тэнцсэн \\ \hline
+    14 & Тогтмол жишиг цэгтэй TOPSIS & A $= 0.383$, B $= 0.500$ хэвээр & Тэнцсэн \\ \hline
+    \multicolumn{4}{|l|}{\textbf{Бүрэн дамжлага}} \\ \hline
+    15 & 5-аас цөөн үнэлгээтэй байгууллага & Оноог харуулахгүй & Тэнцсэн \\ \hline
+    16 & 2 төгс үнэлгээ ба 40 ширхэг 4.5 үнэлгээ & 40 үнэлгээтэй нь өндөр оноотой & Тэнцсэн \\ \hline
+    17 & Маргаантай, хүчингүй, архивласан үнэлгээ & Оноонд тооцохгүй & Тэнцсэн \\ \hline
+\end{longtable}
+
+\paragraph{} Тестийг Maven-ий mvnw test командаар ажиллуулахад бүх тест амжилттай тэнцэв (Код \ref{lst:test-output}).
+
+\begin{lstlisting}[caption={Нэгжийн тестийн гаралт (Maven Surefire)}, label={lst:test-output}, numbers=none, basicstyle=\footnotesize\ttfamily]
+[INFO] Tests run: 17, Failures: 0, Errors: 0, Skipped: 0,
+       Time elapsed: 0.223 s -- in mn.review.api.scoring.ScoringTest
+\end{lstlisting}
+
+\paragraph{Туршилтын өгөгдөл}
+\paragraph{} Систем одоогоор бодит хэрэглэгчийн үнэлгээгүй тул алгоритмын зан төлөвийг шалгах зорилгоор өөр өөр шинж чанартай таван байгууллагын нийт 102 үнэлгээ бүхий зохиомол өгөгдөл бэлтгэв (Хүснэгт \ref{table:test-companies}). Үнэлгээ бүрт тогтмол хэлбэлзэл нэмж үүсгэсэн тул туршилтыг давтан гүйцэтгэхэд ижил үр дүн гарна.
+
+\begin{table}[H]
+    \centering
+    \begin{tabular}{|c|c|L{10.2cm}|}
+        \hline
+        \textbf{Байгууллага} & \textbf{Үнэлгээ} & \textbf{Тодорхойлолт} \\ \hline
+        Б1 & 40 & Ихэнх шалгуураар сайн, ажлын ачаалал дунд зэрэг \\ \hline
+        Б2 & 2 & Бүх шалгуураар 5 од, гэхдээ ердөө 2 үнэлгээ \\ \hline
+        Б3 & 25 & Цалин өндөр, гэвч цалингаа хоцроож олгодог, гэрээ, ачаалал, удирдлага муу \\ \hline
+        Б4 & 20 & Бүх шалгуураар дунд зэрэг, тэнцвэртэй \\ \hline
+        Б5 & 15 & Ихэнх шалгуураар муу (2--3 од) \\ \hline
+    \end{tabular}
+    \caption{Туршилтын байгууллагууд}
+    \label{table:test-companies}
+\end{table}
+
+\paragraph{Туршилтын үр дүн}
+\paragraph{} Сайтын дундаж (бүх 102 үнэлгээний) нь Ш1--Ш7 шалгуураар (3.73, 3.70, 3.04, 2.65, 3.04, 3.53, 3.94) гарав. Байесын дундаж нь шалгуурын жингээс хамаарахгүй тул Ш1--Ш7 баганын утгыг тогтмол байлгаж, ойролцоо байдал $C$ болон одыг олон улсын судалгаанд суурилсан AHP жингээр Ahp, Topsis классуудыг ашиглан тооцсон үр дүнг Хүснэгт \ref{table:company-scores}-д үзүүлэв. ``Энгийн'' багана нь жингүй, тэгшитгэлгүй бүх одны дундаж бөгөөд харьцуулах зорилготой.
+
+\begin{table}[H]
+    \centering
+    \footnotesize
+    \setlength{\tabcolsep}{3pt}
+    \begin{tabular}{|c|c|c|c|c|c|c|c|c|c|c|c|c|}
+        \hline
+        \textbf{Байг.} & \textbf{Тоо} & \textbf{Энгийн} & \textbf{Ш1} & \textbf{Ш2} & \textbf{Ш3} & \textbf{Ш4} & \textbf{Ш5} & \textbf{Ш6} & \textbf{Ш7} & $C$ & \textbf{Од} & \textbf{Харуулах} \\ \hline
+        Б1 & 40 & 4.09 & 3.97 & 4.68 & 3.89 & 2.96 & 3.89 & 3.95 & 4.70 & 0.747 & 3.99 & Тийм \\ \hline
+        Б2 & 2 & 5.00 & 4.09 & 4.07 & 3.60 & 3.32 & 3.60 & 3.95 & 4.24 & 0.712 & 3.85 & Үгүй \\ \hline
+        Б3 & 25 & 2.83 & 4.62 & 2.28 & 2.17 & 2.11 & 2.17 & 3.92 & 3.16 & 0.498 & 2.99 & Тийм \\ \hline
+        Б4 & 20 & 3.29 & 3.15 & 3.94 & 3.01 & 2.93 & 3.01 & 3.11 & 3.99 & 0.574 & 3.30 & Тийм \\ \hline
+        Б5 & 15 & 2.29 & 2.43 & 3.17 & 2.26 & 2.16 & 2.26 & 2.38 & 3.24 & 0.395 & 2.58 & Тийм \\ \hline
+    \end{tabular}
+    \caption{Туршилтын байгууллагуудын Байесын дундаж ба оноо}
+    \label{table:company-scores}
+\end{table}
+
+\paragraph{} Үр дүнгээс дараах дүгнэлт гарна. Үүнд:
+\begin{itemize}
+    \item \textbf{Цөөн үнэлгээний хамгаалалт.} Б2-ын энгийн дундаж 5.00 боловч ердөө 2 үнэлгээтэй тул Байесын дундаж түүнийг сайтын дундаж руу татаж, 3.85 од болгосон. Мөн 5-аас цөөн үнэлгээтэй тул оноог хэрэглэгчид харуулахгүй;
+    \item \textbf{Олон шалгуурын тэнцвэр.} Б3 цалингийн түвшингээр (4.62) хамгийн өндөр боловч цалин цагт олгох, гэрээ, ачаалал, удирдлагын шалгуураар муу тул нийт оноо нь 2.99 гарч, тэнцвэртэй Б4-өөс (3.30) доогуур байна. Нэг шалгуурын өндөр үнэлгээ бусад шалгуурын муу байдлыг нөхөж чадахгүй;
+    \item \textbf{Хамгийн сайн ба муу.} Олон шалгуураар тогтвортой сайн Б1 хамгийн өндөр (3.99), олон шалгуураар муу Б5 хамгийн бага (2.58) оноо авсан нь хүлээлттэй нийцэж байна.
+\end{itemize}
+
+\paragraph{Эрэмбэ солигдох асуудлын шалгалт}
+\paragraph{} Хоёр шалгуур, тэнцүү жин (0.5, 0.5)-тэй A $= (3, 2)$, B $= (5, 1)$ байгууллага дээр C $= (2, 5)$ байгууллага нэмэгдэх жишээг Хүснэгт \ref{table:rank-reversal}-д үзүүлэв. Сонгодог TOPSIS-д A, B хоёрын үнэлгээ өөрчлөгдөөгүй боловч C нэмэгдсэний улмаас тэдний эрэмбэ солигдсон. Тогтмол жишиг цэгтэй TOPSIS-д A, B-ийн оноо C байгаа эсэхээс үл хамааран 0.383, 0.500 хэвээр байна.
+
+\begin{table}[H]
+    \centering
+    \begin{tabular}{|l|c|c|c|l|}
+        \hline
+        \textbf{Арга, олонлог} & \textbf{A} & \textbf{B} & \textbf{C} & \textbf{Эрэмбэ} \\ \hline
+        Сонгодог TOPSIS, \{A, B\} & 0.566 & 0.434 & -- & A $>$ B \\ \hline
+        Сонгодог TOPSIS, \{A, B, C\} & 0.277 & 0.400 & 0.600 & C $>$ B $>$ A \\ \hline
+        Тогтмол жишиг цэгтэй TOPSIS & 0.383 & 0.500 & 0.579 & C $>$ B $>$ A \\ \hline
+    \end{tabular}
+    \caption{Эрэмбэ солигдох асуудлын жишээ}
+    \label{table:rank-reversal}
+\end{table}
+
+\paragraph{Жингийн мэдрэмжийн шинжилгээ}
+\paragraph{} Жингийн сонголт эрэмбэд хэр нөлөөлөхийг шалгахын тулд ижил Байесын дундажийг таван өөр жингээр тооцов (Хүснэгт \ref{table:sensitivity}). Үүнд: тэнцүү жин ($1/7$), хэрэглэгчийн судалгааны дунджаас тооцсон AHP жин, олон улсын судалгаанд суурилсан AHP жин (системийн анхдагч жин), түүнээс Ш1 эсвэл Ш5-ын жинг хоёр дахин өсгөж бусдыг нь дахин нормчилсон жин.
+
+\begin{table}[H]
+    \centering
+    \small
+    \begin{tabular}{|L{4.2cm}|c|c|c|c|c|l|}
+        \hline
+        \textbf{Жин} & \textbf{Б1} & \textbf{Б2} & \textbf{Б3} & \textbf{Б4} & \textbf{Б5} & \textbf{Эрэмбэ} \\ \hline
+        Тэнцүү & 3.92 & 3.81 & 2.93 & 3.29 & 2.58 & Б1 $>$ Б2 $>$ Б4 $>$ Б3 $>$ Б5 \\ \hline
+        Хэрэглэгчийн судалгааны AHP & 3.93 & 3.82 & 2.94 & 3.31 & 2.59 & Б1 $>$ Б2 $>$ Б4 $>$ Б3 $>$ Б5 \\ \hline
+        Олон улсын судалгааны AHP & 3.99 & 3.85 & 2.99 & 3.30 & 2.58 & Б1 $>$ Б2 $>$ Б4 $>$ Б3 $>$ Б5 \\ \hline
+        Ш1 (цалин) хоёр дахин & 3.98 & 3.95 & 3.51 & 3.23 & 2.52 & Б1 $>$ Б2 $>$ Б3 $>$ Б4 $>$ Б5 \\ \hline
+        Ш5 (удирдлага) хоёр дахин & 3.95 & 3.74 & 2.70 & 3.17 & 2.45 & Б1 $>$ Б2 $>$ Б4 $>$ Б3 $>$ Б5 \\ \hline
+    \end{tabular}
+    \caption{Жингийн өөр сонголтоор гарсан од ба эрэмбэ}
+    \label{table:sensitivity}
+\end{table}
+
+\paragraph{} Олон улсын судалгаанд суурилсан жин, хэрэглэгчийн судалгааны жин болон тэнцүү жингийн аль алинд нь таван байгууллагын эрэмбэ ижил гарсан бөгөөд од 0.07-оос илүү зөрөөгүй. Энэ нь сонгосон жин нь хэрэглэгчийн судалгааны үр дүнтэй зөрчилдөхгүй гэдгийг харуулж байна. Харин цалингийн жинг хоёр дахин өсгөхөд Б3 нь Б4-ийг гүйцэж түрүүлсэн. Эндээс эрэмбэ жингийн бага өөрчлөлтөд тогтвортой боловч нэг шалгуурт хэт их жин өгөхөд нэг талын сайн байгууллага дээшилдэг нь харагдаж байна. Иймээс жинг эх сурвалжид үндэслэн тогтоох, админ өөрчлөхдөө нийцлийн харьцааг заавал шалгах шаардлагатай.
+
+\paragraph{Гүйцэтгэлийн хурд}
+\paragraph{} Байгууллага бүр 50 үнэлгээтэй 1000 байгууллагын (нийт 50 000 үнэлгээ) оноог CompanyScorer классаар бүхэлд нь дахин тооцоход дунджаар 6.1 мс, $7 \times 7$ матрицаас AHP жинг 1000 удаа тооцоход 2.7 мс зарцуулсан (Java 21, JVM дулаарсны дараах 20 давталтын дундаж). Энэ нь үнэлгээ нийтлэгдэх бүрт оноог шууд дахин тооцоход хангалттай хурдан тул тусгай кэш, арын процесс шаардлагагүй. Бодит хүсэлтийн хугацааны ихэнхийг тооцоолол бус өгөгдлийн сангийн асуулга эзэлнэ.
+
+%-------------------------------------------------------------------------------
+\section{Сервер талын REST API ба үндсэн модулиудын хэрэгжүүлэлт}
+\label{sec:modules}
+\paragraph{} Онооны алгоритмыг шалгасны дараа Agile аргачлалын гурав, дөрөвдүгээр давталтаар системийн үлдсэн модулиудыг хөгжүүлэв. Сервер талыг Java 21, Spring Boot 4.2, Spring Security, Spring Data JPA (Hibernate 7), Flyway технологиор, клиент талыг Next.js 16, React 19, TypeScript, Tailwind CSS 4 технологиор хэрэгжүүлэв. Сервер тал нь 59 Java файл (ойролцоогоор 3 800 мөр), 2 SQL migration файл, 620 мөр тестийн кодоос, клиент тал нь ойролцоогоор 3 200 мөр TypeScript кодоос бүрдэнэ. Сервер талын багцууд болон тэдгээр нь зохиомжийн класс диаграммын аль классыг хэрэгжүүлж байгааг Хүснэгт \ref{table:project-structure}-д үзүүлэв.
+
+\begin{longtable}{|L{3.4cm}|L{5.8cm}|L{4.4cm}|}
+    \caption{Сервер талын багцын бүтэц ба зохиомжийн классын харгалзаа}
+    \label{table:project-structure}\\ \hline
+    \textbf{Багц} & \textbf{Агуулга} & \textbf{Зохиомжийн класс} \\ \hline
+    \endfirsthead
+    \hline
+    \textbf{Багц} & \textbf{Агуулга} & \textbf{Зохиомжийн класс} \\ \hline
+    \endhead
+    web & 7 REST controller: AuthController, PublicController, ContributionController, MeController, BusinessController, AdminController, PublicFileController; хариуны DTO бүтэц & Boundary ба control классын хүсэлт хүлээн авах хэсэг \\ \hline
+    service & AuthService, CompanyService, ContributionService, AccountService, BusinessService, AdminService, ScoreService, ContentFilter, CryptoService, CurrentUserService, RateLimiter, NotificationService, StorageService & Control (UserController, ReviewController, \ldots, ScoreCalculator, ContentFilter) \\ \hline
+    scoring & Ahp, BayesianAverage, Topsis, CompanyScorer (\ref{sec:scoring-impl}-р хэсэг) & ScoreCalculator, CriterionController \\ \hline
+    domain & 10 JPA entity (User, Company, Review, ReviewRating, Criterion, SalaryReport, InterviewExperience, CompanyResponse, CompanyRequest, BannedWord) ба 7 enum & Entity \\ \hline
+    repository & 9 Spring Data JPA Repository интерфейс & Entity-ийн хадгалалт \\ \hline
+    config & Аюулгүй байдал (JWT, CORS), OpenAPI баримт, тохиргооны утга, туршилтын өгөгдөл үүсгэгч & -- \\ \hline
+    common & Алдааны нэгдсэн боловсруулалт, салбар, байршил зэрэг лавлах жагсаалт & -- \\ \hline
+    resources/ db/migration & Flyway: V1 (10 хүснэгт), V2 (шалгуур ба AHP жин) & Өгөгдлийн сангийн схем \\ \hline
+\end{longtable}
+
+\paragraph{} Зохиомжийн control классуудыг хэрэгжүүлэлтэд HTTP хүсэлт хүлээн авах controller болон бизнес логик агуулах service гэсэн хоёр класст хуваасан. Жишээлбэл, зохиомжийн ReviewController нь ContributionController (REST зам) ба ContributionService (логик) болж хэрэгжсэн. Ингэснээр бизнес логикийг HTTP-гүйгээр туршиж, нэг service-ийг хэд хэдэн controller ашиглах боломжтой болсон.
+
+\subsection{REST API}
+\label{sec:rest-api}
+\paragraph{} REST API нь нийт 43 замаас бүрдэх бөгөөд springdoc сангаар OpenAPI 3 \cite{openapi} стандартын баримт бичгийг кодоос автоматаар үүсгэж, /swagger-ui.html хаягт туршиж болохуйц хэлбэрээр нийтэлнэ. Гол замуудыг юзкейстэй харгалзуулан Хүснэгт \ref{table:rest-api}-д үзүүлэв. Эрхийн баганад ``Нийт'' нь нэвтрэлтгүй, ``Хэрэглэгч'' нь нэвтэрсэн дурын хэрэглэгч, ``Төлөөлөгч'' нь COMPANY\_REP, ``Админ'' нь ADMIN эрхийг заана.
+
+{\small
+\begin{longtable}{|L{1.8cm}|L{6.2cm}|L{2.2cm}|L{3.6cm}|}
+    \caption{REST API-ийн гол замууд}
+    \label{table:rest-api}\\ \hline
+    \textbf{Арга} & \textbf{Зам} & \textbf{Эрх} & \textbf{Юзкейс} \\ \hline
+    \endfirsthead
+    \hline
+    \textbf{Арга} & \textbf{Зам} & \textbf{Эрх} & \textbf{Юзкейс} \\ \hline
+    \endhead
+    POST & /api/auth/code & Нийт & Нэвтрэх: SMS код илгээх \\ \hline
+    POST & /api/auth/verify & Нийт & Нэвтрэх: код шалгаж JWT олгох \\ \hline
+    GET & /api/companies (q, industry, location, minScore, sort) & Нийт & UC-01 Хайх, шүүх \\ \hline
+    GET & /api/companies/\{slug\} & Нийт & UC-02 Профайл, оноо \\ \hline
+    GET & /api/companies/\{slug\}/reviews, /salaries, /interviews & Нийт & UC-02 Үнэлгээ, цалин, ярилцлага \\ \hline
+    GET & /api/companies/compare?slugs= & Нийт & UC-03 Харьцуулах \\ \hline
+    POST, PUT & /api/companies/\{slug\}/ reviews[/\{id\}] & Хэрэглэгч & UC-04 Үнэлэх, UC-07 засах \\ \hline
+    POST, PUT & /api/companies/\{slug\}/ salaries[/\{id\}] & Хэрэглэгч & UC-05 Цалин, гэрээ \\ \hline
+    POST, PUT & /api/companies/\{slug\}/ interviews[/\{id\}] & Хэрэглэгч & UC-06 Ярилцлага \\ \hline
+    GET, PATCH & /api/me & Хэрэглэгч & UC-07 Өөрийн мэдээлэл \\ \hline
+    DELETE & /api/me/entries/\{kind\}/\{id\} & Хэрэглэгч & UC-07 Мэдээлэл устгах \\ \hline
+    POST & /api/me/delete/code, /api/me/delete/confirm & Хэрэглэгч & UC-08 Бүртгэл устгах \\ \hline
+    POST & /api/business/requests (multipart) & Хэрэглэгч & UC-09 Бүртгүүлэх хүсэлт \\ \hline
+    POST & /api/business/requests/\{id\}/verify & Хэрэглэгч & UC-09 И-мэйл баталгаажуулах \\ \hline
+    PUT & /api/business/company (multipart) & Төлөөлөгч & UC-10 Мэдээлэл засах \\ \hline
+    PUT, DELETE & /api/business/reviews/\{id\}/response & Төлөөлөгч & UC-11 Хариу бичих \\ \hline
+    POST & /api/admin/requests/\{id\}/decision & Админ & UC-12 Хүсэлт шийдвэрлэх \\ \hline
+    POST & /api/admin/moderation/\{kind\}/\{id\} & Админ & UC-13 Маргаантай мэдээлэл \\ \hline
+    PUT & /api/admin/criteria & Админ & UC-14 Шалгуурын жин \\ \hline
+    POST & /api/admin/users/\{id\}/block & Админ & UC-16 Эрх хязгаарлах \\ \hline
+\end{longtable}
+}
+
+\paragraph{} Бүх алдааг GlobalExceptionHandler класс нэг дор боловсруулж, HTTP төлөвийн код болон \{``error'': мессеж, ``fields'': [алдаатай талбарууд]\} бүтэцтэй JSON хариу буцаана. Ашигласан төлөвийн кодууд дараах байдалтай байна. Үүнд: 400 (оролтын алдаа), 401 (нэвтрээгүй), 403 (эрхгүй эсвэл эрх хаагдсан), 404 (олдсонгүй), 409 (давхардсан), 429 (SMS хэт олон хүссэн). Клиент тал ``fields'' жагсаалтаар маягтын тохирох талбарыг тодруулж, мессежийг хэрэглэгчид шууд харуулна.
+
+\subsection{Нэвтрэлт ба аюулгүй байдлын модуль}
+\paragraph{} Нэвтрэлт хоёр алхамтай. Эхний алхамд хэрэглэгч утасны дугаараа оруулахад AuthService дугаарыг 8 оронтой хэлбэрт оруулж шалгаад, нэг дугаараас цагт 5-аас олон код хүсээгүй эсэхийг хянана. Дараа нь 6 оронтой санамсаргүй код үүсгэж SMS-ээр илгээнэ. Нэг удаагийн кодыг өгөгдлийн санд хадгалахгүй. Харин дугаарын хэш, кодын хэш, хүчинтэй хугацааг (5 минут) серверийн нууц түлхүүрээр гарын үсэг зурсан токенд хийж, клиент тал руу буцаана (Код \ref{lst:request-code}).
+
+\begin{lstlisting}[language=Java, caption={SMS код илгээх (AuthService.java, мессежийн бичвэрийг товчлов)}, label={lst:request-code}, basicstyle=\footnotesize\ttfamily]
+public CodeSent requestCode(String rawPhone) {
+    String phone = CryptoService.normalizePhone(rawPhone);
+    if (phone == null) throw ApiException.bad("...", "phone");
+    String hash = crypto.phoneHash(phone);
+    if (!limiter.allow("sms:" + hash, SMS_PER_HOUR, 3_600_000))  // 5 per hour
+        throw new ApiException(HttpStatus.TOO_MANY_REQUESTS, "...");
+    String code = crypto.randomCode();                             // 6 digits
+    notify.sendSms(phone, "... " + code + " ...");
+    String token = crypto.signToken(Map.of("p", hash,
+            "c", crypto.codeHash(hash, code), "purpose", "login"),
+            CODE_TTL_SECONDS);                                     // 5 minutes
+    return new CodeSent(phone, token, notify.isMock() ? code : null);
+}
+\end{lstlisting}
+
+\paragraph{} Хоёр дахь алхамд verify функц токены гарын үсэг, хугацаа, кодын хэшийг шалгаж, нэг токеныг дахин ашиглахаас сэргийлнэ. Амжилттай бол хэрэглэгчийг утасны дугаарын хэшээр нь хайж, байхгүй бол шинээр үүсгээд, JWT \cite{rfc7519} олгоно (Код \ref{lst:authorize}). JWT-д хэрэглэгчийн id (sub) болон эрх (role) орж, HS256 алгоритмаар серверийн JWT\_SECRET түлхүүрээр гарын үсэг зурагдана. Утасны дугаарыг зөвхөн HMAC-SHA256 хэш болон ``****1234'' гэж харуулах сүүлийн 4 оронгоор хадгална. Админы дугаарыг ADMIN\_PHONES тохиргоонд заана. Хөгжүүлэлтийн горимд SMS илгээхийн оронд кодыг дэлгэц болон серверийн логт харуулдаг хуурмаг (mock) SMS үйлчилгээ ажиллах бөгөөд бодит орчинд SMS\_PROVIDER тохиргоогоор SMS үйлчилгээ үзүүлэгчийн HTTP API руу илгээнэ.
+
+\begin{lstlisting}[language=Java, caption={Код шалгаж JWT олгох (AuthService.java, товчлов)}, label={lst:authorize}, basicstyle=\footnotesize\ttfamily]
+@Transactional
+public SignedIn verify(String rawPhone, String rawCode, String token) {
+    String phone = CryptoService.normalizePhone(rawPhone);
+    String code = rawCode == null ? "" : rawCode.trim();
+    if (phone == null || !code.matches("\\d{6}")) throw invalid;
+    String hash = crypto.phoneHash(phone);
+    Map<String, Object> data = crypto.verifyToken(token);
+    if (data == null || !"login".equals(data.get("purpose"))
+            || !hash.equals(data.get("p"))
+            || !Objects.equals(data.get("c"), crypto.codeHash(hash, code)))
+        throw invalid;
+    if (!limiter.consumeOnce(token, 600_000)) throw invalid;    // single use
+    User user = users.findByPhoneHash(hash).orElseGet(() -> {
+        User u = new User();
+        u.setPhoneHash(hash);
+        u.setPhoneLast4(phone.substring(4));
+        return users.save(u);
+    });
+    if (isAdmin(phone)) user.setRole(Role.ADMIN);
+    return new SignedIn(issue(user), expiresAt(), UserDto.of(user));
+}
+\end{lstlisting}
+
+\paragraph{} Утасны дугаарын хэш, зохиогчийн түлхүүр, нэг удаагийн кодын хэшийг ижил HMAC функцээр, өөр угтвартайгаар тооцно (Код \ref{lst:crypto}). Нууц түлхүүр зөвхөн серверийн HMAC\_SECRET орчны хувьсагчид байх тул өгөгдлийн сан алдагдсан тохиолдолд дугаарыг хэшээс сэргээх, үнэлгээг хэрэглэгчтэй холбох боломжгүй.
+
+\begin{lstlisting}[language=Java, caption={Утасны дугаарын хэш ба зохиогчийн түлхүүр (CryptoService.java)}, label={lst:crypto}, basicstyle=\footnotesize\ttfamily]
+public String hmac(String data) {
+    Mac mac = Mac.getInstance("HmacSHA256");
+    mac.init(new SecretKeySpec(secret, "HmacSHA256"));
+    return HexFormat.of().formatHex(
+            mac.doFinal(data.getBytes(StandardCharsets.UTF_8)));
+}
+public String phoneHash(String phone) { return hmac("phone:" + phone); }
+public String authorKey(UUID userId, UUID companyId) {
+    return hmac("author:" + userId + ":" + companyId);
+}
+\end{lstlisting}
+
+\paragraph{} Хүсэлт бүрийн хамгаалалтыг SecurityConfig класст тодорхойлов (Код \ref{lst:security}). Сервер тал сешн хадгалахгүй (stateless) бөгөөд Spring Security-ийн OAuth 2.0 Resource Server \cite{springsecurity} нь Authorization толгой дахь JWT-ийн гарын үсэг, хугацааг шалгана. Байгууллага хайх, профайл харах зэрэг GET хүсэлт, нэвтрэх замууд нэвтрэлтгүй, бусад бүх зам JWT шаардана. Хүсэлт хөтөчөөс бус Next.js серверээс JWT-тэй ирдэг тул CSRF хамгаалалт шаардлагагүй.
+
+\begin{lstlisting}[language=Java, caption={Хүсэлтийн хамгаалалтын тохиргоо (SecurityConfig.java)}, label={lst:security}, basicstyle=\footnotesize\ttfamily]
+@Bean
+SecurityFilterChain api(HttpSecurity http, AppProperties props) throws Exception {
+    http.csrf(c -> c.disable())
+        .cors(c -> c.configurationSource(cors(props)))
+        .sessionManagement(s -> s.sessionCreationPolicy(STATELESS))
+        .authorizeHttpRequests(a -> a
+            .requestMatchers("/v3/api-docs/**", "/swagger-ui/**").permitAll()
+            .requestMatchers("/api/auth/**").permitAll()
+            .requestMatchers(HttpMethod.GET, "/api/companies/**",
+                    "/api/criteria", "/api/meta", "/files/public/**").permitAll()
+            .anyRequest().authenticated())
+        .oauth2ResourceServer(o -> o.jwt(j -> {}));
+    return http.build();
+}
+\end{lstlisting}
+
+\paragraph{} Эрхийн түвшинг (Хэрэглэгч, Байгууллагын төлөөлөгч, Админ) JWT дахь утгаар бус, CurrentUserService.require функцээр өгөгдлийн сангаас уншиж шалгана. JWT 30 хоног хүчинтэй тул админ хэрэглэгчийн эрхийг хаах эсвэл төлөөлөгчийн эрхийг цуцлахад уг өөрчлөлт хэрэглэгчийн дараагийн хүсэлтээс эхлэн шууд хүчинтэй болох шаардлагатай. Нэвтрээгүй хүсэлтэд 401, эрх хаагдсан эсвэл эрх хүрэлцэхгүй хүсэлтэд 403 хариу буцаана.
+
+\subsection{Мэдээлэл оруулах модуль}
+\paragraph{} Үнэлгээ, цалин, ярилцлагын мэдээллийг ContributionController хүлээн авч, ContributionService-ийн submitReview, submitSalary, submitInterview функцэд дамжуулна. Гурвуулаа ижил дарааллаар ажиллах бөгөөд алхмууд нь дараах байдалтай байна. Үүнд:
+\begin{enumerate}
+    \item хэрэглэгч нэвтэрсэн, эрх нь хаагдаагүйг шалгах;
+    \item байгууллага идэвхтэй эсэхийг шалгах;
+    \item талбаруудыг шалгах;
+    \item зохиогчийн түлхүүр тооцох;
+    \item чөлөөт бичвэрийг агуулгын шүүлтүүрээр шалгах;
+    \item өмнөх 12 сард ижил төрлийн мэдээлэл оруулсан бол түүнийг архивлах;
+    \item шинэ мэдээллийг хадгалах.
+\end{enumerate}
+\paragraph{} Үнэлгээний хувьд дараа нь тухайн байгууллагын оноог дахин тооцно (Код \ref{lst:submit-review}). Функц @Transactional тэмдэглэгээтэй тул архивлах, хадгалах, оноо шинэчлэх үйлдлүүд нэг гүйлгээнд хийгдэж, аль нэг нь амжилтгүй бол бүгд буцаагдана. Шүүлтүүрт баригдсан мэдээлэл DISPUTED төлөвтэй хадгалагдаж, хэрэглэгчид ``админ шалгасны дараа нийтлэгдэнэ'' гэсэн мэдэгдэл харагдана.
+
+\begin{lstlisting}[language=Java, caption={Үнэлгээ хадгалах гол хэсэг (ContributionService.java)}, label={lst:submit-review}, basicstyle=\footnotesize\ttfamily]
+String key = crypto.authorKey(user.getId(), company.getId());
+ContentFilter.Result check =
+        ContentFilter.checkAll(List.of(jobTitle, pros, cons), bannedWords());
+// one entry per company, per year, per type
+reviews.archiveOpen(company.getId(), key, OPEN, since());
+Review review = new Review();
+review.setCompany(company);
+review.setAuthorKey(key);
+// ... job title, pros, cons, anonymity ...
+review.setStatus(check.ok() ? ContentStatus.PUBLISHED : ContentStatus.DISPUTED);
+review.setFlagReason(check.ok() ? null : check.describe());
+for (Criterion c : criteria)                          // 7 review_ratings rows
+    review.getRatings().add(new ReviewRating(review, c, given.get(c.getKey())));
+review = reviews.saveAndFlush(review);
+scores.recalc(company.getId());
+\end{lstlisting}
+
+\paragraph{} Хэрэглэгч ``Миний бүртгэл'' хуудсанд өөрийн оруулсан мэдээллийг харах, засах, устгах, нэрээ нууцлах эсэхийг өөрчлөх боломжтой. Мэдээлэл хэрэглэгчтэй гадаад түлхүүрээр холбогдоогүй тул AccountService нь байгууллага бүрээр authorKey(userId, companyId) утгыг тооцож, тухайн түлхүүртэй мэдээллийг хайж олно. Бүртгэл устгахад хэрэглэгч утасны дугаараа дахин оруулж SMS кодоор баталгаажуулна. Ингэхэд нэрээ харуулсан мэдээлэл нэргүй болж, users хүснэгтийн мөр устгагдана. Харин мэдээлэл нь нэрээ нууцалсан хэлбэрээр статистикт үлдэнэ.
+
+\subsection{Агуулгын шүүлтүүр}
+\paragraph{} ContentFilter классыг сервер талын service багцад хэрэгжүүлэв. Шүүлтүүр нь бичвэрт Хүснэгт \ref{table:filter}-д үзүүлсэн хэв загвар болон админы удирддаг хориотой үгийн жагсаалтын үг байгаа эсэхийг тогтмол илэрхийллээр (regular expression) шалгаж, илэрсэн шалтгаан, хэсгийг буцаана. Шүүлтүүрийг 6 нэгжийн тестээр шалгасан.
+
+\begin{table}[H]
+    \centering
+    \begin{tabular}{|L{3.6cm}|L{6.2cm}|L{4.0cm}|}
+        \hline
+        \textbf{Шалтгаан} & \textbf{Илрүүлэх хэв загвар} & \textbf{Жишээ} \\ \hline
+        Утасны дугаар & 6--9-өөр эхэлсэн 8 оронтой тоо, +976 угтвартай эсвэл угтваргүй, зай, зураастай & 99887766, +976 8811-2233 \\ \hline
+        И-мэйл хаяг & нэр@домэйн.дээд\_домэйн хэлбэр & hr@example.mn \\ \hline
+        Регистрийн дугаар & Кирилл 2 үсэг ба 8 оронтой тоо & УБ99112233 \\ \hline
+        Хориотой үг & Админы нэмсэн үгийн жагсаалт, үгийн эхнээс тааруулна & -- \\ \hline
+    \end{tabular}
+    \caption{Агуулгын шүүлтүүрийн дүрмүүд}
+    \label{table:filter}
+\end{table}
+
+\paragraph{} Байгууллагын төлөөлөгчийн хариуг мөн ижил шүүлтүүрээр шалгана. Гэхдээ хариу нь байгууллагын нэрийн өмнөөс бичигддэг тул зөрчилтэй хариуг маргаантай болгохгүй, шууд татгалзаж, төлөөлөгчид засаж илгээхийг мэдэгдэнэ.
+
+\subsection{Байгууллагын төлөөлөгч ба админы модуль}
+\paragraph{} Байгууллага бүртгүүлэх хүсэлтэд хэрэглэгч улсын бүртгэлийн лавлагаа болон итгэмжлэл эсвэл гүйцэтгэх захирлын иргэний үнэмлэхийн хуулбарыг PDF, JPG, PNG хэлбэрээр (5 МБ хүртэл) multipart хүсэлтээр хавсаргаж, албан ёсны и-мэйл хаягаа оруулна. BusinessService файлыг нийтэд хаалттай санд хадгалж, и-мэйл рүү илгээсэн 6 оронтой кодыг шалгасны дараа хүсэлт PENDING төлөвтэй болно. Лавлагаа 30 хоногоос хуучин, и-мэйл хаяг нь gmail, yahoo зэрэг хувийн домэйнтэй бол хүсэлтийг хүлээн авахгүй.
+
+\paragraph{} Админ хүсэлтийг зөвшөөрөхөд байгууллагыг баталгаажсан болгож, хэрэглэгчийн эрхийг COMPANY\_REP болгох үйлдлүүдийг нэг гүйлгээнд хийнэ. Шийдвэр гарсны дараа хоёр баримтын файлыг сангаас устгаж, хүсэлтийн холбоосыг хоосолно. Баримтыг зөвхөн админ эрхтэй хэрэглэгч /api/admin/requests/\{id\}/files/\{which\} замаар татах ба клиент тал үүнийг /admin/files замаар дамжуулна. Бусад хэрэглэгчид 403 хариу очно.
+
+\paragraph{} Маргаантай мэдээллийг админ нийтлэх, хүчингүй болгох эсвэл хүчингүй болгож зохиогчийн эрхийг хаах гэсэн гурван шийдвэрийн аль нэгийг гаргана. Мэдээлэл хэрэглэгчтэй шууд холбоогүй тул зохиогчийг олохдоо систем бүх хэрэглэгчийн хувьд authorKey(userId, companyId) утгыг тооцож, мэдээллийн author\_key-тэй тулгана (Код \ref{lst:moderate}). Энэ үйлдэл зөвхөн серверийн нууц түлхүүрээр хийгдэх тул өгөгдлийн санг хуулж авсан этгээд давтаж чадахгүй. Хэрэглэгчийн тоо $U$ үед $O(U)$ хэш тооцох бөгөөд энэ нь ховор хийгддэг модерацийн үйлдэлд хангалттай хурдан.
+
+\begin{lstlisting}[language=Java, caption={Маргаантай мэдээллийн зохиогчийг олж эрхийг хаах (AdminService.java)}, label={lst:moderate}, basicstyle=\footnotesize\ttfamily]
+review.setStatus("publish".equals(decision)
+        ? ContentStatus.PUBLISHED : ContentStatus.INVALID);
+if ("block".equals(decision)) {
+    users.findAll().stream()
+        .filter(u -> crypto.authorKey(u.getId(), companyId).equals(authorKey))
+        .findFirst()
+        .ifPresent(author -> author.setBlocked(true));
+}
+if ("review".equals(kind)) {
+    reviews.flush();
+    scores.recalc(companyId);
+}
+\end{lstlisting}
+
+\paragraph{} Шалгуурын жингийн хуудсанд админ $7 \times 7$ хос харьцуулалтын матрицын дээд хагасыг Саатигийн 1--9 хуваариар ($1/9, \ldots, 1, \ldots, 9$) сонгоход доод хагас урвуу утгаар автоматаар бөглөгдөж, шинэ жин болон $CR$ хөтөч дээр шууд тооцогдоно. $CR \ge 0.1$ үед хадгалах товч идэвхгүй болно. Хөтөч дээрх тооцоолол нь зөвхөн хэрэглэгчид урьдчилан харуулах зорилготой бөгөөд хадгалах үед AdminService матрицыг Ahp.compute функцээр дахин шалгаж, нийцтэй бол жинг хадгалан бүх байгууллагын оноог дахин тооцно. Нийцгүй матрицыг клиент талаас шууд API руу илгээсэн тохиолдолд мөн сервер 400 хариу буцаана.
+
+\subsection{Клиент талын хэрэгжүүлэлт}
+\label{sec:client-impl}
+\paragraph{} Клиент талыг Next.js фреймворк дээр TypeScript хэлээр хөгжүүлэв. Эх код web/src хавтаст байрлах бөгөөд 3194 мөр TypeScript кодоос бүрдэнэ. Хавтасны бүтэц дараах байдалтай байна. Үүнд:
+\begin{itemize}
+    \item \textbf{app} -- Хуудас бүр нэг хавтас, нэг page.tsx файлаас бүрдэнэ. Хавтасны нэр хуудасны URL хаяг болно (жишээлбэл, app/companies/[slug]/review/page.tsx нь /companies/\{slug\}/review хаягтай хуудас);
+    \item \textbf{app/actions} -- Маягтын өгөгдлийг REST API руу дамжуулах Server Action функцууд (auth.ts, contribute.ts, account.ts, business.ts, admin.ts);
+    \item \textbf{components} -- Олон хуудсанд давтан ашиглагдах React компонентууд (одоор үнэлэх мөр, маягт, үнэлгээний карт, харьцуулах самбар);
+    \item \textbf{lib} -- REST API клиент (api.ts), нэвтэрсэн хэрэглэгчийг унших функц (session.ts), API-ийн хариуны TypeScript төрлүүд (types.ts), тогтмол утга, форматлах функцууд.
+\end{itemize}
+
+\paragraph{} Клиент тал 14 хуудаснаас бүрдэх бөгөөд хуудас бүр зохиомжийн класс диаграммын boundary класст харгалзана. Хуудас, boundary класс, дуудах REST API болон юзкейсийн харгалзааг Хүснэгт \ref{table:pages}-д үзүүлэв.
+
+{\small
+\begin{longtable}{|L{3.3cm}|L{3.8cm}|L{4.6cm}|L{2.0cm}|}
+    \caption{Клиент талын хуудас ба boundary классын харгалзаа}
+    \label{table:pages}\\ \hline
+    \textbf{Хуудас (URL)} & \textbf{Boundary класс} & \textbf{Дуудах REST API} & \textbf{Юзкейс} \\ \hline
+    \endfirsthead
+    \hline
+    \textbf{Хуудас (URL)} & \textbf{Boundary класс} & \textbf{Дуудах REST API} & \textbf{Юзкейс} \\ \hline
+    \endhead
+    / & SearchUI & GET /api/companies/home & UC-01 \\ \hline
+    /companies & SearchUI & GET /api/companies & UC-01 \\ \hline
+    /companies/\{slug\} & CompanyProfileUI & GET /api/companies/\{slug\}, .../reviews, .../salaries, .../interviews & UC-02 \\ \hline
+    /compare & CompareUI & GET /api/companies/compare & UC-03 \\ \hline
+    /companies/\{slug\}/ review & ReviewFormUI & POST, PUT .../reviews & UC-04, UC-07 \\ \hline
+    /companies/\{slug\}/ salary & SalaryFormUI & POST, PUT .../salaries & UC-05, UC-07 \\ \hline
+    /companies/\{slug\}/ interview & InterviewFormUI & POST, PUT .../interviews & UC-06, UC-07 \\ \hline
+    /add & SearchUI & GET /api/companies & UC-04--06 \\ \hline
+    /login & LoginUI & POST /api/auth/code, /api/auth/verify & Нэвтрэлт \\ \hline
+    /me & MyContributionsUI, AccountUI & GET /api/me, DELETE .../\{id\}, POST /api/me/delete/code, .../confirm & UC-07, UC-08 \\ \hline
+    /business/ register & CompanyRequestUI & GET /api/business/lookup, POST /api/business/requests & UC-09 \\ \hline
+    /business & CompanyDashboardUI & PUT /api/business/company, PUT, DELETE .../response & UC-10, UC-11 \\ \hline
+    /admin & AdminRequestsUI, AdminModerationUI, AdminUsersUI, AdminCriteriaUI & /api/admin/requests, .../moderation, .../users, .../criteria & UC-12, UC-13, UC-14, UC-16 \\ \hline
+    /help & -- & GET /api/criteria & -- \\ \hline
+\end{longtable}
+}
+
+\paragraph{} Хуудас нь Server Component хэлбэрээр сервер дээр ажиллаж, өгөгдлөө REST API-аас уншаад бэлэн HTML-ийг хөтөч рүү илгээнэ. Жишээлбэл, үнэлгээ бичих хуудас (ReviewFormUI) нь байгууллага, нэвтэрсэн хэрэглэгч, засах гэж буй үнэлгээ, шалгуурын жагсаалтыг API-аас уншиж, шалгуур бүрт одоор үнэлэх мөр (StarInput) үүсгэнэ (Код \ref{lst:review-page}). Шалгуурын жагсаалтыг кодод бичилгүй API-аас уншдаг тул админ шалгуурын нэрийг өөрчлөхөд маягт автоматаар шинэчлэгдэнэ.
+
+\begin{lstlisting}[language=TypeScript, caption={Үнэлгээ бичих хуудас (app/companies/\{slug\}/review/page.tsx, бичвэрийг товчлов)}, label={lst:review-page}, basicstyle=\footnotesize\ttfamily]
+export default async function ReviewFormPage({ params, searchParams }) {
+  const [{ slug }, { edit }] = await Promise.all([params, searchParams]);
+  const { company, user, existing, criteria } = await reviewContext(slug, edit);
+  const stars = new Map(existing?.ratings.map((r) => [r.criterion.key, r.stars]));
+  return (
+    <ActionForm action={submitReview}>
+      <input type="hidden" name="slug" value={company.slug} />
+      {existing && <input type="hidden" name="editId" value={existing.id} />}
+      {criteria.map((c) => (
+        <StarInput key={c.id} name={`c_${c.key}`} label={c.name}
+                   defaultValue={stars.get(c.key) ?? 0} />
+      ))}
+      <input id="jobTitle" name="jobTitle" required maxLength={80} />
+      <textarea id="pros" name="pros" required minLength={10} maxLength={3000} />
+      <textarea id="cons" name="cons" required minLength={10} maxLength={3000} />
+      <AnonymityChoice defaultAnonymous={existing?.isAnonymous ?? true} />
+      <SubmitButton>...</SubmitButton>
+    </ActionForm>
+  );
+}
+\end{lstlisting}
+
+\paragraph{} Хэрэглэгч ``Илгээх'' товч дарахад маягтын өгөгдөл Server Action функц руу очно. submitReview функц нь c\_ угтвартай талбаруудаас шалгуурын одыг цуглуулж, JSON бие үүсгэнэ. Дараа нь шинэ үнэлгээ бол POST, засвар бол PUT хүсэлтээр REST API руу илгээнэ (Код \ref{lst:submit-action}). API алдаа буцаавал алдааны мессеж болон буруу талбаруудын нэрийг маягтад буцааж харуулна. Амжилттай бол байгууллагын хуудсыг дахин үүсгэж (revalidatePath), хэрэглэгчийг тухайн хуудас руу шилжүүлнэ.
+
+\begin{lstlisting}[language=TypeScript, caption={Үнэлгээ илгээх Server Action (app/actions/contribute.ts, товчлов)}, label={lst:submit-action}, basicstyle=\footnotesize\ttfamily]
+"use server";
+async function submit(form: FormData, kind: string, tab: string, body: unknown) {
+  const slug = str(form, "slug");
+  const editId = str(form, "editId");
+  let saved: Saved;
+  try {
+    const path = `/api/companies/${slug}/${kind}` + (editId ? `/${editId}` : "");
+    saved = await api<Saved>(path, { method: editId ? "PUT" : "POST", json: body });
+  } catch (e) {
+    if (e instanceof ApiError) return { error: e.message, fields: e.fields };
+    throw e;
+  }
+  revalidatePath(`/companies/${slug}`);
+  redirect(`/companies/${slug}?tab=${tab}&msg=${saved.message}`);
+}
+
+export async function submitReview(_: FormState, form: FormData) {
+  const ratings: Record<string, number> = {};
+  form.forEach((v, k) => {
+    if (k.startsWith("c_") && String(v) !== "") ratings[k.slice(2)] = Number(v);
+  });
+  return submit(form, "reviews", "reviews", {
+    ratings, jobTitle: str(form, "jobTitle"),
+    employmentStatus: str(form, "employmentStatus") || null,
+    pros: str(form, "pros"), cons: str(form, "cons"),
+    anonymous: str(form, "anonymous") !== "no" });
+}
+\end{lstlisting}
+
+\paragraph{} Одоор үнэлэх мөр (StarInput) нь ``use client'' заалттай, хөтөч дээр ажилладаг 10 компонентын нэг. Хулганаар заах, дарах үед одны өнгө шууд өөрчлөгдөж, сонгосон утга нуугдмал талбарт хадгалагдана. Компонент нь role=``radiogroup'', aria-label шинжээр дэлгэц уншигчид ойлгомжтой байхаар хийгдсэн. Харин Server Action болон хуудсууд сервер дээр ажилладаг тул бизнес логик, эрхийн шалгалт хөтөч рүү ил гарахгүй.
+
+\paragraph{} REST API-тай харилцах бүх хүсэлт нэг api функцээр дамжина (Код \ref{lst:api-client}). Функц күүки дэх JWT-г Authorization толгойд нэмж, амжилтгүй хариуг ApiError болгон шиднэ. Ингэснээр сервер талын монгол хэлээрх алдааны мессеж маягтын харгалзах талбарын дэргэд харагдана.
+
+\begin{lstlisting}[language=TypeScript, caption={REST API дуудах функц (web/src/lib/api.ts, товчлов)}, label={lst:api-client}, basicstyle=\footnotesize\ttfamily]
+export async function api<T>(path: string, init: Init = {}): Promise<T> {
+  const token = init.token === undefined ? await sessionToken() : init.token;
+  const headers: Record<string, string> = {};
+  if (token) headers.Authorization = `Bearer ${token}`;
+  let body: BodyInit | undefined;
+  if (init.form) body = init.form;                       // multipart
+  else if (init.json !== undefined) {
+    headers["Content-Type"] = "application/json";
+    body = JSON.stringify(init.json);
+  }
+  const res = await fetch(`${API_URL}${path}`, {
+    method: init.method ?? (body ? "POST" : "GET"),
+    headers, body, cache: "no-store" });
+  const data = res.status === 204 ? undefined : await res.json();
+  if (!res.ok) throw new ApiError(res.status, data?.error, data?.fields ?? []);
+  return data as T;
+}
+\end{lstlisting}
+
+\paragraph{} Нэвтрэх хуудас хоёр алхамтай. Эхний алхамд утасны дугаарыг /api/auth/code руу илгээж SMS код хүснэ. Хоёр дахь алхамд кодыг /api/auth/verify руу илгээж, буцаж ирсэн JWT-г Server Action нь httpOnly, SameSite=Lax, бодит орчинд Secure шинжтэй ``session'' күүкид хадгална (Код \ref{lst:login-cookie}). Хөтөч дээр ажиллах JavaScript энэ күүкийг уншиж чадахгүй тул сайтад хорт скрипт (XSS) оруулсан тохиолдолд токеныг хулгайлах боломжгүй. Мөн REST API-г зөвхөн Next.js сервер дуудах тул API-ийн хаяг хэрэглэгчийн хөтөчид ил гарахгүй. Нэвтрэлт шаардлагатай хуудас бүр requireUser, requireRole функцээр хэрэглэгчийн эрхийг шалгаж, эрхгүй бол нэвтрэх хуудас руу шилжүүлнэ. Эрхийн эцсийн шалгалтыг REST API давхар хийдэг.
+
+\begin{lstlisting}[language=TypeScript, caption={Кодыг шалгаж JWT-г күүкид хадгалах (app/actions/auth.ts)}, label={lst:login-cookie}, basicstyle=\footnotesize\ttfamily]
+async function verifyCode(state: LoginState, code: string): Promise<LoginState> {
+  let signed: { accessToken: string; expiresAt: string };
+  try {
+    signed = await api("/api/auth/verify",
+      { json: { phone: state.phone, code, token: state.token }, token: null });
+  } catch (e) {
+    if (e instanceof ApiError) return { ...state, error: e.message };
+    throw e;
+  }
+  (await cookies()).set(SESSION_COOKIE, signed.accessToken, {
+    httpOnly: true,
+    sameSite: "lax",
+    secure: process.env.NODE_ENV === "production",
+    path: "/",
+    expires: new Date(signed.expiresAt),
+  });
+  redirect(safeNext(state.next));
+}
+\end{lstlisting}
+
+\paragraph{} Клиент талын кодын чанарыг TypeScript-ийн төрлийн шалгалт (tsc --noEmit), ESLint болон үйлдвэрийн хувилбарын бүтээлт (next build) гэсэн гурван шалгалтаар баталгаажуулав. Гурван шалгалт алдаагүй дуусч, 16 маршрут амжилттай бүтээгдэв. Клиент талын ажиллагааг \ref{sec:functional-test}-р хэсгийн хөтөч дээрх функцийн туршилтаар шалгав.
+
+%-------------------------------------------------------------------------------
+\section{Өгөгдлийн сантай холбосон байдал}
+\label{sec:db-impl}
+\paragraph{} Хөгжүүлэлтийн үед PostgreSQL 18 өгөгдлийн санг embedded-postgres багцаар төслийн хавтас дотор ажиллуулсан (npm run db). Ингэснээр компьютерт PostgreSQL суулгах шаардлагагүй, бодит орчны PostgreSQL-тэй ижил SQL хэл, өгөгдлийн төрөл ашиглагдана. Сервер тал өгөгдлийн сантай холбогдох хаягийг DATABASE\_URL орчны хувьсагчаас уншина.
+
+\paragraph{} \ref{sec:db-design}-р хэсэгт зохиомжилсон 10 хүснэгтийг Flyway-ийн V1\_\_schema.sql migration файлд SQL хэлээр тодорхойлов. Төлөв, эрх зэрэг жагсаалт утгыг VARCHAR төрлөөр хадгалж, зөвшөөрөгдөх утгыг CHECK хязгаарлалтаар өгөгдлийн сангийн түвшинд шалгана. Жишээ болгож reviews болон review\_ratings хүснэгтийг Код \ref{lst:sql-review}-д үзүүлэв. reviews хүснэгт нь users хүснэгттэй холбоогүй, зөвхөн author\_key баганатай бөгөөд байгууллагын нийтлэгдсэн үнэлгээг хурдан шүүх (company\_id, status) болон зохиогчийн мэдээллийг хайх (author\_key) индекстэй.
+
+\begin{lstlisting}[language=SQL, caption={reviews ба review\_ratings хүснэгт (V1\_\_schema.sql)}, label={lst:sql-review}, basicstyle=\footnotesize\ttfamily]
+CREATE TABLE reviews (
+  id                UUID PRIMARY KEY DEFAULT gen_random_uuid(),
+  company_id        UUID NOT NULL REFERENCES companies (id) ON DELETE CASCADE,
+  author_key        TEXT NOT NULL,
+  job_title         TEXT NOT NULL,
+  employment_status VARCHAR(16) NOT NULL
+                    CHECK (employment_status IN ('CURRENT', 'FORMER')),
+  pros              TEXT NOT NULL,
+  cons              TEXT NOT NULL,
+  is_anonymous      BOOLEAN NOT NULL DEFAULT TRUE,
+  author_name       TEXT,
+  status            VARCHAR(16) NOT NULL DEFAULT 'PUBLISHED' CHECK (status
+                    IN ('PUBLISHED', 'DISPUTED', 'INVALID', 'ARCHIVED')),
+  flag_reason       TEXT,
+  created_at        TIMESTAMPTZ NOT NULL DEFAULT CURRENT_TIMESTAMP,
+  updated_at        TIMESTAMPTZ NOT NULL DEFAULT CURRENT_TIMESTAMP
+);
+CREATE TABLE review_ratings (
+  review_id    UUID NOT NULL REFERENCES reviews (id) ON DELETE CASCADE,
+  criterion_id UUID NOT NULL REFERENCES criteria (id) ON DELETE CASCADE,
+  stars        INTEGER NOT NULL CHECK (stars BETWEEN 1 AND 5),
+  PRIMARY KEY (review_id, criterion_id)
+);
+CREATE INDEX reviews_company_status_idx ON reviews (company_id, status);
+CREATE INDEX reviews_author_key_idx ON reviews (author_key);
+\end{lstlisting}
+
+\paragraph{} Хүснэгт бүрт харгалзах JPA entity классыг domain багцад тодорхойлов (Код \ref{lst:entity-review}). Сервер асахад Hibernate entity болон хүснэгтийн бүтэц таарч байгааг шалгах (ddl-auto=validate) тул migration болон Java кодын зөрүүг эхэнд нь илрүүлнэ. Getter, setter аргуудыг Lombok сангаар хөрвүүлэх үед үүсгэнэ.
+
+\begin{lstlisting}[language=Java, caption={Review entity (domain/Review.java)}, label={lst:entity-review}, basicstyle=\footnotesize\ttfamily]
+@Entity
+@Table(name = "reviews")
+@Getter @Setter
+public class Review {
+    @Id @GeneratedValue(strategy = GenerationType.UUID)
+    private UUID id;
+    @ManyToOne(fetch = FetchType.LAZY, optional = false)
+    @JoinColumn(name = "company_id")
+    private Company company;
+    private String authorKey;          // HMAC(user_id, company_id)
+    private String jobTitle;
+    @Enumerated(EnumType.STRING)
+    private EmploymentStatus employmentStatus;
+    private String pros;
+    private String cons;
+    private boolean isAnonymous = true;
+    private String authorName;
+    @Enumerated(EnumType.STRING)
+    private ContentStatus status = ContentStatus.PUBLISHED;
+    private String flagReason;
+    @CreationTimestamp @Column(updatable = false)
+    private Instant createdAt;
+    @OneToMany(mappedBy = "review", cascade = CascadeType.ALL,
+               orphanRemoval = true)
+    private List<ReviewRating> ratings = new ArrayList<>();
+    @OneToOne(mappedBy = "review", fetch = FetchType.LAZY)
+    private CompanyResponse response;
+}
+\end{lstlisting}
+
+\paragraph{} Өгөгдөлд Repository интерфейсээр хандана. Spring Data JPA энгийн асуулгыг аргын нэрээс (жишээлбэл findByCompanyIdAndStatus) автоматаар үүсгэх ба нэгтгэсэн болон бөөнөөр өөрчлөх асуулгыг @Query тэмдэглэгээгээр JPQL хэлээр бичив (Код \ref{lst:repository}). siteAverages асуулга бүх нийтлэгдсэн үнэлгээний шалгуур тус бүрийн дундажийг GROUP BY-аар тооцож Байесын дунджийн $\mu_j$ болгоно. archiveOpen асуулга сүүлийн 12 сарын нээлттэй үнэлгээг нэг UPDATE командаар архивлана.
+
+\begin{lstlisting}[language=Java, caption={Үнэлгээний Repository-ийн нэгтгэсэн асуулгууд (ReviewRepository.java, багцын нэр, @Param тэмдэглэгээг товчлов)}, label={lst:repository}, basicstyle=\footnotesize\ttfamily]
+@Query("select rr.criterion.id, avg(rr.stars) from ReviewRating rr "
+     + "where rr.review.status = ContentStatus.PUBLISHED "
+     + "group by rr.criterion.id")
+List<Object[]> siteAverages();
+
+@Modifying
+@Query("update Review r set r.status = ContentStatus.ARCHIVED "
+     + "where r.company.id = :companyId and r.authorKey = :key "
+     + "and r.status in :open and r.createdAt >= :since")
+int archiveOpen(UUID companyId, String key,
+                Collection<ContentStatus> open, Instant since);
+\end{lstlisting}
+
+\paragraph{} \ref{sec:scoring-impl}-р хэсгийн онооны модуль нь өгөгдлийн сангаас хамааралгүй тул түүнийг өгөгдлийн сантай ScoreService класс холбоно (Код \ref{lst:recalc}). recalc функц тухайн байгууллагын нийтлэгдсэн үнэлгээг уншиж, CompanyScorer.score функцээр оноог тооцоод companies хүснэгтийн overall\_score, review\_count баганыг шинэчилнэ. 5-аас цөөн үнэлгээтэй бол overall\_score нь NULL байна. Шалгуурын жин өөрчлөгдөхөд recalcAll функц сайтын дунджийг нэг удаа уншаад бүх байгууллагад ижил үйлдлийг давтана. Entity нь гүйлгээний хүрээнд удирдагдах тул талбарыг өөрчлөхөд Hibernate гүйлгээ дуусахад UPDATE командыг автоматаар илгээнэ.
+
+\begin{lstlisting}[language=Java, caption={Онооны модулийг өгөгдлийн сантай холбох (ScoreService.java)}, label={lst:recalc}, basicstyle=\footnotesize\ttfamily]
+@Transactional
+public void recalc(UUID companyId) {
+    Breakdown b = breakdown(companyId);   // reads reviews, calls CompanyScorer
+    Company c = companies.findById(companyId).orElseThrow();
+    c.setReviewCount(b.reviewCount());
+    c.setOverallScore(b.stars());         // null when fewer than 5 reviews
+}
+
+@Transactional
+public int recalcAll() {
+    List<Criterion> list = criteria();
+    double[] site = siteAverages(list);
+    List<Company> all = companies.findAll();
+    for (Company c : all) {
+        Breakdown b = breakdown(c.getId(), list, site);
+        c.setReviewCount(b.reviewCount());
+        c.setOverallScore(b.stars());
+    }
+    return all.size();
+}
+\end{lstlisting}
+
+\paragraph{} Цалингийн статистикийг salaryStats функц албан тушаалын ангилал тус бүрээр бүлэглэж, хамгийн бага, медиан, хамгийн их утгыг тооцно. Ангилалд 5-аас цөөн мэдээлэл байвал тоон утгыг API-ийн хариунд оруулахгүй тул ($k = 5$) хөтөч рүү мөн илгээгдэхгүй. Хоёр ба түүнээс дээш хүснэгтийг өөрчлөх үйлдлүүдийг (үнэлгээ хадгалах, хүсэлт зөвшөөрөх, шалгуурын жин хадгалах) @Transactional тэмдэглэгээтэй service функцэд хийсэн. Системийн үндсэн үйлдлүүд аль хүснэгтэд хандахыг Хүснэгт \ref{table:db-ops}-д нэгтгэв.
+
+\begin{longtable}{|L{4.6cm}|L{5.4cm}|L{4.4cm}|}
+    \caption{Үндсэн үйлдлүүдийн өгөгдлийн сангийн хандалт}
+    \label{table:db-ops}\\ \hline
+    \textbf{Үйлдэл} & \textbf{Унших} & \textbf{Бичих} \\ \hline
+    \endfirsthead
+    \hline
+    \textbf{Үйлдэл} & \textbf{Унших} & \textbf{Бичих} \\ \hline
+    \endhead
+    Нэвтрэх & users (phone\_hash) & users \\ \hline
+    Байгууллага хайх & companies & -- \\ \hline
+    Байгууллагын хуудас & companies, reviews, review\_ratings, criteria, salary\_reports, interview\_experiences, company\_responses & -- \\ \hline
+    Үнэлгээ оруулах & companies, criteria, banned\_words, reviews & reviews, review\_ratings, companies \\ \hline
+    Цалин, ярилцлага оруулах & companies, banned\_words & salary\_reports, interview\_experiences \\ \hline
+    Бүртгүүлэх хүсэлт & companies & company\_requests \\ \hline
+    Хүсэлт шийдвэрлэх & company\_requests & companies, users, company\_requests \\ \hline
+    Хариу бичих & reviews, banned\_words & company\_responses \\ \hline
+    Маргаантай мэдээлэл & reviews, salary\_reports, interview\_experiences, users & тухайн хүснэгт, users, companies \\ \hline
+    Шалгуурын жин & criteria, reviews, review\_ratings & criteria, companies \\ \hline
+    Бүртгэл устгах & users, reviews & reviews, users \\ \hline
+\end{longtable}
+
+\paragraph{} Системийг турших, үзүүлэх зорилгоор DemoSeeder класс өгөгдлийн сан хоосон үед 12 зохиомол байгууллага, 121 үнэлгээ (847 шалгуурын од), 110 цалингийн мэдээлэл, 31 ярилцлагын туршлага, 2 байгууллагын хариу, 10 хориотой үг бүхий туршилтын өгөгдөл үүсгэнэ. Шалгуурын жинг V2 migration-аас авч, бүх байгууллагын оноог recalcAll функцээр тооцно. Байгууллагуудын 3 нь 2--4 үнэлгээтэй тул оноо нь харагдахгүй. Бодит орчинд SEED\_DEMO=false тохиргоогоор туршилтын өгөгдлийг идэвхгүй болгоно.
+
+%-------------------------------------------------------------------------------
+\section{Ажиллаж буй системийн дэлгэцүүд}
+\label{sec:live-screens}
+\paragraph{} Клиент талын дэлгэцүүдийг сервер талын REST API туршилтын өгөгдөлтэй ажиллаж байх үед авч, \ref{sec:functional-test}-р хэсгийн функцийн туршилтын явцад хадгалав. Интерфейс нь \ref{sec:ui-prototype}-р хэсгийн загварын бүтцийг дагасан бөгөөд мэдээллийг түрүүнд харуулах, нэмэлт чимэглэлгүй энгийн загвартай.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.85\textwidth]{Figures/chapter3/live/live-search.png}
+    \caption{Байгууллагыг нэрээр хайсан үр дүн, салбар, байршил, оноогоор шүүх хэсэг}
+    \label{fig:live-search}
+\end{figure}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.75\textwidth]{Figures/chapter3/live/live-company.png}
+    \caption{Байгууллагын хуудас: нийт оноо, Ш1--Ш7 шалгуурын Байесын дундаж, үнэлгээнүүд}
+    \label{fig:live-company}
+\end{figure}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.85\textwidth]{Figures/chapter3/live/live-salaries.png}
+    \caption{Цалингийн таб: 5-аас цөөн мэдээлэлтэй ангилалд ``Мэдээлэл хангалтгүй'' гэж харуулна}
+    \label{fig:live-salaries}
+\end{figure}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.85\textwidth]{Figures/chapter3/live/live-compare.png}
+    \caption{Гурван байгууллагыг шалгуур тус бүрээр харьцуулсан дэлгэц}
+    \label{fig:live-compare}
+\end{figure}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.75\textwidth]{Figures/chapter3/live/live-review-form.png}
+    \caption{Үнэлгээ оруулах маягт: долоон шалгуурын од, давуу ба сул тал, нэрээ нууцлах сонголт}
+    \label{fig:live-review}
+\end{figure}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.75\textwidth]{Figures/chapter3/live/live-me.png}
+    \caption{``Миний бүртгэл'' хуудас: өөрийн оруулсан мэдээллийг засах, устгах, бүртгэл устгах}
+    \label{fig:live-me}
+\end{figure}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.85\textwidth]{Figures/chapter3/live/live-dashboard.png}
+    \caption{Байгууллагын төлөөлөгчийн самбар: үнэлгээнд хариу бичих, байгууллагын мэдээлэл засах}
+    \label{fig:live-dashboard}
+\end{figure}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.85\textwidth]{Figures/chapter3/live/live-admin-requests.png}
+    \caption{Админы самбар: байгууллага бүртгүүлэх хүсэлт ба хавсаргасан баримт}
+    \label{fig:live-admin-requests}
+\end{figure}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.85\textwidth]{Figures/chapter3/live/live-admin-moderation.png}
+    \caption{Админы самбар: шүүлтүүрт баригдсан маргаантай үнэлгээ ба шалтгаан}
+    \label{fig:live-admin-moderation}
+\end{figure}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.85\textwidth]{Figures/chapter3/live/live-admin-criteria.png}
+    \caption{Админы самбар: AHP хос харьцуулалтын матриц, нийцгүй ($CR \ge 0.1$) үед хадгалах боломжгүй}
+    \label{fig:live-admin-criteria}
+\end{figure}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.32\textwidth]{Figures/chapter3/live/live-mobile.png}
+    \caption{Байгууллагын хуудас гар утасны дэлгэцэд}
+    \label{fig:live-mobile}
+\end{figure}
+
+
+%-------------------------------------------------------------------------------
+\section{Системийн функцийн туршилт}
+\label{sec:functional-test}
+\paragraph{} Функцийн туршилт нь системийн дотоод бүтцийг харгалзахгүйгээр, шаардлагад заасан функц бүр зөв ажиллаж байгааг хэрэглэгчийн түвшнээс шалгадаг хар хайрцгийн (black-box) туршилт юм \cite{myers2011}. Туршилтын тохиолдлыг Бүлэг \ref{Chapter2}-ын юзкейс, функцийн шаардлага бүрээс гаргаж, амжилттай болон алдаатай урсгалыг хоёуланг нь хамруулав. Системийг гурван түвшинд туршсан бөгөөд тэдгээр нь дараах байдалтай байна. Үүнд:
+\begin{enumerate}
+    \item \textbf{Нэгжийн тест.} Онооны алгоритм (17), агуулгын шүүлтүүр (6), нэрээ нууцлалын хэш ба токен (5) зэрэг цэвэр функцуудыг JUnit 5-аар тусад нь шалгана (\ref{sec:scoring-test}-р хэсэг);
+    \item \textbf{REST API-ийн интеграцийн тест.} Сервер талыг бүхэлд нь санамсаргүй порт дээр асааж, тусдаа reviewdb\_test өгөгдлийн сантай холбоод, HTTP хүсэлтээр юзкейсийн урсгалыг шалгана;
+    \item \textbf{Хөтөч дээрх функцийн туршилт.} Клиент тал, сервер тал, өгөгдлийн санг хамтад нь ажиллуулж, хэрэглэгчийн үйлдлийг хөтөч дээр давтана.
+\end{enumerate}
+
+\subsection{REST API-ийн интеграцийн тест}
+\paragraph{} Интеграцийн тестийг Spring Boot-ийн тестийн хүрээгээр (@SpringBootTest, санамсаргүй порт) бичив. Тест эхлэхэд reviewdb\_test өгөгдлийн санг устгаж дахин үүсгэх тул Flyway migration бүр шинээр хэрэгжиж, тест бүр мэдэгдэж буй төлөвөөс эхэлнэ. Тестүүд нь JWT авах, эрхийн хяналт, мэдээлэл оруулах, модерац, AHP жин хадгалах зэрэг 12 урсгалыг дараалан шалгана (Хүснэгт \ref{table:api-tests}).
+
+{\small
+\begin{longtable}{|c|L{8.6cm}|L{2.4cm}|c|}
+    \caption{REST API-ийн интеграцийн тестүүд}
+    \label{table:api-tests}\\ \hline
+    \textbf{№} & \textbf{Шалгасан урсгал} & \textbf{Юзкейс} & \textbf{Дүн} \\ \hline
+    \endfirsthead
+    \hline
+    \textbf{№} & \textbf{Шалгасан урсгал} & \textbf{Юзкейс} & \textbf{Дүн} \\ \hline
+    \endhead
+    F-01 & Буруу кодыг татгалзаж, зөв кодоор JWT олгоно; админы дугаарт ADMIN эрх олгоно & Нэвтрэх & Тэнцсэн \\ \hline
+    F-02 & Токенгүй хүсэлтэд 401, энгийн хэрэглэгч админы замд 403 & Эрхийн хяналт & Тэнцсэн \\ \hline
+    F-03 & Админ байгууллага нэмж, хайлт ба дэлгэрэнгүйд харагдана & UC-01, UC-03 & Тэнцсэн \\ \hline
+    F-04 & 5 үнэлгээ хүрмэгц оноо харагдаж, шалгуур тус бүрийн дундаж тооцогдоно & UC-04, UC-15 & Тэнцсэн \\ \hline
+    F-05 & Хувийн мэдээлэлтэй бичвэр DISPUTED болж, оноонд тооцогдохгүй & UC-04 & Тэнцсэн \\ \hline
+    F-06 & Нэг байгууллагад жилд нэг үнэлгээ: дахин бичихэд өмнөхийг архивлана & UC-04 & Тэнцсэн \\ \hline
+    F-07 & Админ маргаантай мэдээллийг хүчингүй болгож, зохиогчийн эрхийг хаана & UC-13, UC-16 & Тэнцсэн \\ \hline
+    F-08 & Цалингийн статистик 5-аас цөөн мэдээлэлтэй үед нуугдана & UC-05 & Тэнцсэн \\ \hline
+    F-09 & Байгууллагын хүсэлт: баримт, и-мэйл код, зөвшөөрөхөд төлөөлөгч болж баримт устна & UC-09, UC-12 & Тэнцсэн \\ \hline
+    F-10 & Төлөөлөгч хариу бичнэ; хувийн мэдээлэлтэй хариуг хүлээн авахгүй & UC-11 & Тэнцсэн \\ \hline
+    F-11 & Нийцгүй матриц ($CR \ge 0.1$) хадгалагдахгүй, нийцтэй матрицаар бүх оноо дахин тооцогдоно & UC-14 & Тэнцсэн \\ \hline
+    F-12 & Бүртгэл устгахад нэрээ харуулсан мэдээлэл нэрээ нууцалсан болж, статистикт үлдэнэ & UC-08 & Тэнцсэн \\ \hline
+\end{longtable}
+}
+
+\paragraph{} Интеграцийн тест эхний удаа ажиллахад нэгжийн тестээр илрэх боломжгүй хоёр бодит алдааг илрүүлсэн. Үүнд:
+\begin{itemize}
+    \item \textbf{Кирилл үсгээр хайлт ажиллаагүй.} Байгууллагын нэрийг ``тэнгэр'' гэж жижиг үсгээр хайхад үр дүн гараагүй. Шалтгаан нь өгөгдлийн сан C локалаар үүссэн тул PostgreSQL-ийн lower() функц кирилл үсгийг жижиг болгодоггүйд байв. Нэрээр шүүх нөхцөлийг Java талд Unicode дүрмээр гүйцэтгэх болгож зассан;
+    \item \textbf{Залхуу ачааллын алдаа.} Нэвтэрсэн хэрэглэгчийн мэдээллийг буцаахад гүйлгээ хаагдсаны дараа төлөөлж буй байгууллагыг уншихыг оролдож LazyInitializationException алдаа гарсан. UserRepository-ийн асуулгад @EntityGraph тэмдэглэгээгээр байгууллагыг урьдчилан ачаалж зассан.
+\end{itemize}
+\paragraph{} Хоёр алдааг зассаны дараа бүх 40 тест (28 нэгжийн, 12 интеграцийн) амжилттай тэнцэв (Код \ref{lst:mvn-test}).
+
+\begin{lstlisting}[caption={Сервер талын бүх тестийн гаралт (mvnw test)}, label={lst:mvn-test}, numbers=none, basicstyle=\footnotesize\ttfamily]
+[INFO] Tests run: 17, Failures: 0, Errors: 0, Skipped: 0 -- in ...ScoringTest
+[INFO] Tests run: 6, Failures: 0, Errors: 0, Skipped: 0 -- in ...ContentFilterTest
+[INFO] Tests run: 5, Failures: 0, Errors: 0, Skipped: 0 -- in ...CryptoServiceTest
+[INFO] Tests run: 12, Failures: 0, Errors: 0, Skipped: 0 -- in ...ApiIntegrationTest
+[INFO] Tests run: 40, Failures: 0, Errors: 0, Skipped: 0
+[INFO] BUILD SUCCESS
+\end{lstlisting}
+
+\subsection{Хөтөч дээрх функцийн туршилт}
+\paragraph{} Хөтөч дээрх туршилтыг гараар бус, Playwright \cite{playwright} сангаар бичсэн скриптээр автоматжуулсан. Скрипт Microsoft Edge хөтчийг удирдаж хэрэглэгч, байгууллагын төлөөлөгч, админ гэсэн гурван өөр сешнээр нэвтэрч, товч дарах, маягт бөглөх, файл хавсаргах зэрэг үйлдлийг жинхэнэ хэрэглэгчийн адилаар гүйцэтгэнэ. Үйлдэл бүрийн дараа дэлгэцэд гарсан мэдэгдлээс гадна өгөгдлийн сангаас SQL асуулгаар бодит төлөвийг шалгасан. Туршилтын орчин нь Windows 11, Java 21 (Temurin 21.0.13), Spring Boot 4.2.0, Node.js 26, Next.js 16.5.1, PostgreSQL 18 бөгөөд \ref{sec:db-impl}-р хэсгийн туршилтын өгөгдлөөр эхлүүлсэн.
+
+{\small
+\begin{longtable}{|c|L{3.9cm}|L{3.8cm}|L{3.3cm}|c|}
+    \caption{Хөтөч дээрх функцийн туршилтын тохиолдол ба үр дүн}
+    \label{table:functional-tests}\\ \hline
+    \textbf{№} & \textbf{Туршилтын тохиолдол} & \textbf{Хүлээгдэж буй үр дүн} & \textbf{Бодит үр дүн} & \textbf{Дүн} \\ \hline
+    \endfirsthead
+    \hline
+    \textbf{№} & \textbf{Туршилтын тохиолдол} & \textbf{Хүлээгдэж буй үр дүн} & \textbf{Бодит үр дүн} & \textbf{Дүн} \\ \hline
+    \endhead
+    \multicolumn{5}{|l|}{\textbf{Зочин хэрэглэгч}} \\ \hline
+    ФТ-01 & Байгууллагыг нэрээр хайх (UC-01) & Хайсан байгууллага жагсаалтад гарна & ``Тэнгэр Софт'' олдсон & Тэнцсэн \\ \hline
+    ФТ-02 & Салбараар шүүх (UC-01) & Зөвхөн сонгосон салбарын байгууллага гарна & Өөр салбарын байгууллага гараагүй & Тэнцсэн \\ \hline
+    ФТ-03 & Байгууллагын хуудас харах (UC-02) & Өгөгдлийн сан дахь оноо ба 7 шалгуур харагдана & 3.95 оноо, 7 шалгуур харагдсан & Тэнцсэн \\ \hline
+    ФТ-04 & 5-аас цөөн үнэлгээтэй байгууллага (UC-02) & Оноог нууж, мэдэгдэл харуулна & 4 үнэлгээтэй байгууллагын оноо нуугдсан & Тэнцсэн \\ \hline
+    ФТ-05 & Цалингийн статистик (UC-02) & 5-аас цөөн мэдээлэлтэй ангиллын тоо харагдахгүй & 7 мэдээлэлтэй ангилалд л муж харагдсан & Тэнцсэн \\ \hline
+    ФТ-06 & 3 байгууллагыг харьцуулах (UC-03) & Гурвуулаа шалгуураар зэрэгцэн харагдана & Гурвуулаа харагдсан & Тэнцсэн \\ \hline
+    \multicolumn{5}{|l|}{\textbf{Нэвтрэлт}} \\ \hline
+    ФТ-07 & Буруу SMS кодоор нэвтрэх & Алдааны мэдэгдэл, нэвтрэхгүй & Нэвтрээгүй & Тэнцсэн \\ \hline
+    ФТ-08 & Зөв кодоор нэвтрэх & Нэвтэрнэ; дугаар ил хадгалагдахгүй & phone\_hash нь 64 тэмдэгттэй хэш, ил дугаар байхгүй & Тэнцсэн \\ \hline
+    ФТ-09 & Нэг дугаараас 6 удаа код хүсэх & 6 дахь хүсэлтийг хаана & 6 дахь хүсэлт татгалзсан & Тэнцсэн \\ \hline
+    \multicolumn{5}{|l|}{\textbf{Мэдээлэл оруулах}} \\ \hline
+    ФТ-10 & Үнэлгээ оруулах (UC-04, UC-15) & Нийтлэгдэж, байгууллагын оноо дахин тооцогдоно & review\_count 19 $\rightarrow$ 20, оноо 3.69 & Тэнцсэн \\ \hline
+    ФТ-11 & Нэг жилд дахин үнэлгээ бичих & Өмнөх үнэлгээ архивлагдана & PUBLISHED 1, ARCHIVED 1 & Тэнцсэн \\ \hline
+    ФТ-12 & Утасны дугаартай үнэлгээ & DISPUTED төлөвтэй, админд шилжинэ & ``Утасны дугаар (99887766)'' шалтгаантай DISPUTED & Тэнцсэн \\ \hline
+    ФТ-13 & Цалин, гэрээний нөхцөл оруулах (UC-05) & salary\_reports-д хадгалагдана & Хадгалагдсан & Тэнцсэн \\ \hline
+    ФТ-14 & Ярилцлагын туршлага оруулах (UC-06) & interview\_ experiences хүснэгтэд хадгалагдана & Хадгалагдсан & Тэнцсэн \\ \hline
+    ФТ-15 & Өөрийн мэдээллийг устгах (UC-07) & ``Миний бүртгэл''-д харагдаж, устгагдана & Ярилцлага устгагдсан & Тэнцсэн \\ \hline
+    \multicolumn{5}{|l|}{\textbf{Байгууллагын төлөөлөгч ба админ}} \\ \hline
+    ФТ-16 & Бүртгүүлэх хүсэлт, баримт, и-мэйл код (UC-09) & Хүсэлт PENDING төлөвтэй үүснэ & PENDING, баримт хадгалагдсан & Тэнцсэн \\ \hline
+    ФТ-17 & Энгийн хэрэглэгч админы хуудсанд хандах & Хандалтыг хориглоно & /admin нүүр рүү шилжсэн, /admin/files 403 & Тэнцсэн \\ \hline
+    ФТ-18 & Хүсэлтийг зөвшөөрөх (UC-12) & Эрх COMPANY\_REP болж, баримт устгагдана & Баримт 200 $\rightarrow$ 404, COMPANY\_REP & Тэнцсэн \\ \hline
+    ФТ-19 & Байгууллагын мэдээлэл засах (UC-10) & Тайлбар хадгалагдана & Хадгалагдсан & Тэнцсэн \\ \hline
+    ФТ-20 & Үнэлгээнд хариу бичих (UC-11) & Утасны дугаартай хариуг татгалзаж, зөв хариуг нийтэлнэ & Эхнийх татгалзсан, хоёр дахь нийтлэгдсэн & Тэнцсэн \\ \hline
+    ФТ-21 & Маргаантай үнэлгээг хүчингүй болгож, зохиогчийг хаах (UC-13) & INVALID болж, зохиогч хаагдана & INVALID, зохиогч хаагдсан & Тэнцсэн \\ \hline
+    ФТ-22 & Хаагдсан хэрэглэгч үнэлгээ бичих (UC-16) & Маягт нээгдэхгүй & ``Миний бүртгэл'' рүү шилжсэн & Тэнцсэн \\ \hline
+    ФТ-23 & Нийцгүй AHP матриц (UC-14) & Хадгалах боломжгүй & $CR = 0.6075$, товч идэвхгүй & Тэнцсэн \\ \hline
+    ФТ-24 & Нийцтэй AHP матриц хадгалах (UC-14) & Жин шинэчлэгдэж, бүх оноо дахин тооцогдоно & $CR = 0.0085$, 9/9 оноо шинэчлэгдсэн, Ш1 жин 0.212 & Тэнцсэн \\ \hline
+    ФТ-25 & Бүртгэлээ бүрмөсөн устгах (UC-08) & Хэрэглэгч устаж, нэргүй мэдээлэл үлдэнэ & Хэрэглэгч устсан, үнэлгээ үлдсэн & Тэнцсэн \\ \hline
+\end{longtable}
+}
+
+\paragraph{} Клиент талыг Spring Boot REST API руу шилжүүлсний дараа туршилтыг эхний удаа ажиллуулахад 25 тохиолдлын 21 нь тэнцэж, байгууллагын төлөөлөгчтэй холбоотой 4 нь (ФТ-16, ФТ-18--ФТ-20) унасан. Шалтгааныг шинжлэхэд байгууллагыг бүртгэлээс хайх замын шинэ хувилбарыг агуулаагүй хуучин сервер ажиллаж байсан бөгөөд байхгүй зам руу хандахад клиент тал алдааг зөв боловсруулаагүй байв. Сервер талыг шинэчилж, байхгүй зам болон буруу параметрт ойлгомжтой JSON алдааны хариу буцаадаг болгож, өгөгдлийн санг анхны төлөвт буцаан дахин ажиллуулахад бүх 25 тохиолдол тэнцэв. Туршилтын нэгдсэн үр дүнг Хүснэгт \ref{table:test-summary}-д үзүүлэв.
+
+\begin{table}[H]
+    \centering
+    \begin{tabular}{|L{6.0cm}|L{5.4cm}|c|}
+        \hline
+        \textbf{Шалгалт} & \textbf{Хэрэгсэл} & \textbf{Үр дүн} \\ \hline
+        Онооны модулийн нэгжийн тест & JUnit 5 & 17/17 \\ \hline
+        Агуулгын шүүлтүүрийн нэгжийн тест & JUnit 5 & 6/6 \\ \hline
+        Хэш, токены нэгжийн тест & JUnit 5 & 5/5 \\ \hline
+        REST API-ийн интеграцийн тест & Spring Boot Test, PostgreSQL & 12/12 \\ \hline
+        Хөтөч дээрх функцийн туршилт & Playwright, Microsoft Edge & 25/25 \\ \hline
+        Сервер талын хувилбар бүтээх & Maven (mvnw package) & Амжилттай \\ \hline
+        Клиент талын төрлийн шалгалт & TypeScript (tsc --noEmit) & Алдаагүй \\ \hline
+        Клиент талын кодын стандарт & ESLint & Алдаагүй \\ \hline
+        Клиент талын хувилбар бүтээх & next build & Амжилттай \\ \hline
+    \end{tabular}
+    \caption{Туршилт, шалгалтын нэгдсэн үр дүн}
+    \label{table:test-summary}
+\end{table}
+
+\paragraph{} Туршилтын хязгаарлалтыг дурдвал систем одоогоор хөгжүүлэгчийн компьютер дээр ажиллаж байгаа бөгөөд бодит хэрэглэгчийн оролцоотой альфа, бета туршилт, ачааллын туршилт хараахан хийгдээгүй. Мөн SMS болон и-мэйлийг хуурмаг үйлчилгээгээр орлуулж туршсан тул бодит SMS үйлчилгээ үзүүлэгчтэй холбосны дараа нэвтрэлтийн урсгалыг дахин шалгах шаардлагатай. SMS хүсэлтийн хязгаарыг серверийн санах ойд хадгалдаг тул сервер дахин асахад тоолуур тэглэгдэх ба олон серверээр ажиллуулах үед Redis зэрэг нийтийн санд шилжүүлэх шаардлагатай.
+
+%-------------------------------------------------------------------------------
+\newpage
+
+\addcontentsline{toc}{section}{Гуравдугаар бүлгийн дүгнэлт}
+
+\begin{center}
+\Large{\textbf{Гуравдугаар бүлгийн дүгнэлт}}
+\end{center}
+ Энэ бүлэгт системийг Next.js дээр суурилсан клиент тал, Spring Boot дээр суурилсан сервер тал, PostgreSQL өгөгдлийн сан гэсэн гурван түвшний архитектураар зохион бүтээж, сервер талыг Controller, Service, Repository давхаргад хуваав. Зохиомжийн шатны класс диаграммыг 15 boundary, 11 control, 10 entity буюу нийт 36 класстай нэг бүтэн диаграммаар дүрсэлж, ``Байгууллагыг үнэлж тайлбарлах'' юзкейсийн зохиомжийн дарааллын диаграммыг боловсруулав. Өгөгдлийн санг 10 хүснэгтээр зохион байгуулж, үнэлгээ, цалин, ярилцлагын мэдээллийг хэрэглэгчийн бүртгэлтэй шууд холбохгүй, зохиогчийн түлхүүрээр ялгах замаар нэрээ нууцлалтыг хангав. Онооны алгоритмыг Java хэлээр өгөгдлийн сангаас хамааралгүй модуль болгон хэрэгжүүлж, олон улсын судалгаанд суурилсан AHP жинг ($CR = 0.0064$) анхдагч утга болгов. Туршилтын өгөгдөл дээр алгоритм цөөн үнэлгээтэй байгууллагын оноог хэт өсгөхгүй, нэг шалгуурын өндөр үнэлгээгээр бусад сул талыг нуухгүй, шинэ байгууллага нэмэгдэхэд бусад байгууллагын оноо өөрчлөгдөхгүй байгааг баталгаажуулж, сонгосон жингийн эрэмбэ хэрэглэгчийн судалгааны жин болон тэнцүү жингийнхтэй ижил гарсныг харуулав. Сервер талыг 43 замтай REST API хэлбэрээр хэрэгжүүлж, JWT болон өгөгдлийн сангаас уншсан эрхээр хамгаалав. Онооны модулийг өгөгдлийн сантай холбож, үнэлгээ нийтлэгдэх, засагдах, хүчингүй болох бүрт тухайн байгууллагын, шалгуурын жин өөрчлөгдөхөд бүх байгууллагын оноог нэг гүйлгээнд дахин тооцдог болгов. Системийг гурван түвшинд туршсан бөгөөд 28 нэгжийн тест, бодит PostgreSQL дээрх 12 REST API-ийн интеграцийн тест, 16 юзкейсийг хамарсан хөтөч дээрх 25 функцийн туршилт бүгд тэнцэв. Интеграцийн тест нь нэгжийн тестээр илрэх боломжгүй хоёр бодит алдааг илрүүлж, тэдгээрийг зассан.

@@ -1,0 +1,96 @@
+% Юзкейс диаграмм (TikZ)
+% --- Стик хүн: \stick{x,y}{нэр} ---
+\providecommand{\stick}[2]{%
+  \begin{scope}[shift={(#1)}]
+    \draw[thick] (0,0.55) circle (0.18);
+    \draw[thick] (0,0.37) -- (0,-0.15);
+    \draw[thick] (-0.3,0.2) -- (0.3,0.2);
+    \draw[thick] (0,-0.15) -- (-0.22,-0.55);
+    \draw[thick] (0,-0.15) -- (0.22,-0.55);
+    \node[actor, below] at (0,-0.6) {#2};
+  \end{scope}}
+\begin{figure}[H]
+\centering
+\setstretch{1}
+\resizebox{\textwidth}{!}{%
+\begin{tikzpicture}[
+    uc/.style={ellipse, draw, thick, fill=white, minimum height=0.95cm, text width=3.9cm, align=center, font=\footnotesize, inner sep=0pt},
+    actor/.style={align=center, font=\small},
+    assoc/.style={thin},
+    dep/.style={dashed, -{Stealth[length=2.5mm]}, font=\scriptsize},
+    gen/.style={-{Triangle[open, length=3mm, width=3mm]}, thick},
+]
+% --- Юзкейсүүд: зүүн багана ---
+\node[uc] (u01) at (0, 0)     {UC-01. Компани хайх, шүүх};
+\node[uc] (u02) at (0,-1.3)   {UC-02. Компанийн профайл харах};
+\node[uc] (u03) at (0,-2.6)   {UC-03. Компаниудыг харьцуулах};
+\node[uc] (u11) at (0,-3.9)   {UC-11. Цалингийн статистик харах};
+\node[uc] (u12) at (0,-5.2)   {UC-12. Албан ёсны мэдээлэл харах};
+\node[uc] (u04) at (0,-6.5)   {UC-04. Бүртгүүлэх, нэвтрэх};
+\node[uc] (u05) at (0,-7.8)   {UC-05. Ажил эрхлэлтээ баталгаажуулах};
+\node[uc] (u09) at (0,-9.1)   {UC-09. Ярилцлагын туршлага хуваалцах};
+\node[uc] (u13) at (0,-10.4)  {UC-13. Контентод гомдол гаргах};
+\node[uc] (u06) at (0,-11.7)  {UC-06. Компанийг үнэлэх};
+\node[uc] (u07) at (0,-13.0)  {UC-07. Сэтгэгдэл бичих};
+\node[uc] (u08) at (0,-14.3)  {UC-08. Цалингийн мэдээлэл оруулах};
+\node[uc] (u10) at (0,-15.6)  {UC-10. Гэрээний нөхцөлийн талаар мэдээлэх};
+
+% --- Юзкейсүүд: баруун багана ---
+\node[uc] (u14) at (7.0, 0)     {UC-14. Компанийн бүртгэлийг баталгаажуулах};
+\node[uc] (u15) at (7.0,-1.6)   {UC-15. Үнэлгээнд хариу бичих};
+\node[uc] (u16) at (7.0,-3.2)   {UC-16. Мэдэгдлийг маргах};
+\node[uc] (u18) at (7.0,-5.2)   {UC-18. Модерацийн дараалал шийдвэрлэх};
+\node[uc] (u19) at (7.0,-6.8)   {UC-19. Маргаан шийдвэрлэх};
+\node[uc] (u21) at (7.0,-8.6)   {UC-21. Шалгуурын жин, жишиг цэг тохируулах};
+\node[uc] (u20) at (7.0,-10.2)  {UC-20. Шүүхийн шийдвэр, мэдээ импортлох};
+\node[uc] (u22) at (7.0,-11.7)  {UC-22. Компанийн оноо тооцоолох};
+\node[uc] (u17) at (7.0,-14.3)  {UC-17. Контентыг автоматаар шалгах};
+
+% --- Системийн хил ---
+\node[draw, thick, rounded corners, inner sep=10pt, fit=(u01)(u10)(u14)(u17)] (sys) {};
+\node[anchor=south, font=\bfseries] at (sys.north) {Компанийн үнэлгээний веб систем};
+
+% --- Тоглогчид ---
+\stick{-5.0,-2.4}{Зочин}
+\coordinate (aGuest) at (-4.7,-2.2);
+\stick{-5.0,-8.4}{Бүртгэлтэй\\хэрэглэгч}
+\coordinate (aUser) at (-4.7,-8.2);
+\stick{-5.0,-13.6}{Баталгаажсан\\ажилтан}
+\coordinate (aEmp) at (-4.7,-13.4);
+
+\stick{12.0,-1.4}{Компанийн\\төлөөлөгч}
+\coordinate (aComp) at (11.7,-1.2);
+\stick{12.0,-5.8}{Модератор}
+\coordinate (aMod) at (11.7,-5.6);
+\stick{12.0,-8.8}{Админ}
+\coordinate (aAdm) at (11.7,-8.6);
+\stick{12.0,-11.2}{Хуваарьт ажил}
+\coordinate (aJob) at (11.7,-11.0);
+\stick{12.0,-14.6}{Хиймэл оюуны\\үйлчилгээ}
+\coordinate (aAI) at (11.7,-14.4);
+
+% --- Удамшил ---
+\draw[gen] (-5.0,-9.05) -- (-5.0,-3.55);
+\draw[gen] (-5.0,-14.25) -- (-5.0,-9.75);
+
+% --- Холбоосууд ---
+\foreach \u in {u01,u02,u03,u11,u12,u04} \draw[assoc] (aGuest) -- (\u.west);
+\foreach \u in {u05,u09,u13} \draw[assoc] (aUser) -- (\u.west);
+\foreach \u in {u06,u07,u08,u10} \draw[assoc] (aEmp) -- (\u.west);
+\foreach \u in {u14,u15,u16} \draw[assoc] (aComp) -- (\u.east);
+\foreach \u in {u18,u19} \draw[assoc] (aMod) -- (\u.east);
+\draw[assoc] (aAdm) -- (u21.east);
+\foreach \u in {u20,u22} \draw[assoc] (aJob) -- (\u.east);
+\draw[assoc] (aAI) -- (u17.east);
+
+% --- include / extend ---
+\draw[dep] (u07.east) -- node[above, sloped] {<<include>>} (u17.west);
+\draw[dep] (u09.east) -- node[above, sloped, pos=0.35] {<<include>>} (u17.north west);
+\draw[dep] (u06.east) -- node[above] {<<include>>} (u22.west);
+\draw[dep] (u07.north) -- node[right] {<<extend>>} (u06.south);
+\draw[dep] (u16.north) -- node[right] {<<extend>>} (u15.south);
+\draw[dep] (u19.north) -- node[right] {<<include>>} (u18.south);
+\end{tikzpicture}}
+\caption{Юзкейс диаграмм}
+\label{fig:usecase}
+\end{figure}

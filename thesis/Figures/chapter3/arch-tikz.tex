@@ -1,0 +1,86 @@
+% Системийн архитектур (TikZ)
+\begin{figure}[H]
+\centering
+\setstretch{1}
+\resizebox{\textwidth}{!}{%
+\begin{tikzpicture}[
+    comp/.style={draw, rounded corners=2pt, fill=white, minimum height=0.9cm, text width=2.45cm, align=center, font=\small, inner xsep=2pt},
+    ext/.style={draw, rounded corners=2pt, fill=gray!10, minimum height=0.9cm, text width=3.0cm, align=center, font=\small},
+    layer/.style={draw, thick, rounded corners=4pt, inner sep=6pt},
+    ltitle/.style={font=\small\bfseries, anchor=north west},
+    flow/.style={-{Stealth[length=2.5mm]}, thick},
+    flowd/.style={-{Stealth[length=2.5mm]}, dashed},
+]
+% 1. Үйлчлүүлэгч
+\node[comp] (c1) at (0,0)    {Хайлт,\\профайл};
+\node[comp] (c2) at (2.7,0)  {Үнэлгээний\\маягт};
+\node[comp] (c3) at (5.4,0)  {Харьцуулалт};
+\node[comp] (c4) at (8.1,0)  {Модератор,\\админ самбар};
+\node[layer, fit=(c1)(c4), inner ysep=14pt, yshift=5pt] (L1) {};
+\node[ltitle] at (L1.north west) {1. Үйлчлүүлэгч (React, Tailwind CSS)};
+
+% 2. Танилцуулга
+\node[comp] (p1) at (0,-2.8)   {App Router\\(хуудас)};
+\node[comp] (p2) at (2.7,-2.8) {Server Comp.\\(SSR)};
+\node[comp] (p3) at (5.4,-2.8) {Client\\Components};
+\node[comp] (p4) at (8.1,-2.8) {Middleware\\(эрх шалгах)};
+\node[layer, fit=(p1)(p4), inner ysep=14pt, yshift=5pt] (L2) {};
+\node[ltitle] at (L2.north west) {2. Танилцуулгын давхарга (Next.js + TypeScript)};
+
+% 3. API
+\node[comp] (a1) at (1.35,-5.6) {Route Handler\\(/api/*)};
+\node[comp] (a2) at (4.05,-5.6) {Server Actions};
+\node[comp] (a3) at (6.75,-5.6) {Zod оролтын\\шалгалт};
+\node[layer, fit=(p1.west |- a1.north)(p4.east |- a1.south), inner ysep=14pt, yshift=5pt] (L3) {};
+\node[ltitle] at (L3.north west) {3. API давхарга};
+
+% 5. Бизнес логик
+\node[comp] (s1) at (0,-8.4)    {ReviewService};
+\node[comp] (s2) at (2.7,-8.4)  {Verification\\Service};
+\node[comp] (s3) at (5.4,-8.4)  {Moderation\\Service};
+\node[comp] (s4) at (8.1,-8.4)  {Scoring\\(AHP+TOPSIS)};
+\node[comp] (s5) at (0,-9.7)    {Anonymity\\($k \ge 5$)};
+\node[comp] (s6) at (2.7,-9.7)  {DisputeService};
+\node[comp] (s7) at (5.4,-9.7)  {Ingestion\\Service};
+\node[comp] (s8) at (8.1,-9.7)  {Notification\\Service};
+\node[layer, fit=(s1)(s8), inner ysep=14pt, yshift=5pt] (L5) {};
+\node[ltitle] at (L5.north west) {5. Бизнес логикийн давхарга (сервисүүд)};
+
+% 6. Өгөгдлийн хандалт
+\node[comp, text width=4.5cm] (d1) at (2.0,-12.4) {Prisma Client\\(төрөлжсөн асуулга)};
+\node[comp, text width=4.5cm] (d2) at (6.6,-12.4) {Prisma Schema,\\Migrations};
+\node[layer, fit=(p1.west |- d1.north)(p4.east |- d1.south), inner ysep=14pt, yshift=5pt] (L6) {};
+\node[ltitle] at (L6.north west) {6. Өгөгдлийн хандалтын давхарга (Prisma ORM)};
+
+% 7. Өгөгдлийн сан
+\node[draw, thick, cylinder, shape border rotate=90, aspect=0.2, minimum height=1.4cm, minimum width=4.2cm, fill=gray!10, font=\small, align=center] (db) at (4.05,-14.8) {PostgreSQL};
+\node[font=\small\bfseries, anchor=west] at (db.east) {\ 7. Өгөгдлийн давхарга};
+
+% 4. Нэвтрэлт, эрх
+\node[comp, text width=2.6cm, minimum height=8.6cm, fill=yellow!10] (auth) at (-3.4,-5.8) {\textbf{4. Нэвтрэлт,\\эрхийн\\давхарга}\\[6pt]Auth.js\\[4pt]Google OAuth,\\и-мэйлээр\\нэвтрэх\\[4pt]Сесс\\(Prisma Adapter)\\[4pt]RBAC: зочин,\\ажилтан,\\компани,\\модератор,\\админ};
+
+% Гадаад үйлчилгээ
+\node[ext] (e1) at (12.4,-3.6)  {LLM үйлчилгээ\\(контент ангилал)};
+\node[ext] (e2) at (12.4,-6.0)  {И-мэйл үйлчилгээ\\(SMTP)};
+\node[ext] (e3) at (12.4,-11.6)  {shuukh.mn,\\мэдээний сайтууд};
+\node[ext] (e4) at (12.4,-13.8)  {Хуваарьт ажил\\(cron)};
+\node[draw, dashed, rounded corners=4pt, inner sep=6pt, fit=(e1)(e4)] (EXT) {};
+\node[font=\small\bfseries, anchor=south] at (EXT.north) {Гадаад үйлчилгээ};
+
+% Урсгал
+\draw[flow] (L1.south) -- node[right, font=\scriptsize] {HTTPS} (L2.north);
+\draw[flow] (L2.south) -- (L3.north);
+\draw[flow] (L3.south) -- (L5.north);
+\draw[flow] (L5.south) -- (L6.north);
+\draw[flow] (L6.south) -- node[right, font=\scriptsize] {SQL} (db.north);
+\draw[flow, <->] (auth.east |- L2.west) -- (L2.west);
+\draw[flow, <->] (auth.east |- L3.west) -- (L3.west);
+\draw[flow] (auth.south) |- (L6.west);
+\draw[flowd, <->] (e1.west) -- ++(-0.9,0) |- ([yshift=6mm]L5.east);
+\draw[flowd, <-] (e2.west) -- ++(-0.7,0) |- ([yshift=2mm]L5.east);
+\draw[flowd] (e3.west) -- ++(-0.5,0) |- ([yshift=-2mm]L5.east);
+\draw[flowd] (e4.west) -- ++(-0.3,0) |- ([yshift=-6mm]L5.east);
+\end{tikzpicture}}
+\caption{Системийн архитектур}
+\label{fig:sys-arch}
+\end{figure}

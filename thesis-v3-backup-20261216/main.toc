@@ -1,0 +1,226 @@
+\babel@toc {mongolian}{}\relax 
+\contentsline {chapter}{Зохиогч эрхийн хамгаалал}{i}{section*.8}%
+\contentsline {chapter}{Хураангуй}{iii}{section*.8}%
+\contentsline {chapter}{Талархал}{iv}{section*.9}%
+\contentsline {paragraph}{}{iv}{paragraph*.10}%
+\contentsline {chapter}{Товчилсон үгс}{v}{table.0.1}%
+\contentsline {chapter}{Удиртгал}{1}{section*.15}%
+\contentsline {chapter}{\numberline {1}Ажил олгогч байгууллагыг үнэлэх системийн онол, арга зүйн судалгаа}{5}{chapter*.31}%
+\contentsline {section}{\numberline {1.1}Системийн тухай танилцуулга}{5}{section*.32}%
+\contentsline {paragraph}{}{5}{paragraph*.33}%
+\contentsline {paragraph}{}{5}{paragraph*.34}%
+\contentsline {paragraph}{}{5}{paragraph*.35}%
+\contentsline {section}{\numberline {1.2}Ажил олгогч байгууллагын үнэлгээний өнөөгийн байдал}{6}{section*.42}%
+\contentsline {paragraph}{}{6}{paragraph*.43}%
+\contentsline {paragraph}{}{7}{paragraph*.44}%
+\contentsline {paragraph}{}{7}{paragraph*.45}%
+\contentsline {paragraph}{}{7}{paragraph*.46}%
+\contentsline {section}{\numberline {1.3}Ижил төстэй системүүдийн харьцуулсан судалгаа}{8}{section*.47}%
+\contentsline {paragraph}{}{8}{paragraph*.48}%
+\contentsline {paragraph}{}{13}{paragraph*.58}%
+\contentsline {paragraph}{}{14}{paragraph*.59}%
+\contentsline {section}{\numberline {1.4}Хэрэглэгчийн хэрэгцээ, шаардлагын судалгаа}{15}{section*.60}%
+\contentsline {paragraph}{}{15}{paragraph*.61}%
+\contentsline {paragraph}{}{21}{paragraph*.82}%
+\contentsline {paragraph}{}{21}{paragraph*.83}%
+\contentsline {paragraph}{}{21}{paragraph*.84}%
+\contentsline {paragraph}{}{23}{paragraph*.85}%
+\contentsline {section}{\numberline {1.5}Ажил олгогч байгууллагын үнэлгээний арга зүйн судалгаа}{23}{section*.86}%
+\contentsline {paragraph}{}{23}{paragraph*.87}%
+\contentsline {subsection}{\numberline {1.5.1}Олон шалгуурт шийдвэр гаргалтын аргууд}{24}{subsection*.89}%
+\contentsline {paragraph}{}{24}{paragraph*.90}%
+\contentsline {paragraph}{SAW (Simple Additive Weighting)}{24}{paragraph*.91}%
+\contentsline {paragraph}{}{24}{paragraph*.92}%
+\contentsline {paragraph}{}{25}{paragraph*.94}%
+\contentsline {paragraph}{WPM (Weighted Product Model)}{25}{paragraph*.95}%
+\contentsline {paragraph}{}{25}{paragraph*.96}%
+\contentsline {paragraph}{}{25}{paragraph*.98}%
+\contentsline {paragraph}{AHP (Analytic Hierarchy Process)}{25}{paragraph*.99}%
+\contentsline {paragraph}{}{25}{paragraph*.100}%
+\contentsline {paragraph}{ANP (Analytic Network Process)}{25}{paragraph*.101}%
+\contentsline {paragraph}{}{25}{paragraph*.102}%
+\contentsline {paragraph}{TOPSIS (Technique for Order of Preference by Similarity to Ideal Solution)}{25}{paragraph*.103}%
+\contentsline {paragraph}{}{25}{paragraph*.104}%
+\contentsline {paragraph}{VIKOR}{25}{paragraph*.105}%
+\contentsline {paragraph}{}{26}{paragraph*.106}%
+\contentsline {paragraph}{}{26}{paragraph*.108}%
+\contentsline {paragraph}{ELECTRE}{26}{paragraph*.109}%
+\contentsline {paragraph}{}{26}{paragraph*.110}%
+\contentsline {paragraph}{PROMETHEE}{26}{paragraph*.111}%
+\contentsline {paragraph}{}{26}{paragraph*.112}%
+\contentsline {paragraph}{MOORA}{26}{paragraph*.113}%
+\contentsline {paragraph}{}{26}{paragraph*.114}%
+\contentsline {paragraph}{}{26}{paragraph*.116}%
+\contentsline {paragraph}{COPRAS}{26}{paragraph*.117}%
+\contentsline {paragraph}{}{26}{paragraph*.118}%
+\contentsline {subsection}{\numberline {1.5.2}Үнэлгээний аргуудын харьцуулалт ба сонголтын үндэслэл}{27}{subsection*.119}%
+\contentsline {paragraph}{}{27}{paragraph*.120}%
+\contentsline {paragraph}{}{27}{paragraph*.131}%
+\contentsline {paragraph}{}{28}{paragraph*.133}%
+\contentsline {paragraph}{AHP аргаар шалгуурын жин тодорхойлох}{28}{paragraph*.134}%
+\contentsline {paragraph}{}{28}{paragraph*.135}%
+\contentsline {paragraph}{}{28}{paragraph*.137}%
+\contentsline {paragraph}{}{28}{paragraph*.139}%
+\contentsline {paragraph}{}{28}{paragraph*.141}%
+\contentsline {paragraph}{}{28}{paragraph*.142}%
+\contentsline {paragraph}{Байесын дундаж}{29}{paragraph*.143}%
+\contentsline {paragraph}{}{29}{paragraph*.144}%
+\contentsline {paragraph}{}{29}{paragraph*.146}%
+\contentsline {paragraph}{Тогтмол жишиг цэгтэй TOPSIS}{29}{paragraph*.147}%
+\contentsline {paragraph}{}{29}{paragraph*.148}%
+\contentsline {paragraph}{}{29}{paragraph*.156}%
+\contentsline {paragraph}{}{30}{paragraph*.157}%
+\contentsline {section}{\numberline {1.6}Хэрэглэгчийн мэдээллийн нууцлал ба эрх зүйн зохицуулалт}{30}{section*.160}%
+\contentsline {paragraph}{}{30}{paragraph*.161}%
+\contentsline {paragraph}{}{31}{paragraph*.162}%
+\contentsline {paragraph}{}{31}{paragraph*.163}%
+\contentsline {paragraph}{}{31}{paragraph*.164}%
+\contentsline {section}{\numberline {1.7}Программ хангамж хөгжүүлэх аргачлалын сонголт}{32}{section*.165}%
+\contentsline {paragraph}{}{32}{paragraph*.166}%
+\contentsline {paragraph}{}{32}{paragraph*.167}%
+\contentsline {paragraph}{}{32}{paragraph*.171}%
+\contentsline {section}{\numberline {1.8}Системийг хөгжүүлэх технологийн судалгаа ба сонголт}{33}{section*.177}%
+\contentsline {paragraph}{}{33}{paragraph*.178}%
+\contentsline {paragraph}{Next.js}{33}{paragraph*.179}%
+\contentsline {paragraph}{}{33}{paragraph*.180}%
+\contentsline {paragraph}{}{33}{paragraph*.181}%
+\contentsline {paragraph}{}{34}{paragraph*.182}%
+\contentsline {paragraph}{TypeScript}{34}{paragraph*.183}%
+\contentsline {paragraph}{}{34}{paragraph*.184}%
+\contentsline {paragraph}{}{34}{paragraph*.185}%
+\contentsline {paragraph}{}{34}{paragraph*.186}%
+\contentsline {paragraph}{Tailwind CSS}{34}{paragraph*.187}%
+\contentsline {paragraph}{}{34}{paragraph*.188}%
+\contentsline {paragraph}{}{34}{paragraph*.189}%
+\contentsline {paragraph}{}{34}{paragraph*.190}%
+\contentsline {paragraph}{PostgreSQL ба Supabase}{34}{paragraph*.191}%
+\contentsline {paragraph}{}{35}{paragraph*.192}%
+\contentsline {paragraph}{}{35}{paragraph*.193}%
+\contentsline {paragraph}{}{35}{paragraph*.194}%
+\contentsline {paragraph}{Prisma ORM}{35}{paragraph*.195}%
+\contentsline {paragraph}{}{35}{paragraph*.196}%
+\contentsline {paragraph}{}{35}{paragraph*.197}%
+\contentsline {paragraph}{}{35}{paragraph*.198}%
+\contentsline {paragraph}{Auth.js}{35}{paragraph*.199}%
+\contentsline {paragraph}{}{35}{paragraph*.200}%
+\contentsline {paragraph}{}{36}{paragraph*.201}%
+\contentsline {paragraph}{}{36}{paragraph*.202}%
+\contentsline {section}{Нэгдүгээр бүлгийн дүгнэлт}{36}{paragraph*.202}%
+\contentsline {chapter}{\numberline {2}Ажил олгогч байгууллагыг үнэлэх системийн шинжилгээ}{37}{chapter*.203}%
+\contentsline {section}{\numberline {2.1}Системийн үйл ажиллагааны ерөнхий тодорхойлолт}{37}{section*.204}%
+\contentsline {paragraph}{}{37}{paragraph*.205}%
+\contentsline {paragraph}{}{37}{paragraph*.206}%
+\contentsline {paragraph}{}{37}{paragraph*.207}%
+\contentsline {paragraph}{}{37}{paragraph*.208}%
+\contentsline {paragraph}{}{37}{paragraph*.209}%
+\contentsline {paragraph}{}{38}{paragraph*.210}%
+\contentsline {paragraph}{}{38}{paragraph*.211}%
+\contentsline {section}{\numberline {2.2}Системийн функциональ шаардлагууд}{39}{section*.215}%
+\contentsline {section}{\numberline {2.3}Системийн функциональ бус шаардлагууд}{40}{section*.222}%
+\contentsline {paragraph}{}{40}{paragraph*.223}%
+\contentsline {section}{\numberline {2.4}Системийн юзкейс диаграмм}{41}{section*.229}%
+\contentsline {paragraph}{}{41}{paragraph*.230}%
+\contentsline {paragraph}{}{41}{paragraph*.231}%
+\contentsline {section}{\numberline {2.5}Юзкейсүүдийн дэлгэрэнгүй тодорхойлолт}{42}{section*.233}%
+\contentsline {paragraph}{}{42}{paragraph*.234}%
+\contentsline {section}{\numberline {2.6}Шинжилгээний шатны класс диаграмм}{57}{section*.235}%
+\contentsline {paragraph}{}{57}{paragraph*.236}%
+\contentsline {paragraph}{}{57}{paragraph*.237}%
+\contentsline {section}{\numberline {2.7}Шинжилгээний шатны дарааллын диаграмм}{58}{section*.239}%
+\contentsline {paragraph}{}{58}{paragraph*.240}%
+\contentsline {paragraph}{}{58}{paragraph*.241}%
+\contentsline {paragraph}{}{59}{paragraph*.243}%
+\contentsline {paragraph}{}{60}{paragraph*.245}%
+\contentsline {section}{\numberline {2.8}Системийн үйл ажиллагааны диаграмм}{61}{section*.247}%
+\contentsline {paragraph}{}{61}{paragraph*.248}%
+\contentsline {paragraph}{}{61}{paragraph*.249}%
+\contentsline {paragraph}{}{62}{paragraph*.251}%
+\contentsline {section}{Хоёрдугаар бүлгийн дүгнэлт}{63}{figure.caption.252}%
+\contentsline {chapter}{\numberline {3}Ажил олгогч байгууллагыг үнэлэх системийн зохиомж ба хөгжүүлэлт}{64}{chapter*.253}%
+\contentsline {paragraph}{}{64}{paragraph*.254}%
+\contentsline {section}{\numberline {3.1}Системийн архитектурын зохиомж}{64}{section*.255}%
+\contentsline {paragraph}{}{64}{paragraph*.256}%
+\contentsline {paragraph}{Frontend давхарга:}{64}{paragraph*.258}%
+\contentsline {paragraph}{Backend давхарга:}{65}{paragraph*.259}%
+\contentsline {paragraph}{Controller:}{65}{paragraph*.260}%
+\contentsline {paragraph}{Service:}{65}{paragraph*.261}%
+\contentsline {paragraph}{Өгөгдлийн сан ба файлын сан:}{65}{paragraph*.262}%
+\contentsline {paragraph}{Гадаад үйлчилгээ:}{65}{paragraph*.263}%
+\contentsline {section}{\numberline {3.2}Зохиомжийн шатны классын диаграмм}{66}{section*.264}%
+\contentsline {paragraph}{}{66}{paragraph*.265}%
+\contentsline {paragraph}{}{67}{paragraph*.266}%
+\contentsline {section}{\numberline {3.3}Зохиомжийн шатны дарааллын диаграмм}{67}{section*.268}%
+\contentsline {paragraph}{}{67}{paragraph*.269}%
+\contentsline {paragraph}{}{67}{paragraph*.270}%
+\contentsline {section}{\numberline {3.4}Өгөгдлийн сангийн зохиомж}{69}{section*.272}%
+\contentsline {paragraph}{}{69}{paragraph*.273}%
+\contentsline {paragraph}{}{71}{paragraph*.275}%
+\contentsline {section}{\numberline {3.5}Хэрэглэгчийн интерфейсийн загвар}{71}{section*.276}%
+\contentsline {paragraph}{}{71}{paragraph*.277}%
+\contentsline {paragraph}{}{71}{paragraph*.278}%
+\contentsline {section}{\numberline {3.6}Ажил олгогч байгууллагын үнэлгээний оноо тооцоолох алгоритмын хэрэгжүүлэлт}{76}{section*.295}%
+\contentsline {paragraph}{}{76}{paragraph*.296}%
+\contentsline {paragraph}{AHP аргаар жин тооцох}{76}{paragraph*.298}%
+\contentsline {paragraph}{}{76}{paragraph*.299}%
+\contentsline {paragraph}{}{77}{paragraph*.324}%
+\contentsline {paragraph}{Байесын дундаж}{77}{paragraph*.325}%
+\contentsline {paragraph}{}{77}{paragraph*.326}%
+\contentsline {paragraph}{Тогтмол жишиг цэгтэй TOPSIS}{77}{paragraph*.334}%
+\contentsline {paragraph}{}{78}{paragraph*.335}%
+\contentsline {paragraph}{Бүрэн дамжлага}{78}{paragraph*.358}%
+\contentsline {paragraph}{}{78}{paragraph*.359}%
+\contentsline {paragraph}{}{79}{paragraph*.381}%
+\contentsline {section}{\numberline {3.7}Үнэлгээний алгоритмын туршилт ба үр дүнгийн шинжилгээ}{79}{section*.382}%
+\contentsline {paragraph}{}{79}{paragraph*.383}%
+\contentsline {paragraph}{}{80}{paragraph*.384}%
+\contentsline {paragraph}{Туршилтын өгөгдөл}{80}{paragraph*.391}%
+\contentsline {paragraph}{}{81}{paragraph*.392}%
+\contentsline {paragraph}{Туршилтын үр дүн}{81}{paragraph*.394}%
+\contentsline {paragraph}{}{81}{paragraph*.395}%
+\contentsline {paragraph}{}{81}{paragraph*.397}%
+\contentsline {paragraph}{Эрэмбэ солигдох асуудлын шалгалт}{82}{paragraph*.398}%
+\contentsline {paragraph}{}{82}{paragraph*.399}%
+\contentsline {paragraph}{Жингийн мэдрэмжийн шинжилгээ}{82}{paragraph*.401}%
+\contentsline {paragraph}{}{82}{paragraph*.402}%
+\contentsline {paragraph}{}{82}{paragraph*.404}%
+\contentsline {paragraph}{Гүйцэтгэлийн хурд}{83}{paragraph*.405}%
+\contentsline {paragraph}{}{83}{paragraph*.406}%
+\contentsline {section}{\numberline {3.8}Системийн үндсэн модулиудын хэрэгжүүлэлт}{83}{section*.407}%
+\contentsline {paragraph}{}{83}{paragraph*.408}%
+\contentsline {paragraph}{}{84}{paragraph*.409}%
+\contentsline {subsection}{\numberline {3.8.1}Нэвтрэлтийн модуль}{85}{subsection*.410}%
+\contentsline {paragraph}{}{85}{paragraph*.411}%
+\contentsline {paragraph}{}{85}{paragraph*.425}%
+\contentsline {paragraph}{}{86}{paragraph*.447}%
+\contentsline {subsection}{\numberline {3.8.2}Мэдээлэл оруулах модуль}{86}{subsection*.455}%
+\contentsline {paragraph}{}{86}{paragraph*.456}%
+\contentsline {paragraph}{}{87}{paragraph*.473}%
+\contentsline {subsection}{\numberline {3.8.3}Агуулгын шүүлтүүр}{87}{subsection*.474}%
+\contentsline {paragraph}{}{87}{paragraph*.475}%
+\contentsline {paragraph}{}{88}{paragraph*.477}%
+\contentsline {subsection}{\numberline {3.8.4}Байгууллагын төлөөлөгч ба админы модуль}{88}{subsection*.478}%
+\contentsline {paragraph}{}{88}{paragraph*.479}%
+\contentsline {paragraph}{}{88}{paragraph*.480}%
+\contentsline {paragraph}{}{88}{paragraph*.481}%
+\contentsline {paragraph}{}{89}{paragraph*.493}%
+\contentsline {section}{\numberline {3.9}Өгөгдлийн сантай холбосон байдал}{89}{section*.494}%
+\contentsline {paragraph}{}{89}{paragraph*.495}%
+\contentsline {paragraph}{}{89}{paragraph*.496}%
+\contentsline {paragraph}{}{90}{paragraph*.519}%
+\contentsline {paragraph}{}{90}{paragraph*.531}%
+\contentsline {paragraph}{}{91}{paragraph*.552}%
+\contentsline {paragraph}{}{92}{paragraph*.553}%
+\contentsline {section}{\numberline {3.10}Ажиллаж буй системийн дэлгэцүүд}{92}{section*.554}%
+\contentsline {paragraph}{}{92}{paragraph*.555}%
+\contentsline {section}{\numberline {3.11}Системийн функциональ туршилт}{100}{section*.567}%
+\contentsline {paragraph}{}{100}{paragraph*.568}%
+\contentsline {paragraph}{}{100}{paragraph*.569}%
+\contentsline {paragraph}{}{103}{paragraph*.570}%
+\contentsline {paragraph}{}{103}{paragraph*.572}%
+\contentsline {section}{Гуравдугаар бүлгийн дүгнэлт}{104}{paragraph*.572}%
+\contentsline {chapter}{Ерөнхий дүгнэлт}{105}{section*.573}%
+\contentsline {chapter}{Хавсралт}{107}{appendix*.574}%
+\contentsline {paragraph}{}{107}{paragraph*.575}%
+\contentsline {paragraph}{}{108}{paragraph*.586}%
+\contentsline {paragraph}{}{108}{paragraph*.595}%
+\contentsline {chapter}{Ашигласан материалын жагсаалт}{109}{paragraph*.595}%

@@ -1,0 +1,395 @@
+% $ biblatex auxiliary file $
+% $ biblatex bbl format version 3.3 $
+% Do not modify the above lines!
+%
+% This is an auxiliary file used by the 'biblatex' package.
+% This file may safely be deleted. It will be recreated as
+% required.
+%
+\begingroup
+\makeatletter
+\@ifundefined{ver@biblatex.sty}
+  {\@latex@error
+     {Missing 'biblatex' package}
+     {The bibliography requires the 'biblatex' package.}
+      \aftergroup\endinput}
+  {}
+\endgroup
+
+\datalist[entry]{none/global//global/global/global}
+  \entry{glassdoor}{misc}{}{}
+    \name{author}{1}{}{%
+      {{hash=G}{%
+         family={{Glassdoor}},
+         familyi={G\bibinitperiod},
+      }}%
+    }
+    \strng{namehash}{G1}
+    \strng{fullhash}{G1}
+    \field{labelnamesource}{author}
+    \field{labeltitlesource}{title}
+    \field{howpublished}{\url{https://www.glassdoor.com}}
+    \field{title}{Glassdoor: Company Reviews, Salaries and Interviews}
+    \field{year}{2026}
+  \endentry
+
+  \entry{kununu}{misc}{}{}
+    \name{author}{1}{}{%
+      {{hash=k}{%
+         family={{kununu}},
+         familyi={k\bibinitperiod},
+      }}%
+    }
+    \strng{namehash}{k1}
+    \strng{fullhash}{k1}
+    \field{labelnamesource}{author}
+    \field{labeltitlesource}{title}
+    \field{howpublished}{\url{https://www.kununu.com}}
+    \field{title}{kununu: Arbeitgeber-Bewertungen}
+    \field{year}{2026}
+  \endentry
+
+  \entry{diasporaJobs}{misc}{}{}
+    \name{author}{1}{}{%
+      {{hash=D}{%
+         family={{Diaspora Careers}},
+         familyi={D\bibinitperiod},
+      }}%
+    }
+    \strng{namehash}{D1}
+    \strng{fullhash}{D1}
+    \field{labelnamesource}{author}
+    \field{labeltitlesource}{title}
+  \field{howpublished}{\url{https://medium.com/@diaspora.careers/i-tried-every-job-site-in-mongolia-heres-what-actually-works-64cd8bfebb33}}
+    \field{title}{I tried every job site in Mongolia: here's what actually
+  works}
+    \field{year}{2025}
+  \endentry
+
+  \entry{gasiDissolved}{misc}{}{}
+    \name{author}{1}{}{%
+      {{hash=N}{%
+         family={{News.mn}},
+         familyi={N\bibinitperiod},
+      }}%
+    }
+    \strng{namehash}{N1}
+    \strng{fullhash}{N1}
+    \field{labelnamesource}{author}
+    \field{labeltitlesource}{title}
+    \field{howpublished}{\url{https://news.mn/en/798097/}}
+    \field{title}{General Agency for Specialized Inspection to be dissolved}
+    \field{year}{2022}
+  \endentry
+
+  \entry{glassdoorMM}{misc}{}{}
+    \name{author}{1}{}{%
+      {{hash=G}{%
+         family={{Glassdoor}},
+         familyi={G\bibinitperiod},
+      }}%
+    }
+    \strng{namehash}{G1}
+    \strng{fullhash}{G1}
+    \field{labelnamesource}{author}
+    \field{labeltitlesource}{title}
+  \field{howpublished}{\url{https://www.glassdoor.com/Reviews/Mongolian-Mining-Reviews-E1821921.htm}}
+    \field{title}{Mongolian Mining Reviews}
+    \field{year}{2026}
+  \endentry
+
+  \entry{zangia}{misc}{}{}
+    \name{author}{1}{}{%
+      {{hash=Z}{%
+         family={{Zangia.mn}},
+         familyi={Z\bibinitperiod},
+      }}%
+    }
+    \strng{namehash}{Z1}
+    \strng{fullhash}{Z1}
+    \field{labelnamesource}{author}
+    \field{labeltitlesource}{title}
+    \field{howpublished}{\url{https://www.zangia.mn}}
+    \field{title}{Zangia.mn ажлын байрны сайт}
+    \field{year}{2026}
+  \endentry
+
+  \entry{saaty1980}{book}{}{}
+    \name{author}{1}{}{%
+      {{hash=STL}{%
+         family={Saaty},
+         familyi={S\bibinitperiod},
+         given={Thomas\bibnamedelima L.},
+         giveni={T\bibinitperiod\bibinitdelim L\bibinitperiod},
+      }}%
+    }
+    \list{publisher}{1}{%
+      {McGraw-Hill}%
+    }
+    \strng{namehash}{STL1}
+    \strng{fullhash}{STL1}
+    \field{labelnamesource}{author}
+    \field{labeltitlesource}{title}
+    \field{title}{The Analytic Hierarchy Process}
+    \list{location}{1}{%
+      {New York}%
+    }
+    \field{year}{1980}
+  \endentry
+
+  \entry{hwang1981}{book}{}{}
+    \name{author}{2}{}{%
+      {{hash=HCL}{%
+         family={Hwang},
+         familyi={H\bibinitperiod},
+         given={Ching-Lai},
+         giveni={C\bibinithyphendelim L\bibinitperiod},
+      }}%
+      {{hash=YK}{%
+         family={Yoon},
+         familyi={Y\bibinitperiod},
+         given={Kwangsun},
+         giveni={K\bibinitperiod},
+      }}%
+    }
+    \list{publisher}{1}{%
+      {Springer-Verlag}%
+    }
+    \strng{namehash}{HCLYK1}
+    \strng{fullhash}{HCLYK1}
+    \field{labelnamesource}{author}
+    \field{labeltitlesource}{title}
+    \field{title}{Multiple Attribute Decision Making: Methods and Applications}
+    \list{location}{1}{%
+      {Berlin}%
+    }
+    \field{year}{1981}
+  \endentry
+
+  \entry{garcia2012}{article}{}{}
+    \name{author}{2}{}{%
+      {{hash=GCMS}{%
+         family={Garc{\'i}a-Cascales},
+         familyi={G\bibinithyphendelim C\bibinitperiod},
+         given={M.\bibnamedelima Socorro},
+         giveni={M\bibinitperiod\bibinitdelim S\bibinitperiod},
+      }}%
+      {{hash=LMT}{%
+         family={Lamata},
+         familyi={L\bibinitperiod},
+         given={M.\bibnamedelima Teresa},
+         giveni={M\bibinitperiod\bibinitdelim T\bibinitperiod},
+      }}%
+    }
+    \strng{namehash}{GCMSLMT1}
+    \strng{fullhash}{GCMSLMT1}
+    \field{labelnamesource}{author}
+    \field{labeltitlesource}{title}
+    \field{number}{5--6}
+    \field{pages}{123\bibrangedash 132}
+    \field{title}{On rank reversal and TOPSIS method}
+    \field{volume}{56}
+    \field{journaltitle}{Mathematical and Computer Modelling}
+    \field{year}{2012}
+  \endentry
+
+  \entry{sweeney2002}{article}{}{}
+    \name{author}{1}{}{%
+      {{hash=SL}{%
+         family={Sweeney},
+         familyi={S\bibinitperiod},
+         given={Latanya},
+         giveni={L\bibinitperiod},
+      }}%
+    }
+    \strng{namehash}{SL1}
+    \strng{fullhash}{SL1}
+    \field{labelnamesource}{author}
+    \field{labeltitlesource}{title}
+    \field{number}{5}
+    \field{pages}{557\bibrangedash 570}
+    \field{title}{k-Anonymity: A Model for Protecting Privacy}
+    \field{volume}{10}
+    \field{journaltitle}{International Journal of Uncertainty, Fuzziness and
+  Knowledge-Based Systems}
+    \field{year}{2002}
+  \endentry
+
+  \entry{indeed}{misc}{}{}
+    \name{author}{1}{}{%
+      {{hash=I}{%
+         family={{Indeed}},
+         familyi={I\bibinitperiod},
+      }}%
+    }
+    \strng{namehash}{I2}
+    \strng{fullhash}{I2}
+    \field{labelnamesource}{author}
+    \field{labeltitlesource}{title}
+    \field{howpublished}{\url{https://www.indeed.com/companies}}
+    \field{title}{Indeed Company Reviews}
+    \field{year}{2026}
+  \endentry
+
+  \entry{civilCode}{misc}{}{}
+    \name{author}{1}{}{%
+      {{hash=�}{%
+         family={{Монгол Улсын Их Хурал}},
+         familyi={�\bibinitperiod},
+      }}%
+    }
+    \strng{namehash}{�1}
+    \strng{fullhash}{�1}
+    \field{labelnamesource}{author}
+    \field{labeltitlesource}{title}
+    \field{howpublished}{\url{https://legalinfo.mn/en/edtl/16532510240071}}
+    \field{title}{Монгол Улсын Иргэний хууль}
+    \field{year}{2002}
+  \endentry
+
+  \entry{icnlMongolia}{misc}{}{}
+    \name{author}{1}{}{%
+      {{hash=I}{%
+         family={{ICNL}},
+         familyi={I\bibinitperiod},
+      }}%
+    }
+    \strng{namehash}{I1}
+    \strng{fullhash}{I1}
+    \field{labelnamesource}{author}
+    \field{labeltitlesource}{title}
+  \field{howpublished}{\url{https://www.icnl.org/resources/civic-freedom-monitor/mongolia}}
+    \field{title}{Civic Freedom Monitor: Mongolia}
+    \field{year}{2026}
+  \endentry
+
+  \entry{montsameVeto}{misc}{}{}
+    \name{author}{1}{}{%
+      {{hash=M}{%
+         family={{Montsame}},
+         familyi={M\bibinitperiod},
+      }}%
+    }
+    \strng{namehash}{M2}
+    \strng{fullhash}{M2}
+    \field{labelnamesource}{author}
+    \field{labeltitlesource}{title}
+    \field{howpublished}{\url{https://montsame.mn/en/read/314889}}
+    \field{title}{Parliament accepts President's veto on social media law}
+    \field{year}{2023}
+  \endentry
+
+  \entry{personalDataLaw}{misc}{}{}
+    \name{author}{1}{}{%
+      {{hash=�}{%
+         family={{Монгол Улсын Их Хурал}},
+         familyi={�\bibinitperiod},
+      }}%
+    }
+    \strng{namehash}{�1}
+    \strng{fullhash}{�1}
+    \field{labelnamesource}{author}
+    \field{labeltitlesource}{title}
+    \field{howpublished}{\url{https://legalinfo.mn}}
+    \field{title}{Хүний хувийн мэдээлэл хамгаалах
+  тухай хууль}
+    \field{year}{2021}
+  \endentry
+
+  \entry{nextjs}{misc}{}{}
+    \name{author}{1}{}{%
+      {{hash=V}{%
+         family={{Vercel}},
+         familyi={V\bibinitperiod},
+      }}%
+    }
+    \strng{namehash}{V1}
+    \strng{fullhash}{V1}
+    \field{labelnamesource}{author}
+    \field{labeltitlesource}{title}
+    \field{howpublished}{\url{https://nextjs.org/docs}}
+    \field{title}{Next.js Documentation}
+    \field{year}{2026}
+  \endentry
+
+  \entry{typescript}{misc}{}{}
+    \name{author}{1}{}{%
+      {{hash=M}{%
+         family={{Microsoft}},
+         familyi={M\bibinitperiod},
+      }}%
+    }
+    \strng{namehash}{M1}
+    \strng{fullhash}{M1}
+    \field{labelnamesource}{author}
+    \field{labeltitlesource}{title}
+    \field{howpublished}{\url{https://www.typescriptlang.org/docs}}
+    \field{title}{TypeScript Documentation}
+    \field{year}{2026}
+  \endentry
+
+  \entry{tailwind}{misc}{}{}
+    \name{author}{1}{}{%
+      {{hash=T}{%
+         family={{Tailwind Labs}},
+         familyi={T\bibinitperiod},
+      }}%
+    }
+    \strng{namehash}{T1}
+    \strng{fullhash}{T1}
+    \field{labelnamesource}{author}
+    \field{labeltitlesource}{title}
+    \field{howpublished}{\url{https://tailwindcss.com/docs}}
+    \field{title}{Tailwind CSS Documentation}
+    \field{year}{2026}
+  \endentry
+
+  \entry{postgresql}{misc}{}{}
+    \name{author}{1}{}{%
+      {{hash=T}{%
+         family={{The PostgreSQL Global Development Group}},
+         familyi={T\bibinitperiod},
+      }}%
+    }
+    \strng{namehash}{T2}
+    \strng{fullhash}{T2}
+    \field{labelnamesource}{author}
+    \field{labeltitlesource}{title}
+    \field{howpublished}{\url{https://www.postgresql.org/docs}}
+    \field{title}{PostgreSQL Documentation}
+    \field{year}{2026}
+  \endentry
+
+  \entry{prisma}{misc}{}{}
+    \name{author}{1}{}{%
+      {{hash=P}{%
+         family={{Prisma}},
+         familyi={P\bibinitperiod},
+      }}%
+    }
+    \strng{namehash}{P1}
+    \strng{fullhash}{P1}
+    \field{labelnamesource}{author}
+    \field{labeltitlesource}{title}
+    \field{howpublished}{\url{https://www.prisma.io/docs}}
+    \field{title}{Prisma ORM Documentation}
+    \field{year}{2026}
+  \endentry
+
+  \entry{authjs}{misc}{}{}
+    \name{author}{1}{}{%
+      {{hash=A}{%
+         family={{Auth.js}},
+         familyi={A\bibinitperiod},
+      }}%
+    }
+    \strng{namehash}{A1}
+    \strng{fullhash}{A1}
+    \field{labelnamesource}{author}
+    \field{labeltitlesource}{title}
+    \field{howpublished}{\url{https://authjs.dev}}
+    \field{title}{Auth.js Documentation}
+    \field{year}{2026}
+  \endentry
+\enddatalist
+\endinput
