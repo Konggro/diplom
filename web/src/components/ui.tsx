@@ -1,14 +1,20 @@
 import Link from "next/link";
 import { fmtScore } from "@/lib/format";
 
-/** Нийт оноо: ногоон дөрвөлжин доторх тоо. Оноо гараагүй бол саарал зураас. */
+/** Онооны түвшний өнгө: 3.5+ ногоон, 2.5–3.5 шар, түүнээс доош улаан. */
+export function scoreTone(score: number | null) {
+  if (score == null) return { solid: "bg-soft text-muted", soft: "bg-soft text-muted", bar: "bg-[#d1d5db]" };
+  if (score >= 3.5) return { solid: "bg-accent text-white", soft: "bg-accent-soft text-accent-dark", bar: "bg-accent" };
+  if (score >= 2.5) return { solid: "bg-mid text-white", soft: "bg-mid-soft text-[#9a4d05]", bar: "bg-mid" };
+  return { solid: "bg-danger text-white", soft: "bg-danger-soft text-danger", bar: "bg-danger" };
+}
+
+/** Нийт оноо: өнгөт дөрвөлжин доторх тоо. Оноо гараагүй бол саарал зураас. */
 export function ScoreBadge({ score, size = "md" }: { score: number | null; size?: "sm" | "md" | "lg" }) {
-  const cls = { sm: "h-8 min-w-10 text-sm", md: "h-10 min-w-12 text-lg", lg: "h-14 min-w-16 text-2xl" }[size];
+  const cls = { sm: "h-8 min-w-10 rounded-lg text-sm", md: "h-11 min-w-13 rounded-xl text-lg", lg: "h-16 min-w-18 rounded-2xl text-[28px]" }[size];
   return (
     <span
-      className={`inline-flex items-center justify-center rounded px-2 font-bold ${cls} ${
-        score == null ? "bg-soft text-muted" : "bg-accent text-white"
-      }`}
+      className={`inline-flex items-center justify-center px-2 font-bold tabular-nums tracking-tight ${cls} ${scoreTone(score).solid}`}
       title={score == null ? "Мэдээлэл хангалтгүй (5-аас цөөн үнэлгээ)" : "Нийт оноо, 5-аас"}
     >
       {fmtScore(score)}
@@ -26,7 +32,7 @@ export function Stars({ value, size = 14 }: { value: number; size?: number }) {
             <defs>
               <linearGradient id={`s${i}-${Math.round(fill * 100)}`}>
                 <stop offset={`${fill * 100}%`} stopColor="var(--color-star)" />
-                <stop offset={`${fill * 100}%`} stopColor="#d9dcda" />
+                <stop offset={`${fill * 100}%`} stopColor="#e5e7eb" />
               </linearGradient>
             </defs>
             <path
@@ -44,26 +50,26 @@ export function Stars({ value, size = 14 }: { value: number; size?: number }) {
 export function CriterionBar({ label, value }: { label: string; value: number | null }) {
   const pct = value == null ? 0 : ((value - 1) / 4) * 100;
   return (
-    <div className="grid grid-cols-[minmax(0,13rem)_1fr_2.5rem] items-center gap-3 py-1 text-sm">
-      <span className="truncate">{label}</span>
-      <span className="h-2 rounded bg-soft">
-        <span className="block h-2 rounded bg-accent" style={{ width: `${Math.max(pct, value == null ? 0 : 3)}%` }} />
+    <div className="grid grid-cols-[minmax(0,1.3fr)_1fr_2rem] items-center gap-3 sm:grid-cols-[minmax(0,14rem)_1fr_2.5rem] sm:gap-4 py-2 text-sm">
+      <span className="truncate font-medium text-[#374151]">{label}</span>
+      <span className="h-2.5 overflow-hidden rounded-full bg-soft">
+        <span className={`block h-full rounded-full ${scoreTone(value).bar}`} style={{ width: `${Math.max(pct, value == null ? 0 : 3)}%` }} />
       </span>
-      <span className="text-right font-semibold">{value == null ? "—" : value.toFixed(1)}</span>
+      <span className="text-right font-semibold tabular-nums">{value == null ? "—" : value.toFixed(1)}</span>
     </div>
   );
 }
 
 export function Tabs({ items, active }: { items: { key: string; label: string; href: string }[]; active: string }) {
   return (
-    <nav className="flex gap-1 overflow-x-auto overflow-y-hidden border-b border-line">
+    <nav className="flex gap-1 overflow-x-auto rounded-xl border border-line bg-white p-1" style={{ boxShadow: "var(--shadow-card)" }}>
       {items.map((t) => (
         <Link
           key={t.key}
           href={t.href}
           scroll={false}
-          className={`-mb-px whitespace-nowrap border-b-2 px-3 py-2 text-[15px] font-semibold no-underline hover:no-underline ${
-            t.key === active ? "border-accent text-ink" : "border-transparent text-muted hover:text-ink"
+          className={`rounded-lg px-4 py-2 text-[15px] font-semibold whitespace-nowrap no-underline transition hover:no-underline ${
+            t.key === active ? "bg-ink text-white" : "text-muted hover:bg-soft hover:text-ink"
           }`}
         >
           {t.label}
@@ -82,17 +88,20 @@ export function NotEnough({ what = "үнэлгээ" }: { what?: string }) {
 }
 
 export function Empty({ children }: { children: React.ReactNode }) {
-  return <p className="py-6 text-center text-muted">{children}</p>;
+  return <p className="py-10 text-center text-muted">{children}</p>;
 }
+
+const LOGO_TONES = ["bg-[#e8f5ef] text-[#075c40]", "bg-[#eef2ff] text-[#3730a3]", "bg-[#fef3e2] text-[#9a4d05]", "bg-[#fdf2f8] text-[#9d174d]", "bg-[#ecfeff] text-[#155e75]", "bg-[#f5f3ff] text-[#5b21b6]"];
 
 export function CompanyLogo({ name, url, size = 48 }: { name: string; url?: string | null; size?: number }) {
   if (url)
     // eslint-disable-next-line @next/next/no-img-element
-    return <img src={url} alt="" width={size} height={size} className="rounded border border-line object-contain" style={{ width: size, height: size }} />;
+    return <img src={url} alt="" width={size} height={size} className="rounded-xl border border-line bg-white object-contain" style={{ width: size, height: size }} />;
+  const tone = LOGO_TONES[[...name].reduce((a, ch) => a + ch.charCodeAt(0), 0) % LOGO_TONES.length];
   return (
     <span
-      className="inline-flex shrink-0 items-center justify-center rounded border border-line bg-soft font-bold text-muted"
-      style={{ width: size, height: size, fontSize: size / 2.6 }}
+      className={`inline-flex shrink-0 items-center justify-center rounded-xl font-bold ${tone}`}
+      style={{ width: size, height: size, fontSize: size / 2.5 }}
       aria-hidden
     >
       {name.slice(0, 1)}

@@ -13,7 +13,7 @@ export function LoginForm({ next }: { next: string }) {
         <div>
           <label className="label" htmlFor="phone">Утасны дугаар</label>
           <div className="flex">
-            <span className="inline-flex items-center rounded-l border border-r-0 border-[#c9cecb] bg-soft px-3 text-muted">+976</span>
+            <span className="inline-flex items-center rounded-l-xl border border-r-0 border-[#d6d9de] bg-soft px-3 text-muted">+976</span>
             <input id="phone" name="phone" inputMode="numeric" autoComplete="tel-national" maxLength={11} placeholder="99112233" className="input rounded-l-none" required autoFocus defaultValue={state.phone} />
           </div>
         </div>

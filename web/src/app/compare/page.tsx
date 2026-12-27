@@ -42,7 +42,7 @@ export default async function ComparePage({ searchParams }: { searchParams: Prom
       {ordered.length < 2 ? (
         <p className="text-muted">Харьцуулахын тулд 2–4 компани сонгоно уу. Хайлтын жагсаалтаас &quot;Харьцуулах&quot; гэж тэмдэглэж болно.</p>
       ) : (
-        <div className="box overflow-x-auto px-2">
+        <div className="box overflow-x-auto">
           <table className="table">
             <thead>
               <tr>

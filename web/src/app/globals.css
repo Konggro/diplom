@@ -1,63 +1,74 @@
 @import "tailwindcss";
 
-/* Энгийн, өгөгдөлд төвлөрсөн загвар: нэг ногоон өнгө, градиент, сүүдэр, хөдөлгөөнгүй. */
+/* Цэвэр, орчин үеийн загвар: зөөлөн саарал дэвсгэр, цагаан карт, нэг ногоон өнгө, бага зэргийн сүүдэр. */
 @theme {
-  --color-ink: #1b1d1c;
-  --color-muted: #5b625f;
-  --color-line: #e2e5e3;
-  --color-soft: #f5f6f5;
-  --color-accent: #0a6847;
-  --color-accent-dark: #07513a;
-  --color-accent-soft: #e8f2ed;
-  --color-star: #c98a06;
-  --color-danger: #b42318;
-  --color-danger-soft: #fdf0ee;
-  --color-warn-soft: #fff7e0;
-  --font-sans: "Segoe UI", system-ui, -apple-system, Roboto, "Helvetica Neue", Arial, sans-serif;
+  --color-ink: #111827;
+  --color-muted: #6b7280;
+  --color-line: #e5e7eb;
+  --color-soft: #f3f4f6;
+  --color-page: #f7f8fa;
+  --color-accent: #0b7a55;
+  --color-accent-dark: #075c40;
+  --color-accent-soft: #e8f5ef;
+  --color-star: #f5a524;
+  --color-mid: #d97706;
+  --color-mid-soft: #fef3e2;
+  --color-danger: #dc2626;
+  --color-danger-soft: #fef2f2;
+  --color-warn-soft: #fffbeb;
+  --font-sans: var(--font-inter), "Segoe UI", system-ui, -apple-system, Roboto, Arial, sans-serif;
+  --shadow-card: 0 1px 2px rgb(16 24 40 / 0.04), 0 1px 3px rgb(16 24 40 / 0.06);
+  --shadow-pop: 0 12px 32px -8px rgb(16 24 40 / 0.18);
 }
 
 @layer base {
-html {
-  color: var(--color-ink);
-  background: #fff;
-  font-size: 15px;
-}
-body {
-  font-family: var(--font-sans);
-  line-height: 1.5;
-}
-
-a {
-  color: var(--color-accent);
-}
-a:hover {
-  text-decoration: underline;
-}
-
-h1 {
-  font-size: 1.6rem;
-  font-weight: 700;
-  line-height: 1.25;
-}
-h2 {
-  font-size: 1.2rem;
-  font-weight: 700;
-}
-h3 {
-  font-size: 1rem;
-  font-weight: 600;
-}
+  html {
+    color: var(--color-ink);
+    background: var(--color-page);
+    font-size: 15px;
+    -webkit-font-smoothing: antialiased;
+  }
+  body {
+    font-family: var(--font-sans);
+    line-height: 1.55;
+  }
+  a {
+    color: var(--color-accent);
+    text-underline-offset: 3px;
+  }
+  a:hover {
+    text-decoration: underline;
+  }
+  h1 {
+    font-size: 1.75rem;
+    font-weight: 700;
+    line-height: 1.2;
+    letter-spacing: -0.02em;
+  }
+  h2 {
+    font-size: 1.15rem;
+    font-weight: 650;
+    letter-spacing: -0.01em;
+  }
+  h3 {
+    font-size: 1rem;
+    font-weight: 600;
+  }
+  ::selection {
+    background: var(--color-accent-soft);
+  }
 }
 
 @layer components {
   .container-page {
-    @apply mx-auto w-full max-w-5xl px-4;
+    @apply mx-auto w-full max-w-6xl px-4 sm:px-6;
   }
   .box {
-    @apply rounded border border-line bg-white;
+    @apply rounded-2xl border border-line bg-white;
+    box-shadow: var(--shadow-card);
   }
   .label {
-    @apply mb-1 block text-sm font-semibold;
+    @apply mb-1.5 block text-sm font-semibold;
   }
   .hint {
     @apply text-sm text-muted;
@@ -65,45 +76,58 @@ h3 {
   .input,
   .select,
   .textarea {
-    @apply w-full rounded border border-[#c9cecb] bg-white px-3 py-2 text-[15px] text-ink outline-none focus:border-accent focus:ring-1 focus:ring-accent;
+    @apply w-full rounded-xl border border-[#d6d9de] bg-white px-3.5 py-2.5 text-[15px] text-ink transition outline-none placeholder:text-[#9ca3af] focus:border-accent focus:ring-4 focus:ring-accent/15;
   }
   .textarea {
-    @apply min-h-24;
+    @apply min-h-28;
   }
   .btn {
-    @apply inline-flex shrink-0 cursor-pointer items-center whitespace-nowrap justify-center gap-1 rounded border border-[#c9cecb] bg-white px-4 py-2 text-[15px] font-semibold text-ink no-underline hover:bg-soft hover:no-underline disabled:cursor-not-allowed disabled:opacity-50;
+    @apply inline-flex shrink-0 cursor-pointer items-center justify-center gap-1.5 rounded-xl border border-[#d6d9de] bg-white px-4 py-2.5 text-[15px] font-semibold whitespace-nowrap text-ink no-underline transition hover:border-[#c3c7ce] hover:bg-soft hover:no-underline active:scale-[0.98] disabled:cursor-not-allowed disabled:opacity-50;
   }
   .btn-primary {
-    @apply border-accent bg-accent text-white hover:bg-accent-dark;
+    @apply border-accent bg-accent text-white hover:border-accent-dark hover:bg-accent-dark;
+    box-shadow: 0 1px 2px rgb(11 122 85 / 0.25);
   }
   .btn-danger {
-    @apply border-danger bg-white text-danger hover:bg-danger-soft;
+    @apply border-[#f3c4c4] bg-white text-danger hover:border-danger hover:bg-danger-soft;
   }
   .btn-sm {
-    @apply px-3 py-1 text-sm;
+    @apply rounded-lg px-3 py-1.5 text-sm;
   }
   .tag {
-    @apply inline-block rounded bg-soft px-2 py-0.5 text-xs font-semibold text-muted;
+    @apply inline-flex items-center gap-1 rounded-full bg-soft px-2.5 py-0.5 text-xs font-semibold text-muted;
+  }
+  .tag-ok {
+    @apply bg-accent-soft text-accent-dark;
+  }
+  .chip {
+    @apply inline-flex items-center rounded-full border border-line bg-white px-3 py-1 text-sm font-medium text-ink no-underline transition hover:border-accent hover:text-accent hover:no-underline;
   }
   .table {
     @apply w-full border-collapse text-sm;
   }
   .table th {
-    @apply border-b border-line px-2 py-2 text-left font-semibold text-muted;
+    @apply border-b border-line bg-[#fafafb] px-3 py-2.5 text-left text-[13px] font-semibold text-muted;
   }
   .table td {
-    @apply border-b border-line px-2 py-2 align-top;
+    @apply border-b border-line px-3 py-2.5 align-top;
+  }
+  .table tr:last-child td {
+    @apply border-b-0;
   }
   .notice {
-    @apply rounded border px-3 py-2 text-sm;
+    @apply rounded-xl border px-4 py-3 text-sm;
   }
   .notice-ok {
-    @apply border-[#b7d9c7] bg-accent-soft text-accent-dark;
+    @apply border-[#bfe3d2] bg-accent-soft text-accent-dark;
   }
   .notice-error {
-    @apply border-[#f1c0b9] bg-danger-soft text-danger;
+    @apply border-[#f6caca] bg-danger-soft text-danger;
   }
   .notice-warn {
-    @apply border-[#f0dc9c] bg-warn-soft text-[#7a5b00];
+    @apply border-[#f6e2a8] bg-warn-soft text-[#854d0e];
+  }
+  .section-title {
+    @apply mb-3 flex items-baseline justify-between gap-3;
   }
 }

@@ -58,11 +58,11 @@ export function CompareBar() {
   const items = useCompare();
   if (!items.length) return null;
   return (
-    <div className="fixed inset-x-0 bottom-0 z-20 border-t border-line bg-white">
-      <div className="container-page flex flex-wrap items-center gap-3 py-2 text-sm">
+    <div className="fixed inset-x-0 bottom-4 z-20 px-4">
+      <div className="mx-auto flex max-w-4xl flex-wrap items-center gap-3 rounded-2xl border border-line bg-white/95 px-4 py-3 text-sm backdrop-blur" style={{ boxShadow: "var(--shadow-pop)" }}>
         <span className="font-semibold">Харьцуулах ({items.length}/4):</span>
         {items.map((i) => (
-          <span key={i.slug} className="tag">
+          <span key={i.slug} className="tag tag-ok">
             {i.name}{" "}
             <button className="ml-1 cursor-pointer" aria-label="Хасах" onClick={() => write(items.filter((x) => x.slug !== i.slug))}>
               ✕
@@ -70,7 +70,7 @@ export function CompareBar() {
           </span>
         ))}
         <span className="flex-1" />
-        <button className="cursor-pointer text-muted underline" onClick={() => write([])}>Цэвэрлэх</button>
+        <button className="cursor-pointer text-muted hover:text-ink" onClick={() => write([])}>Цэвэрлэх</button>
         {items.length >= 2 ? (
           <Link className="btn btn-primary btn-sm" href={`/compare?c=${items.map((i) => i.slug).join(",")}`}>
             Харьцуулалт харах

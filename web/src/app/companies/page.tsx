@@ -65,7 +65,7 @@ export default async function CompaniesPage({ searchParams }: { searchParams: Pr
         <h1 className="mb-1">{sp.q ? `"${sp.q}" хайлтын үр дүн` : "Компаниуд"}</h1>
         <p className="mb-3 text-sm text-muted">{results.length} компани олдлоо</p>
         {results.length ? (
-          <ul className="box px-4">
+          <ul className="box overflow-hidden">
             {results.map((c) => <CompanyRow key={c.id} c={c} />)}
           </ul>
         ) : (

@@ -37,14 +37,14 @@ export default async function CompanyPage({ params, searchParams }: { params: Pr
         <p className="notice notice-warn">Компани баталгаажаагүй байна. Админ хүсэлтийг зөвшөөрсний дараа мэдээлэл оруулах боломжтой болно.</p>
       )}
 
-      <section className="flex flex-wrap items-start gap-4">
-        <CompanyLogo name={company.name} url={company.logoUrl} size={64} />
+      <section className="box flex flex-wrap items-start gap-5 p-6">
+        <CompanyLogo name={company.name} url={company.logoUrl} size={72} />
         <div className="min-w-0 flex-1">
           <h1>
             {company.name}
-            {company.isVerified && <span className="tag ml-2 align-middle">Баталгаажсан</span>}
+            {company.isVerified && <span className="tag tag-ok ml-2 align-middle">✓ Баталгаажсан</span>}
           </h1>
-          <p className="text-muted">
+          <p className="mt-1 text-muted">
             {company.industry} · {company.location}
             {company.size ? ` · ${company.size} ажилтан` : ""}
             {company.website && (
@@ -54,27 +54,27 @@ export default async function CompanyPage({ params, searchParams }: { params: Pr
               </>
             )}
           </p>
-          <div className="mt-2 flex flex-wrap items-center gap-3">
+          <div className="mt-3 flex flex-wrap items-center gap-3">
             <CompareToggle slug={company.slug} name={company.name} />
             {isRep && <Link href="/business" className="text-sm">Компанийн самбар</Link>}
           </div>
         </div>
-        <div className="flex w-full items-center gap-3 sm:w-auto">
+        <div className="flex w-full items-center gap-3 rounded-2xl bg-[#fafbfc] p-3 sm:w-auto">
           <ScoreBadge score={company.overallScore} size="lg" />
           <div className="text-sm">
             {company.overallScore != null ? <Stars value={company.overallScore} size={16} /> : <span className="text-muted">Оноо гараагүй</span>}
             <div className="text-muted">{breakdown.reviewCount} үнэлгээ</div>
           </div>
         </div>
+        {company.isActive && (
+            <div className="flex w-full flex-wrap gap-2 border-t border-line pt-5">
+            <Link href={`${base}/review`} className="btn btn-primary">Үнэлгээ бичих</Link>
+            <Link href={`${base}/salary`} className="btn">Цалин оруулах</Link>
+            <Link href={`${base}/interview`} className="btn">Ярилцлагын туршлага оруулах</Link>
+          </div>
+        )}
       </section>
 
-      {company.isActive && (
-        <div className="flex flex-wrap gap-2">
-          <Link href={`${base}/review`} className="btn btn-primary">Үнэлгээ бичих</Link>
-          <Link href={`${base}/salary`} className="btn">Цалин оруулах</Link>
-          <Link href={`${base}/interview`} className="btn">Ярилцлагын туршлага оруулах</Link>
-        </div>
-      )}
 
       <Tabs
         active={tab}
@@ -102,9 +102,9 @@ function Overview({ detail, base }: { detail: CompanyDetail; base: string }) {
     <div className="grid gap-6 lg:grid-cols-[1fr_18rem]">
       <div className="space-y-6">
         <section>
-          <h2 className="mb-2">Шалгуур тус бүрийн оноо</h2>
+          <h2 className="mb-3">Шалгуур тус бүрийн оноо</h2>
           {breakdown.visible ? (
-            <div className="box p-4">
+            <div className="box p-5">
               {breakdown.criteria.map((c) => <CriterionBar key={c.code} label={c.name} value={c.average} />)}
               <p className="hint mt-2">Дундажийг сайтын нийт дундаж руу бага зэрэг тэгшитгэсэн бөгөөд нийт оноо нь шалгуурын жинг харгалзан тооцогдоно. <Link href="/help">Хэрхэн тооцдог вэ?</Link></p>
             </div>
@@ -113,23 +113,23 @@ function Overview({ detail, base }: { detail: CompanyDetail; base: string }) {
           )}
         </section>
         <section>
-          <div className="mb-1 flex items-baseline justify-between">
+          <div className="section-title">
             <h2>Сүүлийн үнэлгээнүүд</h2>
             <Link href={`${base}?tab=reviews`} className="text-sm">Бүх үнэлгээ</Link>
           </div>
-          <div className="box px-4">
+          <div className="box px-5">
             {latest.length ? latest.map((r) => <ReviewCard key={r.id} r={r} companyName={name} />) : <Empty>Одоогоор үнэлгээ алга. Эхний үнэлгээг та бичээрэй.</Empty>}
           </div>
         </section>
       </div>
       <aside className="space-y-4">
         {description && (
-          <section className="box p-4 text-sm">
+          <section className="box p-5 text-sm">
             <h3 className="mb-1">Компанийн тухай</h3>
             <p className="whitespace-pre-line text-muted">{description}</p>
           </section>
         )}
-        <section className="box p-4 text-sm">
+        <section className="box p-5 text-sm">
           <h3 className="mb-2">Гэрээний нөхцөл</h3>
           {contract ? (
             <ul className="space-y-1">
@@ -153,7 +153,7 @@ async function Reviews({ slug, name, page, base }: { slug: string; name: string;
   const pages = Math.max(1, Math.ceil(total / PAGE));
   return (
     <section>
-      <div className="box px-4">
+      <div className="box px-5">
         {reviews.length ? reviews.map((r) => <ReviewCard key={r.id} r={r} companyName={name} />) : <Empty>Одоогоор үнэлгээ алга.</Empty>}
       </div>
       {pages > 1 && (
@@ -176,7 +176,7 @@ async function Salaries({ slug }: { slug: string }) {
     <section className="space-y-2">
       <p className="hint">Сарын цалин (татвар суутгахаас өмнө). Цалингийн мэдээлэл үргэлж нэрээ нууцалсан. Ангилалд 5-аас цөөн мэдээлэл байвал тоог харуулахгүй.</p>
       {stats.length ? (
-        <div className="box overflow-x-auto px-2">
+        <div className="box overflow-x-auto">
           <table className="table">
             <thead>
               <tr><th>Албан тушаалын ангилал</th><th className="text-right">Хамгийн бага</th><th className="text-right">Медиан</th><th className="text-right">Хамгийн их</th><th className="text-right">Тоо</th></tr>
@@ -221,7 +221,7 @@ function ContractTypes({ rows }: { rows: { contractType: ContractType; count: nu
 async function Interviews({ slug }: { slug: string }) {
   const items = await api<Interview[]>(`/api/companies/${encodeURIComponent(slug)}/interviews`, { token: null });
   return (
-    <section className="box px-4">
+    <section className="box px-5">
       {items.length ? (
         items.map((i) => (
           <article key={i.id} className="border-b border-line py-4 last:border-0">

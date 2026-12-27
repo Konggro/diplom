@@ -42,7 +42,7 @@ export default async function MePage({ searchParams }: { searchParams: Promise<{
         <p className="hint mb-3">
           Таны мэдээлэл бүртгэлтэй шууд холбогдоогүй. Зөвхөн та нэвтэрсэн үедээ өөрийнхийгөө харж, засаж, устгана.
         </p>
-        <div className="box overflow-x-auto px-2">
+        <div className="box overflow-x-auto">
           <table className="table">
             <thead>
               <tr><th>Төрөл</th><th>Компани</th><th>Агуулга</th><th>Огноо</th><th>Төлөв</th><th></th></tr>
